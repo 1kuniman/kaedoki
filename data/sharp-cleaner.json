@@ -1,0 +1,2320 @@
+{
+ "maker": {
+  "id": "sharp-cleaner",
+  "name": "シャープ",
+  "navName": "シャープ掃除機",
+  "nameFull": "シャープ",
+  "category": "掃除機",
+  "modelLabelHint": "形名は本体に貼られたラベルと、取扱説明書の表紙に書かれています。「EC-」から始まる英数字です。",
+  "modelNote": "形名の末尾の「-W」「-N」「-P」などは本体色を表す記号です。検索するときは省いて入力してください。筒型フィルターなど、本体色によって部品番号が違うものがあります。",
+  "partsPolicy": "シャープ公式の別売品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「掃除機 別売オプション品」のうち、フィルターとバッテリーです。ヘッド・ホース・ダストカップなどの部品は、出典の公式ページで確認してください。Amazonのボタンは、部品番号で検索して出品が見つかった部品にだけ付けています（2026/12/01確認）。",
+  "officialShop": "https://jp.sharp/support/cleaner/option.html",
+  "genuineNote": "Amazonには互換フィルター・互換バッテリーも出品されています。純正品は商品名に部品番号と「シャープ」「純正」が入っています。部品番号が「217 337 0576」のように区切って書かれていることもあるので、数字が同じかを照合してください。"
+ },
+ "checkedAt": "2026-12-01",
+ "sourceUrl": "https://jp.sharp/support/cleaner/option.html",
+ "sourceName": "シャープ 掃除機 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/cleaner/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "フィルター",
+ "modelTitle": "{id} のフィルター・バッテリー｜部品番号（シャープ 掃除機）",
+ "makerH1": "シャープ 掃除機のフィルター・バッテリー 機種別一覧",
+ "makerTitle": "シャープ 掃除機のフィルター・バッテリー 型番別一覧｜EC-シリーズ157機種の部品番号",
+ "makerDesc": "シャープの掃除機（EC-シリーズ）の筒型フィルター・HEPAクリーンフィルター・高性能プリーツフィルター・バッテリーを型番から探せます。157機種それぞれに合う純正部品の部品番号を、メーカー公式の別売品情報から一覧にしています。",
+ "primaryKinds": [
+  "hepa",
+  "tube",
+  "pleat",
+  "pre",
+  "motor",
+  "intake",
+  "exhaust",
+  "vfilter",
+  "battery"
+ ],
+ "answerKinds": [
+  "hepa",
+  "tube",
+  "pleat",
+  "pre",
+  "motor",
+  "intake",
+  "exhaust",
+  "vfilter",
+  "battery"
+ ],
+ "answerTitle": "掃除機のフィルター・バッテリーを買い替えるときの部品",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^EC-A",
+   "key": "a",
+   "name": "EC-A（EC-AR11・AS700・AX200ほか）"
+  },
+  {
+   "re": "^EC-[B-D]",
+   "key": "bd",
+   "name": "EC-B〜D（EC-BP7・CT12・DX100ほか）"
+  },
+  {
+   "re": "^EC-[F-H]",
+   "key": "fh",
+   "name": "EC-F〜H（EC-FR11・G8X・HR8・HX150ほか）"
+  },
+  {
+   "re": "^EC-[K-N]",
+   "key": "kn",
+   "name": "EC-K〜N（EC-KR3・KP15F・MS330・NX500ほか）"
+  },
+  {
+   "re": "^EC-[P-S]",
+   "key": "ps",
+   "name": "EC-P〜S（EC-PR10・PX700・SR11・SX530ほか）"
+  },
+  {
+   "re": "^EC-[T-Z]",
+   "key": "tz",
+   "name": "EC-U〜Z（EC-VR3S・VX700・WX310・XR3ほか）"
+  }
+ ],
+ "parts": [
+  {
+   "id": "2171103649",
+   "name": "筒型フィルター（上）",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR3S",
+    "EC-SR3SX"
+   ]
+  },
+  {
+   "id": "2171103662",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VR3S",
+    "EC-VR3SX"
+   ]
+  },
+  {
+   "id": "2171103677",
+   "name": "筒型フィルター（上）",
+   "kind": "tube",
+   "pack": 1,
+   "amazonQuery": "2171103677",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PR9",
+    "EC-SR5"
+   ]
+  },
+  {
+   "id": "2171103687",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0FSCWRWXN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AH5",
+    "EC-AR5",
+    "EC-AR5X",
+    "EC-AR7",
+    "EC-AR8",
+    "EC-AR9",
+    "EC-AR10",
+    "EC-AR11",
+    "EC-FR9",
+    "EC-FR10",
+    "EC-FR11",
+    "EC-FR30A",
+    "EC-HR7",
+    "EC-HR8",
+    "EC-HR8A1",
+    "EC-KH7X",
+    "EC-KH9X"
+   ]
+  },
+  {
+   "id": "2171107136",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "amazonQuery": "2171107136",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR7"
+   ]
+  },
+  {
+   "id": "2171107149",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0CJXYWM93",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR8"
+   ]
+  },
+  {
+   "id": "2171107160",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0HNJPNMHN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AR8",
+    "EC-AR9",
+    "EC-AR10",
+    "EC-HR8"
+   ]
+  },
+  {
+   "id": "2171107162",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "2171107162",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR8"
+   ]
+  },
+  {
+   "id": "2171107174",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "amazonQuery": "2171107174",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR9"
+   ]
+  },
+  {
+   "id": "2171107175",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0GXVKNQ3Z",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR9"
+   ]
+  },
+  {
+   "id": "2171107238",
+   "name": "筒型フィルター（上）",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0GTHDLTVT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PR10"
+   ]
+  },
+  {
+   "id": "2171107242",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0GTTN7ZT8",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR10",
+    "EC-SR11",
+    "EC-SR70A"
+   ]
+  },
+  {
+   "id": "2171107243",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0GTL4P3FK",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR10",
+    "EC-SR11"
+   ]
+  },
+  {
+   "id": "2171107259",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0H17KHV5N",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AR11",
+    "EC-AR50A"
+   ]
+  },
+  {
+   "id": "2172130058",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AP1",
+    "EC-AP2",
+    "EC-AS1",
+    "EC-AT2"
+   ]
+  },
+  {
+   "id": "2172130061",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-BP1",
+    "EC-BT1"
+   ]
+  },
+  {
+   "id": "2172130094",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PX120"
+   ]
+  },
+  {
+   "id": "2172130098",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779QWSBH",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PX200",
+    "EC-PX210"
+   ]
+  },
+  {
+   "id": "2172130109",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B01MY0JIIN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-DX100"
+   ]
+  },
+  {
+   "id": "2172130112",
+   "name": "HEPA（ヘパ）クリーンフィルター+筒型フィルター(上・下)",
+   "kind": "hepa",
+   "pack": 1,
+   "typeLabel": "ピンク系。ご購入時の部品から形状が変わっております。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-QX310"
+   ]
+  },
+  {
+   "id": "2172130113",
+   "name": "HEPA（ヘパ）クリーンフィルター+筒型フィルター(上・下)",
+   "kind": "hepa",
+   "pack": 1,
+   "typeLabel": "グリーン系。ご購入時の部品から形状が変わっております。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-QX310"
+   ]
+  },
+  {
+   "id": "2172130114",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ゴールド系",
+   "asin": "B077BDBSGJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-DX100"
+   ]
+  },
+  {
+   "id": "2172130115",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B01N6J5SZQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX200",
+    "EC-SX210",
+    "EC-SX310"
+   ]
+  },
+  {
+   "id": "2172130119",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-MS21T",
+    "EC-MS310",
+    "EC-MS320"
+   ]
+  },
+  {
+   "id": "2172130120",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B07496JV2R",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HX100"
+   ]
+  },
+  {
+   "id": "2172130126",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0748CRFM4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HX150"
+   ]
+  },
+  {
+   "id": "2172130129",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B0DNM2M7HN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX520"
+   ]
+  },
+  {
+   "id": "2172130130",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "イエロー系",
+   "asin": "B0748C4NYK",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX520"
+   ]
+  },
+  {
+   "id": "2172130131",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0749LVX2T",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX320",
+    "EC-SX530"
+   ]
+  },
+  {
+   "id": "2172130144",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VS310",
+    "EC-VS510"
+   ]
+  },
+  {
+   "id": "2172130147",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0GNRZKP6Y",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VS530"
+   ]
+  },
+  {
+   "id": "2172130148",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0HNW12N2C",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-MS330",
+    "EC-U100"
+   ]
+  },
+  {
+   "id": "2172210421",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX1"
+   ]
+  },
+  {
+   "id": "2172210438",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AX1",
+    "EC-BP7",
+    "EC-BT7"
+   ]
+  },
+  {
+   "id": "2172210525",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779TV1FT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CP12",
+    "EC-CT12"
+   ]
+  },
+  {
+   "id": "2172210568",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779RFNMN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FX60T",
+    "EC-LX600",
+    "EC-LX700",
+    "EC-PX600"
+   ]
+  },
+  {
+   "id": "2172210577",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0749HFZ7K",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX700"
+   ]
+  },
+  {
+   "id": "2172210578",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PX700"
+   ]
+  },
+  {
+   "id": "2172210586",
+   "name": "筒型フィルター（下）",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-G8X",
+    "EC-P8X"
+   ]
+  },
+  {
+   "id": "2172210588",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B07F71554V",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AS500"
+   ]
+  },
+  {
+   "id": "2172210589",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AS500",
+    "EC-AS700"
+   ]
+  },
+  {
+   "id": "2172210590",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AS700"
+   ]
+  },
+  {
+   "id": "2172210596",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AS510",
+    "EC-AS710"
+   ]
+  },
+  {
+   "id": "2172210597",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AS510",
+    "EC-AS710",
+    "EC-VS310",
+    "EC-VS510"
+   ]
+  },
+  {
+   "id": "2172210598",
+   "name": "筒型フィルター（下）",
+   "kind": "tube",
+   "pack": 1,
+   "amazonQuery": "2172210598",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR3S",
+    "EC-SR3SX"
+   ]
+  },
+  {
+   "id": "2172210599",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "amazonQuery": "2172210599",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VR3S",
+    "EC-VR3SX"
+   ]
+  },
+  {
+   "id": "2172210600",
+   "name": "筒型フィルター（下）",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0GL6PF7DV",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR5"
+   ]
+  },
+  {
+   "id": "2172210601",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "amazonQuery": "2172210601",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AH5",
+    "EC-AR5",
+    "EC-AR5X"
+   ]
+  },
+  {
+   "id": "2172210602",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VS530"
+   ]
+  },
+  {
+   "id": "2172210604",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0CK1JT6CC",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AR7",
+    "EC-HR7",
+    "EC-KH7X"
+   ]
+  },
+  {
+   "id": "2172210605",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0HPNC4ZWX",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AR8",
+    "EC-AR9",
+    "EC-AR10",
+    "EC-AR11",
+    "EC-AR50A",
+    "EC-FR9",
+    "EC-FR10",
+    "EC-FR11",
+    "EC-FR30A",
+    "EC-HR8",
+    "EC-HR8A1",
+    "EC-KH9X"
+   ]
+  },
+  {
+   "id": "2172210607",
+   "name": "筒型フィルター（下）",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0G439F36P",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PR9",
+    "EC-PR10"
+   ]
+  },
+  {
+   "id": "2173370342",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-BP2",
+    "EC-BT2"
+   ]
+  },
+  {
+   "id": "2173370354",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-BP3",
+    "EC-BT3"
+   ]
+  },
+  {
+   "id": "2173370369",
+   "name": "クリーンフィルター（モーター前フィルター）",
+   "kind": "motor",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KP5F",
+    "EC-KP5T"
+   ]
+  },
+  {
+   "id": "2173370371",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-BP5",
+    "EC-BT5",
+    "EC-BX5"
+   ]
+  },
+  {
+   "id": "2173370379",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-BT6",
+    "EC-BX6"
+   ]
+  },
+  {
+   "id": "2173370381",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST6"
+   ]
+  },
+  {
+   "id": "2173370389",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST7",
+    "EC-ST10"
+   ]
+  },
+  {
+   "id": "2173370390",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX1"
+   ]
+  },
+  {
+   "id": "2173370391",
+   "name": "クリーンフィルター（モーター前フィルター）",
+   "kind": "motor",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KP7F",
+    "EC-KP7T"
+   ]
+  },
+  {
+   "id": "2173370392",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX2"
+   ]
+  },
+  {
+   "id": "2173370393",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AX1",
+    "EC-BP7",
+    "EC-BT7"
+   ]
+  },
+  {
+   "id": "2173370400",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CT10"
+   ]
+  },
+  {
+   "id": "2173370403",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AX100"
+   ]
+  },
+  {
+   "id": "2173370404",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX200"
+   ]
+  },
+  {
+   "id": "2173370417",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CP11",
+    "EC-CT11"
+   ]
+  },
+  {
+   "id": "2173370418",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX210"
+   ]
+  },
+  {
+   "id": "2173370419",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AP11",
+    "EC-AP12",
+    "EC-AX110"
+   ]
+  },
+  {
+   "id": "2173370428",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "asin": "B0779SCB1Y",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST11",
+    "EC-ST12",
+    "EC-ST20"
+   ]
+  },
+  {
+   "id": "2173370441",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "asin": "B01A6D88FO",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PX120",
+    "EC-PX200"
+   ]
+  },
+  {
+   "id": "2173370442",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AX120"
+   ]
+  },
+  {
+   "id": "2173370443",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX220"
+   ]
+  },
+  {
+   "id": "2173370450",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "asin": "B01A6CZLSM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CP12",
+    "EC-CT12"
+   ]
+  },
+  {
+   "id": "2173370453",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX300",
+    "EC-WX300"
+   ]
+  },
+  {
+   "id": "2173370454",
+   "name": "吸気アレルディフェンスフィルター",
+   "kind": "intake",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-WX300"
+   ]
+  },
+  {
+   "id": "2173370455",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AX200"
+   ]
+  },
+  {
+   "id": "2173370462",
+   "name": "スポンジフィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KL10F"
+   ]
+  },
+  {
+   "id": "2173370463",
+   "name": "排気フィルター",
+   "kind": "exhaust",
+   "pack": 1,
+   "amazonQuery": "2173370463",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KL10F"
+   ]
+  },
+  {
+   "id": "2173370464",
+   "name": "クリーンフィルター",
+   "kind": "motor",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KL10F"
+   ]
+  },
+  {
+   "id": "2173370471",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-WX310"
+   ]
+  },
+  {
+   "id": "2173370472",
+   "name": "吸気アレルディフェンスフィルター",
+   "kind": "intake",
+   "pack": 1,
+   "asin": "B01NBMWIE1",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-WX310"
+   ]
+  },
+  {
+   "id": "2173370475",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "asin": "B01MEEG7F3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PX210"
+   ]
+  },
+  {
+   "id": "2173370480",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-DX100",
+    "EC-MS21T",
+    "EC-MS310"
+   ]
+  },
+  {
+   "id": "2173370481",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-NX500",
+    "EC-VX500"
+   ]
+  },
+  {
+   "id": "2173370488",
+   "name": "HEPA（ヘパ）クリーンフィルター",
+   "kind": "hepa",
+   "pack": 1,
+   "asin": "B0779RT4SX",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-NX310",
+    "EC-VX310",
+    "EC-WX310"
+   ]
+  },
+  {
+   "id": "2173370489",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX600"
+   ]
+  },
+  {
+   "id": "2173370491",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B01A6B0070",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HX100",
+    "EC-HX150",
+    "EC-SX200"
+   ]
+  },
+  {
+   "id": "2173370508",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B01M246WN4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX210",
+    "EC-SX310",
+    "EC-SX320",
+    "EC-SX520",
+    "EC-SX530"
+   ]
+  },
+  {
+   "id": "2173370515",
+   "name": "高性能プリーツフィルター（プレフィルター付）",
+   "kind": "pleat",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-G8X",
+    "EC-LX700",
+    "EC-P8X",
+    "EC-PX700",
+    "EC-VX700"
+   ]
+  },
+  {
+   "id": "2173370516",
+   "name": "プレフィルター",
+   "kind": "pre",
+   "pack": 1,
+   "asin": "B01MF75UWJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-G8X",
+    "EC-LX700",
+    "EC-P8X",
+    "EC-PX700",
+    "EC-VX700"
+   ]
+  },
+  {
+   "id": "2173370517",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FX60T",
+    "EC-LX600",
+    "EC-PX600"
+   ]
+  },
+  {
+   "id": "2173370526",
+   "name": "クリーンフィルター（モーター前フィルター）",
+   "kind": "motor",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KJ16C",
+    "EC-KP15F",
+    "EC-KP15P",
+    "EC-MP310",
+    "EC-VP510"
+   ]
+  },
+  {
+   "id": "2173370531",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0DCJ9FKSY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-A1R",
+    "EC-A1RX"
+   ]
+  },
+  {
+   "id": "2173370535",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0D1K27N7F",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AS500",
+    "EC-AS510",
+    "EC-AS700",
+    "EC-AS710"
+   ]
+  },
+  {
+   "id": "2173370541",
+   "name": "本体フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "asin": "B0G38S9D2B",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FW18"
+   ]
+  },
+  {
+   "id": "2173370542",
+   "name": "ダストカップフィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "asin": "B07F7597CQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FW18"
+   ]
+  },
+  {
+   "id": "2173370543",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B07F73TZKM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-A2XE6",
+    "EC-AH2R",
+    "EC-AR2S",
+    "EC-AR2SX",
+    "EC-AR3S",
+    "EC-AR3SX",
+    "EC-AR20BK",
+    "EC-FR5"
+   ]
+  },
+  {
+   "id": "2173370556",
+   "name": "高性能プリーツフィルター(プレフィルター1個付き)",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0C1N1V6PK",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VS310",
+    "EC-VS510"
+   ]
+  },
+  {
+   "id": "2173370557",
+   "name": "プレフィルター",
+   "kind": "pre",
+   "pack": 1,
+   "amazonQuery": "2173370557",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VS310",
+    "EC-VS510"
+   ]
+  },
+  {
+   "id": "2173370561",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "amazonQuery": "2173370561",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR3S",
+    "EC-SR3SX"
+   ]
+  },
+  {
+   "id": "2173370563",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0HHHVS3LN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-MS320",
+    "EC-MS330",
+    "EC-U100"
+   ]
+  },
+  {
+   "id": "2173370564",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B09QJQWL2J",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AH5",
+    "EC-AR5",
+    "EC-AR5X",
+    "EC-AR7",
+    "EC-HR7",
+    "EC-KH7X",
+    "EC-VR3S",
+    "EC-VR3SX"
+   ]
+  },
+  {
+   "id": "2173370565",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0BHNDX2FJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SR5"
+   ]
+  },
+  {
+   "id": "2173370566",
+   "name": "ウレタンフィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "asin": "B0FVXSGR9D",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VS530"
+   ]
+  },
+  {
+   "id": "2173370570",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0HHDB42VW",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PR9",
+    "EC-PR10",
+    "EC-SR7",
+    "EC-SR8",
+    "EC-SR9",
+    "EC-SR10",
+    "EC-SR11",
+    "EC-SR70A"
+   ]
+  },
+  {
+   "id": "2173370571",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B09QJR3GT8",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FR7"
+   ]
+  },
+  {
+   "id": "2173370576",
+   "name": "高性能プリーツフィルター",
+   "kind": "pleat",
+   "pack": 1,
+   "asin": "B0FR1WGGK3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AR8",
+    "EC-AR9",
+    "EC-AR10",
+    "EC-AR11",
+    "EC-AR50A",
+    "EC-FR9",
+    "EC-FR10",
+    "EC-HR8",
+    "EC-HR8A1",
+    "EC-KH9X"
+   ]
+  },
+  {
+   "id": "2173370580",
+   "name": "ウレタンフィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "asin": "B0FNCT8LQF",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FR11",
+    "EC-FR30A",
+    "EC-PT1",
+    "EC-PT2",
+    "EC-PT3"
+   ]
+  },
+  {
+   "id": "2173370583",
+   "name": "本体フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "asin": "B0GLXVRVBH",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-WR2",
+    "EC-XR1",
+    "EC-XR2",
+    "EC-XR3"
+   ]
+  },
+  {
+   "id": "2173370586",
+   "name": "本体フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CR1"
+   ]
+  },
+  {
+   "id": "2173440004",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AC2"
+   ]
+  },
+  {
+   "id": "2173440006",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CL20",
+    "EC-SA20"
+   ]
+  },
+  {
+   "id": "2173440010",
+   "name": "フィルター",
+   "kind": "vfilter",
+   "pack": 1,
+   "typeLabel": "ご購入時の部品から形状が変わっております。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-BC1"
+   ]
+  },
+  {
+   "id": "2173440014",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CT10"
+   ]
+  },
+  {
+   "id": "2173440019",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779VXS54",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CP11",
+    "EC-CT11"
+   ]
+  },
+  {
+   "id": "2173440032",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST20"
+   ]
+  },
+  {
+   "id": "2173440033",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "シルバー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST20"
+   ]
+  },
+  {
+   "id": "2173440034",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST20"
+   ]
+  },
+  {
+   "id": "2173440045",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B01NCO8WS2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX500"
+   ]
+  },
+  {
+   "id": "2173440047",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ブルー系",
+   "asin": "B01N2W8C6F",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX500"
+   ]
+  },
+  {
+   "id": "2173440049",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B01N1UN6WO",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-NX500"
+   ]
+  },
+  {
+   "id": "2173440069",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779XL1KN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-VX600"
+   ]
+  },
+  {
+   "id": "2173950796",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B077B9GRKT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST3",
+    "EC-ST5"
+   ]
+  },
+  {
+   "id": "2173951101",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-KL10F"
+   ]
+  },
+  {
+   "id": "2173951224",
+   "name": "筒型フィルター（上）",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-G8X",
+    "EC-P8X"
+   ]
+  },
+  {
+   "id": "2173951228",
+   "name": "筒型フィルター(上)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B077B78FL7",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-A1R",
+    "EC-A1RX",
+    "EC-A2XE6",
+    "EC-AH2R",
+    "EC-AR2S",
+    "EC-AR2SX",
+    "EC-AR3S",
+    "EC-AR3SX",
+    "EC-AR20BK",
+    "EC-FR5",
+    "EC-FR7"
+   ]
+  },
+  {
+   "id": "2173951419",
+   "name": "筒型フィルター（上）",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0GJPV5HKL",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PT1",
+    "EC-PT2",
+    "EC-PT3"
+   ]
+  },
+  {
+   "id": "2174070016",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST6"
+   ]
+  },
+  {
+   "id": "2174070018",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779VXR5Z",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST7",
+    "EC-ST10"
+   ]
+  },
+  {
+   "id": "2174070025",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779YB6C6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST11"
+   ]
+  },
+  {
+   "id": "2174070027",
+   "name": "筒型フィルター",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779T32P7",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST12"
+   ]
+  },
+  {
+   "id": "2174070028",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779S1WKF",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PX200",
+    "EC-PX210"
+   ]
+  },
+  {
+   "id": "2174070029",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-ST20"
+   ]
+  },
+  {
+   "id": "2174070032",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B0DNLZPDVQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-DX100"
+   ]
+  },
+  {
+   "id": "2174070036",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ゴールド系",
+   "asin": "B0779RQB3M",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-DX100"
+   ]
+  },
+  {
+   "id": "2174070037",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ゴールド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX200"
+   ]
+  },
+  {
+   "id": "2174070038",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX200"
+   ]
+  },
+  {
+   "id": "2174070039",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ブルー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX200"
+   ]
+  },
+  {
+   "id": "2174070040",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B09Z6N4GVL",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-MS21T",
+    "EC-MS310",
+    "EC-MS320",
+    "EC-MS330",
+    "EC-U100"
+   ]
+  },
+  {
+   "id": "2174070041",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0748CN2K2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HX100",
+    "EC-SX210",
+    "EC-SX310"
+   ]
+  },
+  {
+   "id": "2174070042",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ゴールド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HX150"
+   ]
+  },
+  {
+   "id": "2174070043",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HX150",
+    "EC-SX320",
+    "EC-SX530"
+   ]
+  },
+  {
+   "id": "2174070044",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B0747VQPDT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX520"
+   ]
+  },
+  {
+   "id": "2174070045",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "イエロー系",
+   "asin": "B0748GT93F",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-SX520"
+   ]
+  },
+  {
+   "id": "2174070046",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0779Q3XGS",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-A1R",
+    "EC-A1RX",
+    "EC-A2XE6",
+    "EC-AH2R",
+    "EC-AR2S",
+    "EC-AR2SX",
+    "EC-AR3S",
+    "EC-AR3SX",
+    "EC-AR20BK"
+   ]
+  },
+  {
+   "id": "2174070047",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "amazonQuery": "2174070047",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FR5"
+   ]
+  },
+  {
+   "id": "2174070048",
+   "name": "筒型フィルター(下)",
+   "kind": "tube",
+   "pack": 1,
+   "asin": "B0GHXJQNPJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FR7"
+   ]
+  },
+  {
+   "id": "2174070049",
+   "name": "筒型フィルター（下）",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B0FR4MSM7W",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PT1",
+    "EC-PT2",
+    "EC-PT3"
+   ]
+  },
+  {
+   "id": "2174070050",
+   "name": "筒型フィルター（下）",
+   "kind": "tube",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "asin": "B0FQ576W7M",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-PT1",
+    "EC-PT2",
+    "EC-PT3"
+   ]
+  },
+  {
+   "id": "2179320027",
+   "name": "バッテリー(ニッケル水素電池)",
+   "kind": "battery",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-FW18"
+   ]
+  },
+  {
+   "id": "2179320035",
+   "name": "バッテリー（リチウムイオン電池）",
+   "kind": "battery",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-WR2",
+    "EC-XR1",
+    "EC-XR2",
+    "EC-XR3"
+   ]
+  },
+  {
+   "id": "2179320036",
+   "name": "バッテリー（リチウムイオン電池）",
+   "kind": "battery",
+   "pack": 1,
+   "asin": "B0GQ29FH5D",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-WR2",
+    "EC-XR2",
+    "EC-XR3"
+   ]
+  },
+  {
+   "id": "2179320037",
+   "name": "バッテリー（リチウムイオン電池）",
+   "kind": "battery",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-CR1"
+   ]
+  },
+  {
+   "id": "BY-5SB",
+   "name": "バッテリー(リチウムイオン電池)",
+   "kind": "battery",
+   "pack": 1,
+   "price": 8800,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-A2XE6",
+    "EC-AH5",
+    "EC-AH50S",
+    "EC-AR20BK"
+   ]
+  },
+  {
+   "id": "BY-5SC17",
+   "name": "バッテリー(リチウムイオン電池)",
+   "kind": "battery",
+   "pack": 1,
+   "typeLabel": "製品に同梱されているバッテリーと同じ性能です。",
+   "price": 10890,
+   "asin": "B0CSFK9W4B",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-A1R",
+    "EC-A1RX",
+    "EC-AH2R",
+    "EC-AP500",
+    "EC-AP700",
+    "EC-AR2S",
+    "EC-AR2SX",
+    "EC-AR3S",
+    "EC-AR3SX",
+    "EC-AR5",
+    "EC-AR5X",
+    "EC-AR7",
+    "EC-AR8",
+    "EC-AR9",
+    "EC-AR10",
+    "EC-AR11",
+    "EC-AR50A",
+    "EC-AS500",
+    "EC-AS510",
+    "EC-AS700",
+    "EC-AS710",
+    "EC-FR5",
+    "EC-FR7",
+    "EC-FR9",
+    "EC-FR10",
+    "EC-FR11",
+    "EC-FR30A",
+    "EC-KH7X",
+    "EC-KH9X",
+    "EC-KR1",
+    "EC-KR2",
+    "EC-KR3",
+    "EC-KR50A",
+    "EC-SX200",
+    "EC-SX210",
+    "EC-SX310",
+    "EC-SX320",
+    "EC-SX520",
+    "EC-SX530",
+    "EC-VR3S",
+    "EC-VR3SX",
+    "EC-Y50KR"
+   ]
+  },
+  {
+   "id": "BY-5SC25",
+   "name": "バッテリー(リチウムイオン電池)",
+   "kind": "battery",
+   "pack": 1,
+   "typeLabel": "最長連続運転時間・充電時間はBY-5SC17よりも長くなります。",
+   "price": 11880,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-AR7",
+    "EC-AR8",
+    "EC-AR9",
+    "EC-AR10",
+    "EC-AR11",
+    "EC-AR50A",
+    "EC-FR7",
+    "EC-FR9",
+    "EC-FR10",
+    "EC-FR11",
+    "EC-FR30A",
+    "EC-KH7X",
+    "EC-KH9X",
+    "EC-KR1",
+    "EC-KR2",
+    "EC-KR3",
+    "EC-KR50A",
+    "EC-Y50KR"
+   ]
+  },
+  {
+   "id": "BY-7SC17",
+   "name": "バッテリー(リチウムイオン電池)",
+   "kind": "battery",
+   "pack": 1,
+   "typeLabel": "最長連続運転時間・充電時間はBY-7SC25よりも短くなります。",
+   "price": 14850,
+   "asin": "B0CSFX188S",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HR7",
+    "EC-HR8",
+    "EC-HR8A1",
+    "EC-KR70A",
+    "EC-PR9",
+    "EC-PR10",
+    "EC-SR3S",
+    "EC-SR3SX",
+    "EC-SR5",
+    "EC-SR7",
+    "EC-SR8",
+    "EC-SR9",
+    "EC-SR10",
+    "EC-SR11",
+    "EC-SR70A"
+   ]
+  },
+  {
+   "id": "BY-7SC25",
+   "name": "バッテリー(リチウムイオン電池)",
+   "kind": "battery",
+   "pack": 1,
+   "typeLabel": "製品に同梱されているバッテリーと同じ性能です。",
+   "price": 15840,
+   "asin": "B0CSFWXTF5",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページには交換めやすの記載がありません。",
+   "models": [
+    "EC-HR7",
+    "EC-HR8",
+    "EC-HR8A1",
+    "EC-KR70A",
+    "EC-PR9",
+    "EC-PR10",
+    "EC-SR7",
+    "EC-SR8",
+    "EC-SR9",
+    "EC-SR10",
+    "EC-SR11",
+    "EC-SR70A"
+   ]
+  }
+ ]
+}

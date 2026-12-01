@@ -41,6 +41,17 @@ const KINDS = {
   packing:  { label: 'パッキン', cls: 'b-air', order: 3 },
   steam:    { label: '蒸気口・蒸気キャップ', cls: 'b-air', order: 4 },
   acc:      { label: '付属品・その他', cls: 'b-disp', order: 9 },
+  lint:     { label: '糸くずフィルター', cls: 'b-care', order: 1 },
+  dry:      { label: '乾燥フィルター', cls: 'b-dust', order: 2 },
+  intake:   { label: '吸気フィルター', cls: 'b-air', order: 3 },
+  exhaust:  { label: '排気フィルター', cls: 'b-air', order: 3 },
+  bath:     { label: 'ふろ水フィルター', cls: 'b-disp', order: 5 },
+  valve:    { label: '給水弁フィルター', cls: 'b-disp', order: 6 },
+  tank:     { label: 'タンクフィルター', cls: 'b-disp', order: 7 },
+  hepa:     { label: 'HEPAクリーンフィルター', cls: 'b-dust', order: 2 },
+  tube:     { label: '筒型フィルター', cls: 'b-care', order: 1 },
+  pleat:    { label: '高性能プリーツフィルター', cls: 'b-dust', order: 2 },
+  motor:    { label: 'クリーンフィルター（モーター前）', cls: 'b-air', order: 3 },
 };
 
 // ---------- データ読み込み ----------
@@ -301,14 +312,14 @@ ${buckets.map(b => { const xs = ps.filter(b.test); return xs.length ? `<tr><th>$
   const FIX = ds.answerKinds || ['vapor', 'humid', 'humidpre', 'pre', 'ag', 'dust', 'deo', 'combo', 'set', 'pfilter', 'vfilter', 'filter'];
   const isPrim = p => (ds.primaryKinds || []).includes(p.kind);
   const fixParts = ps.filter(p => FIX.includes(p.kind)).sort((a, b) => (ds.answerPrimaryFirst ? isPrim(b) - isPrim(a) : 0) || lifeMonths(a.life) - lifeMonths(b.life)).slice(0, 5);
-  const fixLabel = p => p.kind === 'vapor' ? `気化フィルター（${p.type === 'care' ? 'お手入れ' : '使い捨て'}）` : ['pfilter', 'vfilter'].includes(p.kind) && p.name !== KINDS[p.kind].label ? `${KINDS[p.kind].label}（${p.name}）` : KINDS[p.kind].label;
+  const fixLabel = p => ds.hideLife ? p.name : p.kind === 'vapor' ? `気化フィルター（${p.type === 'care' ? 'お手入れ' : '使い捨て'}）` : ['pfilter', 'vfilter'].includes(p.kind) && p.name !== KINDS[p.kind].label ? `${KINDS[p.kind].label}（${p.name}）` : KINDS[p.kind].label;
   const vaporBoth = fixParts.some(p => p.kind === 'vapor' && p.type === 'care') && fixParts.some(p => p.kind === 'vapor' && p.type === 'disposable');
   const allLong = !ds.hideLife && fixParts.every(p => p.life && ['year', 'season', 'none'].includes(p.life.unit) && lifeMonths(p.life) >= 60);
   const answerHtml = fixParts.length ? `<div class="answer">
 <p class="answer-h">${esc(ds.answerTitle || 'フィルターが汚れた・臭うときに確認する部品')}</p>
 <ul class="answer-list">${fixParts.map(p => `<li><span>${esc(fixLabel(p))}：<a class="pn" href="${partUrl(p.id)}">${p.id}</a><span class="sub">${ds.hideLife ? (p.price || p.typeLabel ? `（${[p.price ? yen(p.price) : '', p.typeLabel ? esc(p.typeLabel) : ''].filter(Boolean).join('・')}）` : '') : `（交換のめやす：${esc(lifeLabel(p))}${p.price ? `・${yen(p.price)}` : ''}）`}</span></span>${amzBtn(ds, p, 'Amazon', 'btn-amz btn-xs')}</li>`).join('')}</ul>
-${ds.hideLife && fixParts.length > 1 ? '<p>同じ種類の部品が2つ以上あるときは、本体の色などによって使う部品が違います。カッコ内の説明を確認してください。</p>' : ''}${vaporBoth ? '<p>気化フィルターは「お手入れタイプ」か「使い捨てタイプ」の<strong>どちらか一方</strong>を使います。お手入れタイプの「最大5シーズン」は、月1回のクエン酸洗浄をした場合の目安です。</p>' : ''}${allLong ? '<p>この機種のフィルターは、どれも交換の間隔が長い（または交換不要の）部品です。汚れやニオイが気になるときは、買い替える前に取扱説明書のお手入れ方法を確認してください。</p>' : ''}
-<p class="sub">${ds.hideLife ? '価格はメーカー公表の希望小売価格（税込）です。そのほかの部品と購入先は下の表にあります。' : `${ds.answerPrimaryFirst ? '' : '交換のめやすの短い順。'}めやすはメーカー公表の値です。価格と購入先は下の表にあります。`}</p>
+${ds.hideLife && new Set(fixParts.map(p => p.kind)).size < fixParts.length ? '<p>同じ種類の部品が2つ以上あるときは、部品名とカッコ内の説明（上・下、本体色など）を確認してください。</p>' : ''}${vaporBoth ? '<p>気化フィルターは「お手入れタイプ」か「使い捨てタイプ」の<strong>どちらか一方</strong>を使います。お手入れタイプの「最大5シーズン」は、月1回のクエン酸洗浄をした場合の目安です。</p>' : ''}${allLong ? '<p>この機種のフィルターは、どれも交換の間隔が長い（または交換不要の）部品です。汚れやニオイが気になるときは、買い替える前に取扱説明書のお手入れ方法を確認してください。</p>' : ''}
+<p class="sub">${ds.hideLife ? (fixParts.some(p => p.price) ? '価格はメーカー公表の希望小売価格（税込）です。そのほかの部品と購入先は下の表にあります。' : '部品番号はメーカー公式の別売品情報の記載です。購入先は下の表にあります。') : `${ds.answerPrimaryFirst ? '' : '交換のめやすの短い順。'}めやすはメーカー公表の値です。価格と購入先は下の表にあります。`}</p>
 </div>` : '';
   const srcUrl = m.source || ds.sourceUrl || maker.officialShop;
   const srcName = ds.modelSourceLabel ? ds.modelSourceLabel.replace('{id}', m.id) : ds.modelSourceName ? ds.modelSourceName.replace('{id}', m.id) : m.source ? `${maker.name} ${m.id} 取扱説明書（PDF）` : ds.sourceName || `${maker.name} 公式 別売部品ページ`;
@@ -453,7 +464,7 @@ function topPage() {
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
 </section>
 
 <h2 class="h2">収録しているメーカー</h2>
@@ -871,6 +882,17 @@ ${cfg.contactUrl ? `<p><a class="btn-off" href="${esc(cfg.contactUrl)}" rel="noo
     body: `<h1 class="h1">ページが見つかりません</h1><p>型番で検索するか、${datasets.map(d => `<a href="${makerUrl(d)}">${esc(d.maker.name)}の機種一覧</a>`).join('・')}から探してください。</p>` }));
 }
 
+// メーカーの注記に「〇〇の代用品／代替品」とある旧部品番号 → 今の部品（旧番号で検索しても見つかるように）
+// 旧番号がサイトに部品ページを持つもの、2つ以上の部品の代用品になっているものは除く
+function oldPartMap() {
+  const cand = {};
+  for (const p of allParts) {
+    if (!p.typeLabel || !/代用品|代替品/.test(p.typeLabel)) continue;
+    for (const old of p.typeLabel.match(/[A-Z]{2}-[A-Z0-9]+|\d{10}/g) || []) if (!partIndex[old]) (cand[old] ||= new Set()).add(p);
+  }
+  return Object.fromEntries(Object.entries(cand).filter(([, xs]) => xs.size === 1).map(([old, xs]) => [old, [...xs][0]]));
+}
+
 // ---------- アセット ----------
 function assets() {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
@@ -880,6 +902,7 @@ function assets() {
     ...datasets.flatMap(ds => ds.modelList.map(m => ({ k: m.id, u: modelUrl(ds, m.id), t: 'm', s: `${ds.maker.name}・${m.series.name}` }))),
     ...datasets.flatMap(ds => Object.entries(ds.aliases || {}).filter(([, id]) => ds.hasPage.has(id)).map(([a, id]) => ({ k: a, u: modelUrl(ds, id), t: 'm', s: `${ds.maker.name} ${id}（型式 ${a}）` }))),
     ...allParts.map(p => ({ k: p.id, u: partUrl(p.id), t: 'p', s: `${p.maker.name} ${p.name}（${shortType(p)}）` })),
+    ...Object.entries(oldPartMap()).map(([old, p]) => ({ k: old, u: partUrl(p.id), t: 'p', s: `${p.maker.name} ${p.id} ${p.name}（${old} の代用品・メーカー公表）` })),
   ];
   fs.writeFileSync(path.join(OUT, 'search-index.json'), JSON.stringify(index));
 }
