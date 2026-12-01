@@ -4,5 +4,7 @@ document.addEventListener('click', function (e) {
   if (!a || a.host === location.host || typeof gtag !== 'function') return;
   var shop = /amazon\./.test(a.host) ? 'amazon' : /rakuten\./.test(a.host) ? 'rakuten' : 'other';
   var pn = (a.closest('tr,li,.buy') || document).querySelector('.pn');
-  gtag('event', 'outbound_shop_click', { shop: shop, part: pn ? pn.textContent.trim() : '', page: location.pathname });
+  var tag = '';
+  try { tag = new URL(a.href).searchParams.get('tag') || ''; } catch (err) {}
+  gtag('event', 'outbound_shop_click', { shop: shop, part: pn ? pn.textContent.trim() : '', page: location.pathname, tag: tag });
 });

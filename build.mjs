@@ -76,6 +76,11 @@ function prepare(ds) {
 }
 
 // shared: true の部品は、別のデータセットに本体（部品ページ）がある。部品ページは1つだけ作り、そこに適用機種を追記する
+// amazonTags の書き間違い（存在しないデータセット名、-22 で終わらないID）を止める
+for (const [k, v] of Object.entries(cfg.amazonTags || {})) {
+  if (!datasets.some(d => d.maker.id === k)) throw new Error(`amazonTags のキーがデータセットにない: ${k}`);
+  if (!/^[a-z0-9-]+-22$/.test(v)) throw new Error(`amazonTags の値がトラッキングIDの形でない: ${k}=${v}`);
+}
 const allParts = datasets.flatMap(d => d.parts.filter(p => !p.shared).map(p => ({ ...p, ds: d })));
 const partIndex = Object.fromEntries(allParts.map(p => [p.id, p]));
 const sharedUse = {};
@@ -89,10 +94,12 @@ for (const d of datasets) for (const p of d.parts.filter(p => p.shared)) {
 // ---------- ユーティリティ ----------
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const yen = n => '¥' + n.toLocaleString('ja-JP');
-const amazonUrl = q => {
+// トラッキングID：site.config.json の amazonTags にデータセット（maker.id）ごとのIDがあればそれを、なければ amazonTag を使う
+const tagFor = makerId => ((cfg.amazonTags || {})[makerId]) || cfg.amazonTag;
+const amazonUrl = (q, tag = cfg.amazonTag) => {
   const u = new URL('https://www.amazon.co.jp/s');
   u.searchParams.set('k', q);
-  if (cfg.amazonTag) u.searchParams.set('tag', cfg.amazonTag);
+  if (tag) u.searchParams.set('tag', tag);
   return u.toString();
 };
 const slug = s => s.toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '');
@@ -110,10 +117,11 @@ const fmtDate = d => d.replace(/-/g, '/');
 // 部品に asin（data-src/asins.json）があれば商品ページへ、なければ部品番号で検索
 const ASINS = fs.existsSync(path.join(ROOT, 'data-src/asins.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data-src/asins.json'), 'utf8')) : {};
 const partAmazonUrl = (makerName, p) => {
+  const tag = tagFor(p.maker && p.maker.id);
   const asin = p.asin || ASINS[p.id];
-  if (!asin) return amazonUrl(p.amazonQuery || `${makerName} ${p.id}`);
+  if (!asin) return amazonUrl(p.amazonQuery || `${makerName} ${p.id}`, tag);
   const u = new URL(`https://www.amazon.co.jp/dp/${asin}`);
-  if (cfg.amazonTag) u.searchParams.set('tag', cfg.amazonTag);
+  if (tag) u.searchParams.set('tag', tag);
   return u.toString();
 };
 // 購入ボックス：部品ごとに価格・交換めやす・Amazonボタン
