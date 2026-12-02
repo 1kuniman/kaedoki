@@ -52,6 +52,10 @@ const KINDS = {
   tube:     { label: '筒型フィルター', cls: 'b-care', order: 1 },
   pleat:    { label: '高性能プリーツフィルター', cls: 'b-dust', order: 2 },
   motor:    { label: 'クリーンフィルター（モーター前）', cls: 'b-air', order: 3 },
+  remote:   { label: 'リモコン', cls: 'b-care', order: 1 },
+  acfilter: { label: 'エアーフィルター', cls: 'b-dust', order: 2 },
+  pcu:      { label: 'プラズマクラスターイオン発生ユニット', cls: 'b-air', order: 3 },
+  acclean:  { label: '空気清浄・脱臭フィルター', cls: 'b-air', order: 4 },
 };
 
 // ---------- データ読み込み ----------
@@ -472,7 +476,7 @@ function topPage() {
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
 </section>
 
 <h2 class="h2">収録しているメーカー</h2>

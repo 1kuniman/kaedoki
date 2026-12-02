@@ -79,7 +79,7 @@
 ## シャープ加湿機のデータ
 
 `data/sharp-humidifier.json` は `data-src/sharp-humidifier-build.mjs` から作る（`node data-src/sharp-humidifier-build.mjs`）。
-`data/sharp-washer.json`・`data/sharp-cleaner.json` も同じ（`data-src/sharp-washer-build.mjs`・`data-src/sharp-cleaner-build.mjs`。Amazonの確認結果は `data-src/sharp-*-amazon.json`）。
+`data/sharp-washer.json`・`data/sharp-cleaner.json`・`data/sharp-aircon.json` も同じ（`data-src/sharp-washer-build.mjs`・`data-src/sharp-cleaner-build.mjs`・`data-src/sharp-aircon-build.mjs`。Amazonの確認結果は `data-src/sharp-*-amazon.json`）。
 `data/sharp-heater.json`・`data/sharp-ricecooker.json` も同じ（`data-src/sharp-heater-build.mjs`・`data-src/sharp-ricecooker-build.mjs`。取得した内容は `data-src/*-options.tsv`）。
 部品に `noAmazon: true` があるとAmazonのボタンを出さない（検索しても出品が見つからなかった部品）。`amazonQuery` があると、その語でAmazonを検索する。
 データセットの `hideLife: true` は交換めやすの欄を出さない（メーカーが交換めやすを公表していない製品）。`answerKinds`・`answerTitle` は機種ページ冒頭の囲みに出す部品の種類と見出し。
