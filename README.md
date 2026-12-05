@@ -14,7 +14,7 @@
 
 1. ドメイン取得後、`site.config.json` の `siteUrl` を本番URLに変更
 2. GitHub に push → Vercel で Import（`vercel.json` があるので設定不要）
-3. Search Console に登録して `/sitemap.xml` を送信
+3. Search Console に登録して `/sitemap.xml` を送信（`/sitemap.xml` はサイトマップインデックスで、中身は `/sitemaps/core.xml`・データセットごとの機種ページ `/sitemaps/<データセット>.xml`・部品ページ `/sitemaps/parts-<データセット>.xml`。カテゴリごとのインデックス数を Search Console で見るため）
 4. Amazonアソシエイトに登録し、トラッキングID（例：`xxxxx-22`）を `amazonTag` に入れて再デプロイ
 5. Googleフォーム等でお問い合わせフォームを作り、URLを `contactUrl` に入れる
 
@@ -81,6 +81,7 @@
 `data/sharp-humidifier.json` は `data-src/sharp-humidifier-build.mjs` から作る（`node data-src/sharp-humidifier-build.mjs`）。
 `data/sharp-fridge.json`・`data/sharp-pcig.json` は `data-src/sharp-grouped-lib.mjs`（共通処理）を使う `data-src/sharp-fridge-build.mjs`・`data-src/sharp-pcig-build.mjs` から作る。
 `data/sharp-washer.json`・`data/sharp-cleaner.json`・`data/sharp-aircon.json` も同じ（`data-src/sharp-washer-build.mjs`・`data-src/sharp-cleaner-build.mjs`・`data-src/sharp-aircon-build.mjs`。Amazonの確認結果は `data-src/sharp-*-amazon.json`）。
+`data/sharp-dehumid.json`（除湿機）・`data/sharp-fan.json`（扇風機・イオンファン・サーキュレーター）・`data/sharp-hotcook.json`（ホットクック）・`data/sharp-healsio.json`（ヘルシオ）は `data-src/sharp-grouped-lib.mjs` を使う `data-src/sharp-<名前>-build.mjs` から作る（2026-12-06追加）。ほかのデータセットと同じ部品番号は `data-src/sharp-shared-parts.json` に書き、価格は先にあるデータセットの値を使う。
 `data/sharp-heater.json`・`data/sharp-ricecooker.json` も同じ（`data-src/sharp-heater-build.mjs`・`data-src/sharp-ricecooker-build.mjs`。取得した内容は `data-src/*-options.tsv`）。
 部品に `noAmazon: true` があるとAmazonのボタンを出さない（検索しても出品が見つからなかった部品）。`amazonQuery` があると、その語でAmazonを検索する。
 データセットの `hideLife: true` は交換めやすの欄を出さない（メーカーが交換めやすを公表していない製品）。`answerKinds`・`answerTitle` は機種ページ冒頭の囲みに出す部品の種類と見出し。

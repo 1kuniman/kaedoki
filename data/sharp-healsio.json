@@ -1,0 +1,2503 @@
+{
+ "maker": {
+  "id": "sharp-healsio",
+  "name": "シャープ",
+  "navName": "シャープ ヘルシオ",
+  "nameFull": "シャープ",
+  "category": "ヘルシオ（ウォーターオーブン）",
+  "modelLabelHint": "形名は本体の扉を開けた内側や側面に貼られたラベルと、取扱説明書の表紙に書かれています。「AX-」から始まる英数字です。",
+  "modelNote": "形名の末尾の「-W」「-R」「-B」などは本体色を表す記号です。検索するときは省いて入力してください。本体色によって部品番号が違うものがあります。",
+  "partsPolicy": "シャープ公式の別売品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「ヘルシオ（ウォーターオーブン） 別売オプション品」の内容です（取扱説明書・クックブック類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは、部品番号で検索して出品が見つかった部品にだけ付けています（2026/12/06確認）。",
+  "officialShop": "https://jp.sharp/support/healsio/option.html",
+  "genuineNote": "純正品は商品名に部品番号と「シャープ」「純正」が入っています。部品番号が「350 421 0145」のように区切って書かれていることもあるので、数字が同じかを照合してください。"
+ },
+ "checkedAt": "2026-12-06",
+ "sourceUrl": "https://jp.sharp/support/healsio/option.html",
+ "sourceName": "シャープ ヘルシオ（ウォーターオーブン） 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/healsio/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "部品",
+ "modelTitle": "{id} の水タンク・つゆ受け・角皿｜部品番号（シャープ ヘルシオ）",
+ "makerH1": "シャープ ヘルシオの水タンク・つゆ受け・角皿 機種別一覧",
+ "makerTitle": "シャープ ヘルシオの交換部品 型番別一覧｜AX-シリーズ86機種の水タンク・つゆ受け・角皿",
+ "makerDesc": "シャープのヘルシオ（ウォーターオーブン、AX-シリーズ）の水タンク・つゆ受け・角皿・調理網を型番から探せます。86機種それぞれに合う純正部品の部品番号を、メーカー公式の別売品情報から一覧にしています。",
+ "primaryKinds": [
+  "wtank",
+  "tsuyu",
+  "tray",
+  "rack"
+ ],
+ "answerKinds": [
+  "wtank",
+  "tsuyu",
+  "tray",
+  "rack"
+ ],
+ "answerTitle": "水タンク・つゆ受け・角皿を買い替えるときの部品",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^AX-\\d",
+   "key": "num",
+   "name": "AX-1000・2000"
+  },
+  {
+   "re": "^AX-[A-H]",
+   "key": "ah",
+   "name": "AX-A〜H（AX-AW500・CA450・GX3・HC4ほか）"
+  },
+  {
+   "re": "^AX-[J-R]",
+   "key": "jr",
+   "name": "AX-J〜R（AX-LSX3D・MP300・PX3・RS1Dほか）"
+  },
+  {
+   "re": "^AX-[S-X]",
+   "key": "sx",
+   "name": "AX-S〜X（AX-SA100・UA30・XA30・XW600ほか）"
+  }
+ ],
+ "parts": [
+  {
+   "id": "3501101005",
+   "name": "つゆ受けカバー",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "つゆ受けと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-G1",
+    "AX-GX1",
+    "AX-GX2",
+    "AX-L1",
+    "AX-PX1",
+    "AX-PX2",
+    "AX-S1",
+    "AX-X1",
+    "AX-X2"
+   ]
+  },
+  {
+   "id": "3501101034",
+   "name": "つゆ受けカバー",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系、つゆ受けと組み合わせてご使用下さい。",
+   "amazonQuery": "3501101034",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-PX1"
+   ]
+  },
+  {
+   "id": "3501101055",
+   "name": "つゆ受けカバー",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系、つゆ受けと組み合わせてご使用下さい。",
+   "asin": "B077B9GSH4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GX2",
+    "AX-PX2"
+   ]
+  },
+  {
+   "id": "3501101063",
+   "name": "つゆ受けカバー",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系、つゆ受けと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GX3",
+    "AX-PX3"
+   ]
+  },
+  {
+   "id": "3501101064",
+   "name": "つゆ受けカバー",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系、つゆ受けと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GX3",
+    "AX-PX3"
+   ]
+  },
+  {
+   "id": "3501110001",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC1"
+   ]
+  },
+  {
+   "id": "3501110002",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "asin": "B0779VF46X",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC2"
+   ]
+  },
+  {
+   "id": "3501110005",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HT2",
+    "AX-HT3",
+    "AX-HT4"
+   ]
+  },
+  {
+   "id": "3501110010",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-2000",
+    "AX-HC4"
+   ]
+  },
+  {
+   "id": "3501110023",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "3501110023",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MX1",
+    "AX-MX2"
+   ]
+  },
+  {
+   "id": "3501110026",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "つゆ受けカバーと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-G1",
+    "AX-GX1",
+    "AX-GX2",
+    "AX-L1",
+    "AX-PX1",
+    "AX-PX2",
+    "AX-S1",
+    "AX-X1",
+    "AX-X2"
+   ]
+  },
+  {
+   "id": "3501110027",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系、つゆ受けカバーと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-PX1"
+   ]
+  },
+  {
+   "id": "3501110029",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B01MY0JIJ7",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA200",
+    "AX-CA300",
+    "AX-CX1",
+    "AX-CX2",
+    "AX-CX3"
+   ]
+  },
+  {
+   "id": "3501110030",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX1",
+    "AX-CX2"
+   ]
+  },
+  {
+   "id": "3501110032",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系、つゆ受けカバーと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GX2",
+    "AX-PX2"
+   ]
+  },
+  {
+   "id": "3501110035",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系、つゆ受けカバーと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GX3",
+    "AX-PX3"
+   ]
+  },
+  {
+   "id": "3501110036",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系、つゆ受けカバーと組み合わせてご使用下さい。",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GX3",
+    "AX-PX3"
+   ]
+  },
+  {
+   "id": "3501110038",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA1",
+    "AX-CA100"
+   ]
+  },
+  {
+   "id": "3501110039",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3501110042",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GA1",
+    "AX-GA100",
+    "AX-SP1"
+   ]
+  },
+  {
+   "id": "3501110043",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GA1",
+    "AX-GA100",
+    "AX-SP1"
+   ]
+  },
+  {
+   "id": "3501110045",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B01MT1DNS5",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-BK460",
+    "AX-CA1",
+    "AX-CA100",
+    "AX-CA200",
+    "AX-CA300",
+    "AX-CA450",
+    "AX-CA600",
+    "AX-CX3"
+   ]
+  },
+  {
+   "id": "3501110046",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MX3",
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3501110047",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-M1",
+    "AX-MX1",
+    "AX-MX2",
+    "AX-MX3",
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3501110048",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XP1WF",
+    "AX-XP100"
+   ]
+  },
+  {
+   "id": "3501110049",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B0748D75XQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MP200",
+    "AX-SP200",
+    "AX-XP2WF",
+    "AX-XP200"
+   ]
+  },
+  {
+   "id": "3501110050",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B07494473C",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AW500",
+    "AX-MP200",
+    "AX-SP200",
+    "AX-XP200",
+    "AX-XW500"
+   ]
+  },
+  {
+   "id": "3501110051",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AP300",
+    "AX-XW300"
+   ]
+  },
+  {
+   "id": "3501110052",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AP300",
+    "AX-XW300"
+   ]
+  },
+  {
+   "id": "3501110053",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MP300",
+    "AX-SP300"
+   ]
+  },
+  {
+   "id": "3501110054",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0747JRXLY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS400",
+    "AX-AS500",
+    "AX-AW400",
+    "AX-MP300",
+    "AX-XW400"
+   ]
+  },
+  {
+   "id": "3501110055",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS400",
+    "AX-AS500",
+    "AX-AW400",
+    "AX-XW400"
+   ]
+  },
+  {
+   "id": "3501110056",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B07F7G7ZH4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA400"
+   ]
+  },
+  {
+   "id": "3501110060",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AW500",
+    "AX-XW500"
+   ]
+  },
+  {
+   "id": "3501110061",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XS500"
+   ]
+  },
+  {
+   "id": "3501110062",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XS500"
+   ]
+  },
+  {
+   "id": "3501110063",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-X10",
+    "AX-XA10",
+    "AX-XA20",
+    "AX-XW600"
+   ]
+  },
+  {
+   "id": "3501110064",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AW600"
+   ]
+  },
+  {
+   "id": "3501110065",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XJ1",
+    "AX-XJ600"
+   ]
+  },
+  {
+   "id": "3501110066",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XV6E7"
+   ]
+  },
+  {
+   "id": "3501110067",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AJ1",
+    "AX-UA20",
+    "AX-UA30",
+    "AX-WXE8"
+   ]
+  },
+  {
+   "id": "3501110068",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-UA20",
+    "AX-UA30"
+   ]
+  },
+  {
+   "id": "3501110069",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HA20",
+    "AX-N1B",
+    "AX-NS1A",
+    "AX-RA20",
+    "AX-RS1A",
+    "AX-RS1B",
+    "AX-RS1C",
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "3501110070",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "シルバー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-RA20",
+    "AX-RS1A"
+   ]
+  },
+  {
+   "id": "3501110071",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HA20",
+    "AX-NS1A",
+    "AX-RS1B",
+    "AX-RS1C",
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "3501110072",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系(-R)、ブラウン系(-T)用",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XA30"
+   ]
+  },
+  {
+   "id": "3501110073",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "シルバー系(-S)用",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XA30"
+   ]
+  },
+  {
+   "id": "3501110074",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "レッド系(-R)/ブラウン系(-T)用",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3A"
+   ]
+  },
+  {
+   "id": "3501110075",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "シルバー系(-S)用",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3A"
+   ]
+  },
+  {
+   "id": "3501110076",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ブラック系(-B)用",
+   "asin": "B0FQTHYNHS",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D"
+   ]
+  },
+  {
+   "id": "3501110077",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系(-W)用",
+   "amazonQuery": "3501110077",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D"
+   ]
+  },
+  {
+   "id": "3501110078",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0H62DYPRW",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-N1C",
+    "AX-N1D"
+   ]
+  },
+  {
+   "id": "3501110079",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0H61SFZ4G",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-N1C",
+    "AX-N1D"
+   ]
+  },
+  {
+   "id": "3501110080",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0H62BHCTD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "3501110081",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0H61Q5JMH",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "3503250001",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-1000",
+    "AX-HC3"
+   ]
+  },
+  {
+   "id": "3504160135",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-M1",
+    "AX-MX1",
+    "AX-MX2",
+    "AX-MX3",
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3504160139",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B0HJ482M2M",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XJ1",
+    "AX-XJ600"
+   ]
+  },
+  {
+   "id": "3504160141",
+   "name": "受皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC1"
+   ]
+  },
+  {
+   "id": "3504160152",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-1000",
+    "AX-2000"
+   ]
+  },
+  {
+   "id": "3504160153",
+   "name": "両面皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B01N6J5V3O",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HT2"
+   ]
+  },
+  {
+   "id": "3504160154",
+   "name": "両面皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC2"
+   ]
+  },
+  {
+   "id": "3504160155",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC3",
+    "AX-HC4"
+   ]
+  },
+  {
+   "id": "3504160156",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HT3",
+    "AX-HT4"
+   ]
+  },
+  {
+   "id": "3504160159",
+   "name": "浅角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC1",
+    "AX-HC3",
+    "AX-HC4",
+    "AX-HT3",
+    "AX-HT4"
+   ]
+  },
+  {
+   "id": "3504160161",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-G1",
+    "AX-GA1",
+    "AX-GA100",
+    "AX-GX1",
+    "AX-GX2",
+    "AX-GX3",
+    "AX-L1",
+    "AX-S1"
+   ]
+  },
+  {
+   "id": "3504160162",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-PX1",
+    "AX-PX2",
+    "AX-PX3",
+    "AX-X1",
+    "AX-X2"
+   ]
+  },
+  {
+   "id": "3504160167",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B0GL6S9CCF",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-BK460",
+    "AX-CA1",
+    "AX-CA100",
+    "AX-CA200",
+    "AX-CA300",
+    "AX-CA400",
+    "AX-CA450",
+    "AX-CA600",
+    "AX-CX1",
+    "AX-CX2",
+    "AX-CX3"
+   ]
+  },
+  {
+   "id": "3504160170",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SP1"
+   ]
+  },
+  {
+   "id": "3504160174",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B01FS4VKC4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3A",
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D",
+    "AX-MP200",
+    "AX-MP300",
+    "AX-SP200",
+    "AX-SP300",
+    "AX-X10",
+    "AX-XA10",
+    "AX-XA20",
+    "AX-XA30",
+    "AX-XP1WF",
+    "AX-XP2WF",
+    "AX-XP100",
+    "AX-XP200",
+    "AX-XS500",
+    "AX-XV6E7",
+    "AX-XW300",
+    "AX-XW400",
+    "AX-XW500",
+    "AX-XW600"
+   ]
+  },
+  {
+   "id": "3504160175",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AP300"
+   ]
+  },
+  {
+   "id": "3504160176",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS400",
+    "AX-AS500",
+    "AX-AW400",
+    "AX-AW500",
+    "AX-AW600"
+   ]
+  },
+  {
+   "id": "3504160186",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B0F78Q361Y",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AJ1",
+    "AX-UA20",
+    "AX-UA30",
+    "AX-WXE8"
+   ]
+  },
+  {
+   "id": "3504160189",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B0HP1ZQDB2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HA20",
+    "AX-N1B",
+    "AX-NS1A",
+    "AX-RA20",
+    "AX-RS1A",
+    "AX-RS1B",
+    "AX-RS1C",
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "3504160197",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "asin": "B0H61TD514",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "3504210004",
+   "name": "給水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC1"
+   ]
+  },
+  {
+   "id": "3504210014",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-1000",
+    "AX-2000",
+    "AX-HC2",
+    "AX-HC3",
+    "AX-HC4",
+    "AX-HT2",
+    "AX-HT3",
+    "AX-HT4"
+   ]
+  },
+  {
+   "id": "3504210015",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-X1"
+   ]
+  },
+  {
+   "id": "3504210016",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-L1",
+    "AX-S1"
+   ]
+  },
+  {
+   "id": "3504210022",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-G1"
+   ]
+  },
+  {
+   "id": "3504210027",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-PX1",
+    "AX-PX2",
+    "AX-PX3",
+    "AX-SP1",
+    "AX-X2"
+   ]
+  },
+  {
+   "id": "3504210028",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "asin": "B0H1QPMGH9",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GA1",
+    "AX-GA100",
+    "AX-GX1",
+    "AX-GX2",
+    "AX-GX3"
+   ]
+  },
+  {
+   "id": "3504210029",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0779QB248",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MX1",
+    "AX-MX2"
+   ]
+  },
+  {
+   "id": "3504210030",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-M1",
+    "AX-MX1",
+    "AX-MX2"
+   ]
+  },
+  {
+   "id": "3504210033",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "amazonQuery": "3504210033",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX1",
+    "AX-CX2"
+   ]
+  },
+  {
+   "id": "3504210034",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0779Y9WZ2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX1"
+   ]
+  },
+  {
+   "id": "3504210038",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0GKVPHYH4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX2"
+   ]
+  },
+  {
+   "id": "3504210039",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B0GQKQWSLV",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX2"
+   ]
+  },
+  {
+   "id": "3504210046",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX3",
+    "AX-MX3"
+   ]
+  },
+  {
+   "id": "3504210047",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CX3",
+    "AX-MX3"
+   ]
+  },
+  {
+   "id": "3504210048",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA1",
+    "AX-CA100",
+    "AX-CX3"
+   ]
+  },
+  {
+   "id": "3504210050",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA1"
+   ]
+  },
+  {
+   "id": "3504210051",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA1",
+    "AX-CA100",
+    "AX-CA200"
+   ]
+  },
+  {
+   "id": "3504210052",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SA1"
+   ]
+  },
+  {
+   "id": "3504210053",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3504210054",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3504210063",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA100"
+   ]
+  },
+  {
+   "id": "3504210064",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3504210067",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XP1WF",
+    "AX-XP100"
+   ]
+  },
+  {
+   "id": "3504210069",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA200"
+   ]
+  },
+  {
+   "id": "3504210070",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SP200",
+    "AX-XP2WF",
+    "AX-XP200"
+   ]
+  },
+  {
+   "id": "3504210071",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SP200",
+    "AX-XP200"
+   ]
+  },
+  {
+   "id": "3504210073",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MP200"
+   ]
+  },
+  {
+   "id": "3504210074",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-MP200"
+   ]
+  },
+  {
+   "id": "3504210076",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA300"
+   ]
+  },
+  {
+   "id": "3504210077",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA300"
+   ]
+  },
+  {
+   "id": "3504210082",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AP300",
+    "AX-MP300",
+    "AX-SP300",
+    "AX-XW300"
+   ]
+  },
+  {
+   "id": "3504210083",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0H4YWNWKT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AP300",
+    "AX-AS400",
+    "AX-AW400",
+    "AX-MP300",
+    "AX-XW300",
+    "AX-XW400"
+   ]
+  },
+  {
+   "id": "3504210090",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B07F72FJ9C",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS400",
+    "AX-AW400",
+    "AX-XW400"
+   ]
+  },
+  {
+   "id": "3504210091",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B07F6WHKLL",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA400"
+   ]
+  },
+  {
+   "id": "3504210099",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "asin": "B0HHQMJRBC",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS500",
+    "AX-AW500",
+    "AX-XW500"
+   ]
+  },
+  {
+   "id": "3504210100",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0GJS64ZMX",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS500",
+    "AX-AW500",
+    "AX-XW500"
+   ]
+  },
+  {
+   "id": "3504210105",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "asin": "B0GWCYQDKD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-BK460",
+    "AX-CA450",
+    "AX-CA600"
+   ]
+  },
+  {
+   "id": "3504210106",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XS500"
+   ]
+  },
+  {
+   "id": "3504210107",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XS500"
+   ]
+  },
+  {
+   "id": "3504210111",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XW600"
+   ]
+  },
+  {
+   "id": "3504210112",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AW600"
+   ]
+  },
+  {
+   "id": "3504210113",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XJ600"
+   ]
+  },
+  {
+   "id": "3504210115",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XV6E7"
+   ]
+  },
+  {
+   "id": "3504210120",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-X10",
+    "AX-XA10",
+    "AX-XA20"
+   ]
+  },
+  {
+   "id": "3504210122",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XJ1"
+   ]
+  },
+  {
+   "id": "3504210123",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AJ1",
+    "AX-UA20",
+    "AX-UA30",
+    "AX-WXE8"
+   ]
+  },
+  {
+   "id": "3504210127",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-UA20",
+    "AX-UA30"
+   ]
+  },
+  {
+   "id": "3504210130",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "asin": "B0HR993FN6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HA20",
+    "AX-N1B",
+    "AX-NS1A",
+    "AX-RA20",
+    "AX-RS1A",
+    "AX-RS1B",
+    "AX-RS1C"
+   ]
+  },
+  {
+   "id": "3504210131",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "シルバー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-RA20",
+    "AX-RS1A"
+   ]
+  },
+  {
+   "id": "3504210132",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0H61QCWJY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HA20",
+    "AX-NS1A",
+    "AX-RS1B",
+    "AX-RS1C"
+   ]
+  },
+  {
+   "id": "3504210137",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系(-R)、ブラウン系(-T)用",
+   "amazonQuery": "3504210137",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XA30"
+   ]
+  },
+  {
+   "id": "3504210138",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "シルバー系(-S)用",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XA30"
+   ]
+  },
+  {
+   "id": "3504210141",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系(-R)/ブラウン系(-T)用",
+   "asin": "B0FX2NYQKT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3A"
+   ]
+  },
+  {
+   "id": "3504210142",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "シルバー系(-S)用",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3A"
+   ]
+  },
+  {
+   "id": "3504210144",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系(-B)用",
+   "asin": "B0H17HNKBW",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D"
+   ]
+  },
+  {
+   "id": "3504210145",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系(-W)用",
+   "asin": "B0GWZWZC2B",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D"
+   ]
+  },
+  {
+   "id": "3504210149",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-N1C",
+    "AX-N1D"
+   ]
+  },
+  {
+   "id": "3504210150",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0H6ZJVMRJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-N1C",
+    "AX-N1D"
+   ]
+  },
+  {
+   "id": "3504210151",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0H6FHMJ6B",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "3504210152",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0H65M88DM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "3504210153",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "3504210154",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "3509171574",
+   "name": "メニューラベル",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XS500"
+   ]
+  },
+  {
+   "id": "3509450012",
+   "name": "低網／高網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC1"
+   ]
+  },
+  {
+   "id": "3509450014",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC2"
+   ]
+  },
+  {
+   "id": "3509450015",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HT2"
+   ]
+  },
+  {
+   "id": "3509450017",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-1000",
+    "AX-2000"
+   ]
+  },
+  {
+   "id": "3509450018",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HC3",
+    "AX-HC4"
+   ]
+  },
+  {
+   "id": "3509450019",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HT3",
+    "AX-HT4"
+   ]
+  },
+  {
+   "id": "3509450026",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-G1",
+    "AX-GX1",
+    "AX-GX2",
+    "AX-L1",
+    "AX-S1"
+   ]
+  },
+  {
+   "id": "3509450027",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-X1"
+   ]
+  },
+  {
+   "id": "3509450031",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-M1",
+    "AX-MX1",
+    "AX-MX2",
+    "AX-MX3",
+    "AX-SA1",
+    "AX-SA100"
+   ]
+  },
+  {
+   "id": "3509450032",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-PX1",
+    "AX-PX2",
+    "AX-X2"
+   ]
+  },
+  {
+   "id": "3509450038",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "asin": "B00HIYS0RG",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-CA1",
+    "AX-CA100",
+    "AX-CA200",
+    "AX-CA300",
+    "AX-CA400",
+    "AX-CX1",
+    "AX-CX2",
+    "AX-CX3"
+   ]
+  },
+  {
+   "id": "3509450043",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GA1",
+    "AX-GA100",
+    "AX-GX3"
+   ]
+  },
+  {
+   "id": "3509450044",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-PX3"
+   ]
+  },
+  {
+   "id": "3509450045",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-SP1"
+   ]
+  },
+  {
+   "id": "3509450049",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "asin": "B0779SMZ57",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AP300",
+    "AX-AS400",
+    "AX-AW400",
+    "AX-AW500",
+    "AX-MP200",
+    "AX-MP300",
+    "AX-SP200",
+    "AX-SP300",
+    "AX-XP1WF",
+    "AX-XP2WF",
+    "AX-XP100",
+    "AX-XP200",
+    "AX-XW300"
+   ]
+  },
+  {
+   "id": "3509450056",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XW400",
+    "AX-XW500",
+    "AX-XW600"
+   ]
+  },
+  {
+   "id": "3509450059",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "asin": "B07F6ZRDJY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-XJ1",
+    "AX-XJ600"
+   ]
+  },
+  {
+   "id": "3509450060",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AS500"
+   ]
+  },
+  {
+   "id": "3509450063",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AW600",
+    "AX-XS500",
+    "AX-XV6E7"
+   ]
+  },
+  {
+   "id": "3509450065",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-BK460",
+    "AX-CA450",
+    "AX-CA600"
+   ]
+  },
+  {
+   "id": "3509450067",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "asin": "B0HQNM5HNM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-X10"
+   ]
+  },
+  {
+   "id": "3509450068",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "amazonQuery": "3509450068",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3A",
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D",
+    "AX-XA10",
+    "AX-XA20",
+    "AX-XA30"
+   ]
+  },
+  {
+   "id": "3509450069",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AJ1",
+    "AX-UA20",
+    "AX-UA30",
+    "AX-WXE8"
+   ]
+  },
+  {
+   "id": "3509450070",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "amazonQuery": "3509450070",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-RA20",
+    "AX-RS1A",
+    "AX-RS1B"
+   ]
+  },
+  {
+   "id": "3509450071",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "asin": "B0H61NFCHX",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HA20",
+    "AX-N1B",
+    "AX-NS1A",
+    "AX-RS1C",
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "3509450073",
+   "name": "調理網",
+   "kind": "rack",
+   "pack": 1,
+   "asin": "B0H61PPFNS",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-N1C",
+    "AX-N1D",
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "3509480016",
+   "name": "ミトン",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-AW400",
+    "AX-AW500",
+    "AX-XW400",
+    "AX-XW500"
+   ]
+  },
+  {
+   "id": "AK-HT1",
+   "name": "ヘルシオトレー",
+   "kind": "tray",
+   "pack": 1,
+   "price": 6710,
+   "asin": "B0FGWV313J",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3B",
+    "AX-LSX3C",
+    "AX-LSX3D",
+    "AX-RS1B",
+    "AX-RS1C",
+    "AX-RS1D"
+   ]
+  },
+  {
+   "id": "RK-TB1",
+   "name": "転倒防止金具",
+   "kind": "acc",
+   "pack": 1,
+   "price": 990,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-LSX3C",
+    "AX-LSX3D",
+    "AX-N1C",
+    "AX-N1D",
+    "AX-RS1C",
+    "AX-RS1D",
+    "AX-U1C",
+    "AX-U1D"
+   ]
+  },
+  {
+   "id": "AK-BT1",
+   "name": "角皿",
+   "kind": "tray",
+   "pack": 1,
+   "price": 7040,
+   "asin": "B0H61MWH9X",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-N1C",
+    "AX-N1D"
+   ]
+  }
+ ]
+}

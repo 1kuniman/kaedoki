@@ -34,7 +34,7 @@ export function buildGrouped(cfg) {
   for (const o of Object.values(opts)) byId[o.id] = { ...o, models: new Set() };
   for (const pr of pairSet) { const [id, model] = pr.split(':'); byId[id].models.add(model); }
 
-  const clean = s => s.replace(/([。、])?\s*<br>\s*/g, (m, q) => q === '。' ? '。' : '、').replace(/、$/, '').trim();
+  const clean = s => s.replace(/\\n/g, '').replace(/([。、])?\s*<br>\s*/g, (m, q) => q === '。' ? '。' : '、').replace(/、$/, '').trim();
   const parts = Object.values(byId).filter(o => o.models.size && !(cfg.skip || []).includes(o.id)).map(o => {
     const p = { id: o.id, name: o.name, kind: cfg.kindOf(o.name), pack: 1 };
     if ((cfg.shared || []).includes(o.id)) p.shared = true;
