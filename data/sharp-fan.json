@@ -1,0 +1,2318 @@
+{
+ "maker": {
+  "id": "sharp-fan",
+  "name": "シャープ",
+  "navName": "シャープ扇風機",
+  "nameFull": "シャープ",
+  "category": "扇風機",
+  "modelLabelHint": "形名は本体のスタンドや背面に貼られたラベルと、取扱説明書の表紙に書かれています。「PJ-」「PF-」「PK-」から始まる英数字です。",
+  "modelNote": "形名の末尾の「-W」「-R」「-B」などは本体色を表す記号です。検索するときは省いて入力してください。本体色によって部品番号が違うものがあります。",
+  "partsPolicy": "シャープ公式の別売品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「扇風機 別売オプション品」の内容です（取扱説明書・クックブック類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは、部品番号で検索して出品が見つかった部品にだけ付けています（2026/12/06確認）。",
+  "officialShop": "https://jp.sharp/support/e_fan/option.html",
+  "genuineNote": "リモコンなどはAmazonに互換品も出品されています。純正品は商品名に部品番号と「シャープ」「純正」が入っています。部品番号が「214 638 0088」のように区切って書かれていることもあるので、数字が同じかを照合してください。"
+ },
+ "checkedAt": "2026-12-06",
+ "sourceUrl": "https://jp.sharp/support/e_fan/option.html",
+ "sourceName": "シャープ 扇風機 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/e_fan/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "部品",
+ "modelTitle": "{id} のリモコン・羽根・スピンナー｜部品番号（シャープ 扇風機）",
+ "makerH1": "シャープ 扇風機のリモコン・羽根・部品 機種別一覧",
+ "makerTitle": "シャープ 扇風機のリモコン・羽根 型番別一覧｜PJ-・PF-・PK-シリーズ81機種",
+ "makerDesc": "シャープの扇風機・サーキュレーター（PJ-・PF-・PK-シリーズ）のリモコン・羽根・スピンナー・ガード・電源アダプターを型番から探せます。81機種それぞれに合う純正部品の部品番号を、メーカー公式の別売品情報から一覧にしています。",
+ "primaryKinds": [
+  "remote",
+  "blade",
+  "spinner",
+  "guard",
+  "power",
+  "pcu",
+  "filter"
+ ],
+ "answerKinds": [
+  "remote",
+  "blade",
+  "spinner",
+  "power",
+  "pcu"
+ ],
+ "answerTitle": "リモコン・羽根を買い替えるときの部品",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^PJ-[A-H]",
+   "key": "ah",
+   "name": "PJ-A〜H（PJ-B3CXH・F3DS・H2DSほか）"
+  },
+  {
+   "re": "^PJ-[J-U]",
+   "key": "ju",
+   "name": "PJ-J〜U（PJ-J3AS・N3DG・S2DS・U3DSほか）"
+  },
+  {
+   "re": "^PF-",
+   "key": "pf",
+   "name": "PF-（PF-ETC1・JTH1ほか）"
+  },
+  {
+   "re": "^PK-",
+   "key": "pk",
+   "name": "PK-（PK-18S01・18S03ほか）"
+  }
+ ],
+ "parts": [
+  {
+   "id": "2141180310",
+   "name": "前ガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2141180311",
+   "name": "前ガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2141180312",
+   "name": "後ろガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2141180313",
+   "name": "後ろガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2141180314",
+   "name": "前ガード",
+   "kind": "guard",
+   "pack": 1,
+   "asin": "B0H1KLW57W",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2141180316",
+   "name": "前ガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "amazonQuery": "2141180316",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-18S03",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2141180317",
+   "name": "前ガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "amazonQuery": "2141180317",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-18S03",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2141180318",
+   "name": "前ガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "ネイビー系",
+   "amazonQuery": "2141180318",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-18S03"
+   ]
+  },
+  {
+   "id": "2141180319",
+   "name": "後ろガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "amazonQuery": "2141180319",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2141180320",
+   "name": "後ろガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "ブラック系/ネイビー系",
+   "amazonQuery": "2141180320",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2141180322",
+   "name": "後ろガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S03"
+   ]
+  },
+  {
+   "id": "2141180323",
+   "name": "後ろガード",
+   "kind": "guard",
+   "pack": 1,
+   "typeLabel": "ブラック系/ネイビー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S03"
+   ]
+  },
+  {
+   "id": "2141370005",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0GHM7L17L",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DS",
+    "PJ-H3DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2141370010",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2141370011",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B07F76LYN7",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H3AS",
+    "PJ-J3AS",
+    "PJ-J3DG",
+    "PJ-J3DS",
+    "PJ-L3AS",
+    "PJ-L3DG",
+    "PJ-L3DS",
+    "PJ-N3AS",
+    "PJ-N3DG",
+    "PJ-N3DS",
+    "PJ-P3AS",
+    "PJ-P3DG",
+    "PJ-P3DS",
+    "PJ-R3AS",
+    "PJ-R3DS",
+    "PJ-S3AS"
+   ]
+  },
+  {
+   "id": "2141370012",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DBG",
+    "PJ-H3DG",
+    "PJ-J2DBG",
+    "PJ-L2DBG",
+    "PJ-N2DBG",
+    "PJ-P2DBG"
+   ]
+  },
+  {
+   "id": "2141370013",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-L3AK",
+    "PJ-N3AK",
+    "PJ-P3AK"
+   ]
+  },
+  {
+   "id": "2141370014",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0GWHFGNBK",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2141370015",
+   "name": "リモコンホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0GWDN1SLP",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-T3AS",
+    "PJ-U3AS"
+   ]
+  },
+  {
+   "id": "2141600055",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-A3CLL",
+    "PJ-B3CLL",
+    "PJ-B3CXH",
+    "PJ-C3AS",
+    "PJ-C3DS",
+    "PJ-D3DS",
+    "PJ-E3DS",
+    "PJ-F3DS",
+    "PJ-G3DS",
+    "PJ-H3DS"
+   ]
+  },
+  {
+   "id": "2141600056",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CLL",
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2141600057",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS",
+    "PJ-C2DS",
+    "PJ-D2DS",
+    "PJ-E2DS",
+    "PJ-F2DS",
+    "PJ-G2DS",
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2141600058",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS",
+    "PJ-C2DS",
+    "PJ-D2DS",
+    "PJ-E2DS",
+    "PJ-F2DS",
+    "PJ-G2DS",
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2141600059",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS"
+   ]
+  },
+  {
+   "id": "2141600060",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C3DG"
+   ]
+  },
+  {
+   "id": "2141600061",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C2DBG",
+    "PJ-D2DBG",
+    "PJ-E2DBG",
+    "PJ-F2DBG"
+   ]
+  },
+  {
+   "id": "2141600062",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3AS",
+    "PJ-E3AS",
+    "PJ-J3DG",
+    "PJ-J3DS"
+   ]
+  },
+  {
+   "id": "2141600063",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3DG",
+    "PJ-E3DG",
+    "PJ-F3DG"
+   ]
+  },
+  {
+   "id": "2141600064",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "asin": "B0GW7DF534",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F3AS",
+    "PJ-G3AS",
+    "PJ-H3AK",
+    "PJ-H3AS",
+    "PJ-J3AK",
+    "PJ-J3AS",
+    "PJ-L3AK",
+    "PJ-L3AS",
+    "PJ-N3AK",
+    "PJ-N3AS",
+    "PJ-P3AK",
+    "PJ-P3AS",
+    "PJ-R3AS",
+    "PJ-S3AS",
+    "PJ-T3AS",
+    "PJ-U3AS"
+   ]
+  },
+  {
+   "id": "2141600065",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3DG",
+    "PJ-H3DG"
+   ]
+  },
+  {
+   "id": "2141600066",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G2DBG",
+    "PJ-H2DBG",
+    "PJ-J2DBG",
+    "PJ-L2DBG",
+    "PJ-N2DBG",
+    "PJ-P2DBG"
+   ]
+  },
+  {
+   "id": "2141600067",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-L3DG",
+    "PJ-L3DS",
+    "PJ-N3DG",
+    "PJ-N3DS",
+    "PJ-P3DG",
+    "PJ-P3DS",
+    "PJ-R3DS"
+   ]
+  },
+  {
+   "id": "2141600068",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "asin": "B0FRFSKVMM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2141600069",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "asin": "B0H1LBSYNC",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2141600070",
+   "name": "スピンナー",
+   "kind": "spinner",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-18S03",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2142770138",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-A3CLL",
+    "PJ-B3CLL",
+    "PJ-C3AS"
+   ]
+  },
+  {
+   "id": "2142770139",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-A3CLL"
+   ]
+  },
+  {
+   "id": "2142770140",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS",
+    "PJ-C2DBG",
+    "PJ-C2DS",
+    "PJ-D2DS"
+   ]
+  },
+  {
+   "id": "2142770141",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B01M9AH505",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2142770142",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2142770143",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "asin": "B01MA3B3ES",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C2DS",
+    "PJ-D2DS",
+    "PJ-E2DS",
+    "PJ-F2DS",
+    "PJ-G2DS",
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2142770144",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0749GSQP5",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C3DG",
+    "PJ-C3DS"
+   ]
+  },
+  {
+   "id": "2142770145",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D2DBG"
+   ]
+  },
+  {
+   "id": "2142770148",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3DS"
+   ]
+  },
+  {
+   "id": "2142770151",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B01M245BSF",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3DG",
+    "PJ-E3DG"
+   ]
+  },
+  {
+   "id": "2142770152",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0HNMVJD2S",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E2DBG",
+    "PJ-E2DS",
+    "PJ-F2DS",
+    "PJ-G2DS",
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2142770153",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E3DS",
+    "PJ-F3DS",
+    "PJ-G3DS",
+    "PJ-H3DS"
+   ]
+  },
+  {
+   "id": "2142770154",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0HNN1W71S",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3AS",
+    "PJ-E3AS",
+    "PJ-F3AS",
+    "PJ-G3AS",
+    "PJ-H3AK",
+    "PJ-H3AS",
+    "PJ-J3AK",
+    "PJ-J3AS",
+    "PJ-L3AK",
+    "PJ-L3AS",
+    "PJ-N3AK",
+    "PJ-N3AS",
+    "PJ-P3AK",
+    "PJ-P3AS",
+    "PJ-R3AS",
+    "PJ-S3AS"
+   ]
+  },
+  {
+   "id": "2142770155",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B01MEEFI5L",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F2DBG"
+   ]
+  },
+  {
+   "id": "2142770156",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B01M8HTSCA",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F3DG"
+   ]
+  },
+  {
+   "id": "2142770157",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B07495KXRD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F3AS"
+   ]
+  },
+  {
+   "id": "2142770158",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ブルー系",
+   "asin": "B0DZX6BPM6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F3AS"
+   ]
+  },
+  {
+   "id": "2142770159",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B0779W5LRC",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3AS",
+    "PJ-H3AS",
+    "PJ-J3AS"
+   ]
+  },
+  {
+   "id": "2142770160",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "typeLabel": "ブルー系",
+   "asin": "B0779Y9Q6C",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3AS",
+    "PJ-H3AS",
+    "PJ-J3AS"
+   ]
+  },
+  {
+   "id": "2142770161",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0H6PCLP6J",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3DG",
+    "PJ-H3DG"
+   ]
+  },
+  {
+   "id": "2142770162",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B07F74XRY1",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G2DBG",
+    "PJ-H2DBG",
+    "PJ-J2DBG",
+    "PJ-L2DBG",
+    "PJ-N2DBG",
+    "PJ-P2DBG"
+   ]
+  },
+  {
+   "id": "2142770163",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-J3DS"
+   ]
+  },
+  {
+   "id": "2142770164",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-J3DG"
+   ]
+  },
+  {
+   "id": "2142770165",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-L3DS",
+    "PJ-N3DS",
+    "PJ-P3DS",
+    "PJ-R3DS"
+   ]
+  },
+  {
+   "id": "2142770166",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "amazonQuery": "2142770166",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-L3DG",
+    "PJ-N3DG",
+    "PJ-P3DG"
+   ]
+  },
+  {
+   "id": "2142770167",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2142770168",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0H1K8SW6Q",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2142770169",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0H6P95ZQ3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-18S03",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2142770170",
+   "name": "羽根",
+   "kind": "blade",
+   "pack": 1,
+   "asin": "B0H1KKFR44",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-T3AS",
+    "PJ-U3AS"
+   ]
+  },
+  {
+   "id": "2143990160",
+   "name": "後ろガード締付ナット",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0H5Q1344C",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-A3CLL",
+    "PJ-B3CLL",
+    "PJ-B3CXH",
+    "PJ-C3AS",
+    "PJ-C3DS",
+    "PJ-D3DS",
+    "PJ-E3DS",
+    "PJ-F3DS",
+    "PJ-G3DS",
+    "PJ-H3DS"
+   ]
+  },
+  {
+   "id": "2143990161",
+   "name": "スタンド固定ナット",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-A3CLL",
+    "PJ-B3CLL",
+    "PJ-B3CXH",
+    "PJ-C3AS",
+    "PJ-C3DS",
+    "PJ-D3DS",
+    "PJ-E3DS",
+    "PJ-F3DS",
+    "PJ-G3DS",
+    "PJ-H3DS"
+   ]
+  },
+  {
+   "id": "2143990165",
+   "name": "後ろガード締付ナット",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CLL",
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2143990166",
+   "name": "スタンド固定ナット",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CLL",
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2143990174",
+   "name": "スタンド固定ナット",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C3DG"
+   ]
+  },
+  {
+   "id": "2143990177",
+   "name": "スタンド固定ナット",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0GPPVZL1W",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3AS",
+    "PJ-E3AS",
+    "PJ-F3AS",
+    "PJ-G3AS",
+    "PJ-H3AS",
+    "PJ-J3AS",
+    "PJ-J3DG",
+    "PJ-J3DS",
+    "PJ-L3AS",
+    "PJ-L3DG",
+    "PJ-L3DS",
+    "PJ-N3AS",
+    "PJ-N3DG",
+    "PJ-N3DS",
+    "PJ-P3AS",
+    "PJ-P3DG",
+    "PJ-P3DS",
+    "PJ-R3AS",
+    "PJ-R3DS",
+    "PJ-S3AS",
+    "PJ-T3AS",
+    "PJ-U3AS"
+   ]
+  },
+  {
+   "id": "2143990182",
+   "name": "スタンド固定ナット",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3DG",
+    "PJ-E3DG",
+    "PJ-F3DG"
+   ]
+  },
+  {
+   "id": "2143990186",
+   "name": "後ろガード締付ナット",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3DG",
+    "PJ-H3DG"
+   ]
+  },
+  {
+   "id": "2143990187",
+   "name": "スタンド固定ナット",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3DG",
+    "PJ-H3DG"
+   ]
+  },
+  {
+   "id": "2143990188",
+   "name": "ナット",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0H1KFFRC1",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2144240031",
+   "name": "チューブ",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2145120001",
+   "name": "充電ケーブル",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-HS01"
+   ]
+  },
+  {
+   "id": "2145120002",
+   "name": "充電ケーブル",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-HS01"
+   ]
+  },
+  {
+   "id": "2146000004",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2146000006",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C2DBG",
+    "PJ-C2DS"
+   ]
+  },
+  {
+   "id": "2146000008",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D2DBG",
+    "PJ-D2DS"
+   ]
+  },
+  {
+   "id": "2146000010",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E2DBG",
+    "PJ-E2DS"
+   ]
+  },
+  {
+   "id": "2146000012",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F2DBG",
+    "PJ-F2DS"
+   ]
+  },
+  {
+   "id": "2146000013",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G2DBG",
+    "PJ-G2DS"
+   ]
+  },
+  {
+   "id": "2146000014",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DBG",
+    "PJ-H2DS"
+   ]
+  },
+  {
+   "id": "2146000015",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-J2DBG",
+    "PJ-J2DS"
+   ]
+  },
+  {
+   "id": "2146000016",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-L2DBG",
+    "PJ-L2DS"
+   ]
+  },
+  {
+   "id": "2146000017",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-N2DBG",
+    "PJ-N2DS"
+   ]
+  },
+  {
+   "id": "2146000018",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B0HCVD6M6R",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS",
+    "PJ-P2DBG",
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2146000019",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01",
+    "PK-18S02",
+    "PK-18S03",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2146380041",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-A3CLL"
+   ]
+  },
+  {
+   "id": "2146380042",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CLL"
+   ]
+  },
+  {
+   "id": "2146380043",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "asin": "B0186LRB92",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CLL"
+   ]
+  },
+  {
+   "id": "2146380044",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "amazonQuery": "2146380044",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS"
+   ]
+  },
+  {
+   "id": "2146380045",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS"
+   ]
+  },
+  {
+   "id": "2146380046",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0186LREK8",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2146380047",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "asin": "B0186LRFS4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B3CXH"
+   ]
+  },
+  {
+   "id": "2146380048",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "asin": "B0779WTFK4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-B2CS"
+   ]
+  },
+  {
+   "id": "2146380049",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C3AS"
+   ]
+  },
+  {
+   "id": "2146380050",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "asin": "B0DBLVDGYH",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C2DS"
+   ]
+  },
+  {
+   "id": "2146380051",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C2DS"
+   ]
+  },
+  {
+   "id": "2146380052",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C3DS"
+   ]
+  },
+  {
+   "id": "2146380053",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B00L1VQ1FA",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C3DG"
+   ]
+  },
+  {
+   "id": "2146380054",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0DBLSH4QN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-C2DBG"
+   ]
+  },
+  {
+   "id": "2146380055",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0D8HTXMVV",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3AS",
+    "PJ-E3AS",
+    "PJ-F3AS",
+    "PJ-G3AS"
+   ]
+  },
+  {
+   "id": "2146380056",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0186LRNXQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D2DBG"
+   ]
+  },
+  {
+   "id": "2146380057",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D2DS"
+   ]
+  },
+  {
+   "id": "2146380058",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D2DS"
+   ]
+  },
+  {
+   "id": "2146380059",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0186LRQWO",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3DG"
+   ]
+  },
+  {
+   "id": "2146380060",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-D3DS"
+   ]
+  },
+  {
+   "id": "2146380063",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0DNM2HTR6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E2DBG"
+   ]
+  },
+  {
+   "id": "2146380064",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "asin": "B0DMRFS8MR",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E2DS"
+   ]
+  },
+  {
+   "id": "2146380065",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0DNLPYDJS",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E2DS"
+   ]
+  },
+  {
+   "id": "2146380066",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0748XSK21",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E3DG"
+   ]
+  },
+  {
+   "id": "2146380067",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0747SZ3VJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-E3DS"
+   ]
+  },
+  {
+   "id": "2146380068",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B01MCT3ZNL",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F3DS",
+    "PJ-G3DS"
+   ]
+  },
+  {
+   "id": "2146380069",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0DNLVSMLQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F3DG"
+   ]
+  },
+  {
+   "id": "2146380070",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F2DS",
+    "PJ-G2DS"
+   ]
+  },
+  {
+   "id": "2146380071",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "asin": "B0DBLWJSFG",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F2DS",
+    "PJ-G2DS"
+   ]
+  },
+  {
+   "id": "2146380072",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0DNLH1BS9",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-F2DBG"
+   ]
+  },
+  {
+   "id": "2146380073",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0HP1QL3D3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G3DG"
+   ]
+  },
+  {
+   "id": "2146380074",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-G2DBG"
+   ]
+  },
+  {
+   "id": "2146380075",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0HNMW8RZM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H3AS",
+    "PJ-J3AS",
+    "PJ-L3AS",
+    "PJ-N3AS",
+    "PJ-P3AS",
+    "PJ-R3AS",
+    "PJ-S3AS"
+   ]
+  },
+  {
+   "id": "2146380076",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0C7G825T3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS"
+   ]
+  },
+  {
+   "id": "2146380077",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DS",
+    "PJ-J2DS",
+    "PJ-L2DS",
+    "PJ-N2DS"
+   ]
+  },
+  {
+   "id": "2146380078",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H2DBG",
+    "PJ-J2DBG",
+    "PJ-L2DBG",
+    "PJ-N2DBG"
+   ]
+  },
+  {
+   "id": "2146380079",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0HNMR4G92",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H3DS"
+   ]
+  },
+  {
+   "id": "2146380080",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0HNMZ98VG",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H3DG"
+   ]
+  },
+  {
+   "id": "2146380081",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0H58GKLQQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-H3AK",
+    "PJ-J3AK",
+    "PJ-L3AK",
+    "PJ-N3AK",
+    "PJ-P3AK"
+   ]
+  },
+  {
+   "id": "2146380082",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-J3DS",
+    "PJ-L3DS",
+    "PJ-N3DS",
+    "PJ-P3DS",
+    "PJ-R3DS"
+   ]
+  },
+  {
+   "id": "2146380083",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-J3DG"
+   ]
+  },
+  {
+   "id": "2146380084",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-L3DG",
+    "PJ-N3DG",
+    "PJ-P3DG"
+   ]
+  },
+  {
+   "id": "2146380085",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B0DBHL87QD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2146380086",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-P2DS",
+    "PJ-R2DS",
+    "PJ-S2DS"
+   ]
+  },
+  {
+   "id": "2146380087",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0DBHMKQ85",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-P2DBG"
+   ]
+  },
+  {
+   "id": "2146380088",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0HHF131YK",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S01"
+   ]
+  },
+  {
+   "id": "2146380089",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-S3DS",
+    "PJ-T3DS"
+   ]
+  },
+  {
+   "id": "2146380090",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0GHNDFHGH",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S02",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2146380091",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0H1KLSB1Q",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-T3AS"
+   ]
+  },
+  {
+   "id": "2146380092",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-U3AS"
+   ]
+  },
+  {
+   "id": "2146380093",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "amazonQuery": "2146380093",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PJ-U3DS"
+   ]
+  },
+  {
+   "id": "2146380094",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0H5JGCVFM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S03"
+   ]
+  },
+  {
+   "id": "2146380095",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "グレー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S03"
+   ]
+  },
+  {
+   "id": "2146380097",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "ネイビー系",
+   "asin": "B0H5JN2XB2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PK-18S03"
+   ]
+  },
+  {
+   "id": "2813100001",
+   "name": "ユニット清掃ブラシ",
+   "kind": "acc",
+   "pack": 1,
+   "shared": true,
+   "asin": "B0GK7N8N77",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-ETC1",
+    "PF-FTC1",
+    "PJ-S3DS",
+    "PJ-T3DS",
+    "PJ-U3DS",
+    "PK-18S01",
+    "PK-18S02",
+    "PK-18S03",
+    "PK-S1801"
+   ]
+  },
+  {
+   "id": "2813100003",
+   "name": "ユニット清掃ブラシ",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0F5W9WRZ8",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-FTH1",
+    "PF-GTH1",
+    "PF-HTC1",
+    "PF-HTH1",
+    "PF-JTH1"
+   ]
+  },
+  {
+   "id": "2813370060",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-ETC1",
+    "PF-FTC1"
+   ]
+  },
+  {
+   "id": "2813370068",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "asin": "B015LYJYGK",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-FTH1",
+    "PF-GTH1",
+    "PF-HTC1",
+    "PF-HTH1",
+    "PF-JTH1"
+   ]
+  },
+  {
+   "id": "2816000028",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-ETC1"
+   ]
+  },
+  {
+   "id": "2816000044",
+   "name": "電源アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-FTC1"
+   ]
+  },
+  {
+   "id": "2816380002",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-ETC1"
+   ]
+  },
+  {
+   "id": "2816380004",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B00TW10P8A",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-FTC1"
+   ]
+  },
+  {
+   "id": "2816380007",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B00TW1JQ5S",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-FTH1"
+   ]
+  },
+  {
+   "id": "2816380008",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0186LR6WY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-GTH1"
+   ]
+  },
+  {
+   "id": "2816380010",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0748ZB9W7",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-HTC1"
+   ]
+  },
+  {
+   "id": "2816380012",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "asin": "B0F5W6GWR6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-HTH1"
+   ]
+  },
+  {
+   "id": "2816380014",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "amazonQuery": "2816380014",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-JTH1"
+   ]
+  },
+  {
+   "id": "IZ-C75S",
+   "name": "交換用プラズマクラスターイオン発生ユニット",
+   "kind": "pcu",
+   "pack": 1,
+   "shared": true,
+   "asin": "B007RTWS1G",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "PF-ETC1",
+    "PF-FTC1",
+    "PF-FTH1",
+    "PF-GTH1",
+    "PF-HTC1",
+    "PF-HTH1",
+    "PF-JTH1"
+   ]
+  }
+ ]
+}

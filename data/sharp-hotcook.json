@@ -1,0 +1,999 @@
+{
+ "maker": {
+  "id": "sharp-hotcook",
+  "name": "シャープ",
+  "navName": "シャープ ホットクック",
+  "nameFull": "シャープ",
+  "category": "ヘルシオ ホットクック",
+  "modelLabelHint": "形名は本体の底面や背面に貼られたラベルと、取扱説明書の表紙に書かれています。「KN-」から始まる英数字です。",
+  "modelNote": "形名の末尾の「-W」「-R」「-B」などは本体色を表す記号です。検索するときは省いて入力してください。本体色によって部品番号が違うものがあります。",
+  "partsPolicy": "シャープ公式の別売品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「ヘルシオ ホットクック 別売オプション品」の内容です（取扱説明書・クックブック類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは、部品番号で検索して出品が見つかった部品にだけ付けています（2026/12/06確認）。",
+  "officialShop": "https://jp.sharp/support/hotcook/option.html",
+  "genuineNote": "純正品は商品名に品番（例：TJ-KN1FBA）または部品番号と「シャープ」「純正」が入っています。品番で照合してください。"
+ },
+ "checkedAt": "2026-12-06",
+ "sourceUrl": "https://jp.sharp/support/hotcook/option.html",
+ "sourceName": "シャープ ヘルシオ ホットクック 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/hotcook/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "部品",
+ "modelTitle": "{id} の内鍋・まぜ技ユニット・内ぶた｜部品番号（シャープ ホットクック）",
+ "makerH1": "シャープ ホットクックの内鍋・まぜ技ユニット・内ぶた 機種別一覧",
+ "makerTitle": "シャープ ホットクックの交換部品 型番別一覧｜KN-シリーズ21機種の内鍋・まぜ技ユニット",
+ "makerDesc": "シャープのヘルシオ ホットクック（KN-シリーズ）の内鍋・まぜ技ユニット・内ぶた・パッキン・蒸気口カバーを型番から探せます。21機種それぞれに合う純正部品の品番を、メーカー公式の別売品情報から一覧にしています。",
+ "primaryKinds": [
+  "pot",
+  "mixer",
+  "lid",
+  "packing",
+  "steam",
+  "tsuyu"
+ ],
+ "answerKinds": [
+  "pot",
+  "mixer",
+  "lid",
+  "packing",
+  "steam"
+ ],
+ "answerTitle": "内鍋・まぜ技ユニット・内ぶたを買い替えるときの部品",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^KN-H",
+   "key": "h",
+   "name": "KN-HT・HW（KN-HW16G・HW24Hほか）"
+  },
+  {
+   "re": "^KN-[M-S]",
+   "key": "ms",
+   "name": "KN-MN・SH（KN-MN16H・SH16Wほか）"
+  }
+ ],
+ "parts": [
+  {
+   "id": "2342070009",
+   "name": "まぜ技ユニット カバー",
+   "kind": "acc",
+   "pack": 1,
+   "amazonQuery": "2342070009",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99A"
+   ]
+  },
+  {
+   "id": "3621110001",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99A"
+   ]
+  },
+  {
+   "id": "3621110002",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "asin": "B0HNN24Y4P",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3621110003",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "asin": "B0HP1XWQT4",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3621110005",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-HW10G",
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "3621110006",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "asin": "B0HK7MNV4N",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K",
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "3621110007",
+   "name": "つゆ受け",
+   "kind": "tsuyu",
+   "pack": 1,
+   "asin": "B0GJD36LBG",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-MN16H"
+   ]
+  },
+  {
+   "id": "3621170002",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "typeLabel": "内ぶた中央パッキン付",
+   "asin": "B0G6ZB81GZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99A"
+   ]
+  },
+  {
+   "id": "3621170004",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "asin": "B0FDVH69M3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3621170008",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "amazonQuery": "3621170008",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "3621170015",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "typeLabel": "内ぶた中央パッキン付",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10G"
+   ]
+  },
+  {
+   "id": "3621170020",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "amazonQuery": "3621170020",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "3621170022",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K"
+   ]
+  },
+  {
+   "id": "3621170026",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-MN16H"
+   ]
+  },
+  {
+   "id": "3622070001",
+   "name": "まぜ技ユニット カバー",
+   "kind": "acc",
+   "pack": 1,
+   "amazonQuery": "3622070001",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3623320001",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99A"
+   ]
+  },
+  {
+   "id": "3623320002",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "asin": "B077BJHK22",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B"
+   ]
+  },
+  {
+   "id": "3623320003",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3623320004",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "amazonQuery": "3623320004",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F"
+   ]
+  },
+  {
+   "id": "3623320005",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "amazonQuery": "3623320005",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3623320006",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "typeLabel": "白",
+   "amazonQuery": "3623320006",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3623320010",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "3623320011",
+   "name": "蒸気口カバー（白）",
+   "kind": "steam",
+   "pack": 1,
+   "asin": "B0GKV2WB1G",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-HW10G"
+   ]
+  },
+  {
+   "id": "3623320012",
+   "name": "蒸気口カバー（黒）",
+   "kind": "steam",
+   "pack": 1,
+   "amazonQuery": "3623320012",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-HW10G"
+   ]
+  },
+  {
+   "id": "3623320013",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "typeLabel": "赤",
+   "asin": "B0GX9S1MMD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24G"
+   ]
+  },
+  {
+   "id": "3623320014",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "typeLabel": "白",
+   "amazonQuery": "3623320014",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K",
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "3623320015",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "typeLabel": "黒",
+   "asin": "B0GJS8ZG97",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K",
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "3623320016",
+   "name": "蒸気口カバー",
+   "kind": "steam",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-MN16H"
+   ]
+  },
+  {
+   "id": "3623440007",
+   "name": "保存専用ふた",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "生産終了",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F",
+    "KN-HW24G"
+   ]
+  },
+  {
+   "id": "3623440009",
+   "name": "保存専用ふた",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "樹脂製",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99A",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-HW16G",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3623440021",
+   "name": "内ぶた",
+   "kind": "lid",
+   "pack": 1,
+   "typeLabel": "内ぶた中央パッキン付",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3623920009",
+   "name": "内ぶた中央パッキン",
+   "kind": "packing",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT24B",
+    "KN-HT99A",
+    "KN-HT99B",
+    "KN-HW10E",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F",
+    "KN-SH10W",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3623920026",
+   "name": "内ぶた中央パッキン",
+   "kind": "packing",
+   "pack": 1,
+   "amazonQuery": "3623920026",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10G"
+   ]
+  },
+  {
+   "id": "3625000002",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99A"
+   ]
+  },
+  {
+   "id": "3625000006",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C"
+   ]
+  },
+  {
+   "id": "3625000012",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3625000014",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "amazonQuery": "3625000014",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3625000015",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "3625000016",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10G"
+   ]
+  },
+  {
+   "id": "3625000017",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K",
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K",
+    "KN-MN16H"
+   ]
+  },
+  {
+   "id": "3629390001",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "shared": true,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT99A"
+   ]
+  },
+  {
+   "id": "3629390002",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "amazonQuery": "3629390002",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "3629390003",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3629390004",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "3629390005",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "amazonQuery": "3629390005",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10G"
+   ]
+  },
+  {
+   "id": "3629390006",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "3629390007",
+   "name": "まぜ技ユニット",
+   "kind": "mixer",
+   "pack": 1,
+   "asin": "B0DZ1ZJJHL",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K"
+   ]
+  },
+  {
+   "id": "3629400002",
+   "name": "蒸し板",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "生産終了",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E"
+   ]
+  },
+  {
+   "id": "3629400003",
+   "name": "蒸し板",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "生産終了",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99A",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3629400007",
+   "name": "蒸しトレイ",
+   "kind": "acc",
+   "pack": 1,
+   "amazonQuery": "3629400007",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-HW10G",
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "3629400008",
+   "name": "蒸しトレイ",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0GWZMBH24",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F",
+    "KN-HW24G",
+    "KN-HW24H"
+   ]
+  },
+  {
+   "id": "3629400009",
+   "name": "蒸しトレイ",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0F5G8ZK1B",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99A",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-MN16H",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "3629400010",
+   "name": "もっとトレー",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16K"
+   ]
+  },
+  {
+   "id": "3629400011",
+   "name": "もっとトレー",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "TJ-KN05FB",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。フッ素コート内鍋",
+   "asin": "B082F1KQ9M",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW10E",
+    "KN-HW10G",
+    "KN-SH10W"
+   ]
+  },
+  {
+   "id": "TJ-KN1B",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。ステンレス内鍋",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99A",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "TJ-KN1FB",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。フッ素コート内鍋。生産終了（TJ-KN1FBAがご利用いただけます）。",
+   "asin": "B08SK7BP8L",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16F"
+   ]
+  },
+  {
+   "id": "TJ-KN1FBA",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。フッ素コート内鍋",
+   "asin": "B09SFLLMHD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT16E",
+    "KN-HT99A",
+    "KN-HT99B",
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K",
+    "KN-MN16H",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "TJ-KN2B",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。ステンレス内鍋",
+   "asin": "B07X4H619W",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E"
+   ]
+  },
+  {
+   "id": "TJ-KN2FB",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。フッ素コート内鍋。生産終了（TJ-KN2FBAがご利用いただけます）。",
+   "asin": "B08T62F5PD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24F"
+   ]
+  },
+  {
+   "id": "TJ-KN2FBA",
+   "name": "ホットクック専用内鍋",
+   "kind": "pot",
+   "pack": 1,
+   "typeLabel": "オープン価格。フッ素コート内鍋",
+   "amazonQuery": "TJ-KN2FBA",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HT24B",
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F",
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  },
+  {
+   "id": "TJ-U1A",
+   "name": "もっとクック",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "オープン価格。無線接続が必要です",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW16D",
+    "KN-HW16E",
+    "KN-HW16F",
+    "KN-HW16G",
+    "KN-HW16H",
+    "KN-HW16K",
+    "KN-SH16W"
+   ]
+  },
+  {
+   "id": "TJ-U2A",
+   "name": "もっとクック",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "オープン価格。無線接続が必要です",
+   "asin": "B0FGWTCNCT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "KN-HW24C",
+    "KN-HW24E",
+    "KN-HW24F",
+    "KN-HW24G",
+    "KN-HW24H",
+    "KN-HW24K"
+   ]
+  }
+ ]
+}

@@ -64,6 +64,15 @@ const KINDS = {
   case:     { label: 'ケース', cls: 'b-disp', order: 6 },
   power:    { label: 'アダプター・ケーブル・電池', cls: 'b-disp', order: 7 },
   pctank:   { label: 'タンク・キャップ', cls: 'b-disp', order: 6 },
+  drain:    { label: '排水タンク', cls: 'b-care', order: 1 },
+  drainpart:{ label: 'タンクふた・フロート', cls: 'b-disp', order: 2 },
+  blade:    { label: '羽根', cls: 'b-dust', order: 2 },
+  spinner:  { label: 'スピンナー', cls: 'b-disp', order: 3 },
+  guard:    { label: 'ガード', cls: 'b-disp', order: 4 },
+  mixer:    { label: 'まぜ技ユニット', cls: 'b-dust', order: 2 },
+  tsuyu:    { label: 'つゆ受け', cls: 'b-disp', order: 3 },
+  tray:     { label: '角皿・トレー', cls: 'b-dust', order: 3 },
+  rack:     { label: '調理網', cls: 'b-disp', order: 4 },
 };
 
 // ---------- データ読み込み ----------
@@ -441,7 +450,7 @@ function makerPage(ds) {
   const body = `
 <h1 class="h1">${ds.makerH1 ? esc(ds.makerH1) : `${esc(maker.name)} ${esc(maker.category)}の交換${pw} 機種別一覧`}</h1>
 <p class="lead">${ds.modelList.length}機種を収録。形名を選ぶと、その機種に合う交換部品の部品番号${ds.hideLife ? 'と価格' : 'と交換のめやす'}が表示されます。</p>
-${datasets.filter(d => d !== ds && d.maker.name === maker.name).map(d => `<p class="sub">${esc(maker.name)}の${esc(d.maker.category)}（${d.modelList.length}機種）は → <a href="${makerUrl(d)}">${esc(maker.name)} ${esc(d.maker.category)}の交換${d.partWord || 'フィルター'}一覧</a></p>`).join('')}
+${datasets.filter(d => d !== ds && d.maker.name === maker.name).map(d => `<p class="sub">${esc(maker.name)}の${esc(d.maker.category)}（${d.modelList.length}機種）は → <a href="${makerUrl(d)}">${esc(maker.name)} ${esc(d.maker.category)}の交換${(d.partWord || 'フィルター').replace(/^交換/, '')}一覧</a></p>`).join('')}
 ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多い順）`, `${esc(maker.name)}の${esc(maker.category)}で、適用機種の多い純正部品です。自分の機種に合うかは、下の一覧から型番を選んで確認してください。`)}
 <div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
@@ -484,7 +493,7 @@ function topPage() {
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」「CV-」「PJ-」「KN-」「AX-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
 </section>
 
 <h2 class="h2">収録しているメーカー</h2>
@@ -933,11 +942,32 @@ function seo(urls) {
   // ページの作りを変えた日（全ページに影響する変更をしたら更新する）
   const TEMPLATE_UPDATED = '2026-11-14';
   const maxd = (a, b) => (a > b ? a : b);
-  const dateOf0 = u => { const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm) { const hit = allParts.find(p => slug(p.id) === pm[1]); if (hit) return hit.ds.checkedAt; } const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
-  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+  // サイトマップは製品カテゴリ（データセット）ごとに分け、/sitemap.xml をその索引にする。
+  // Search Console の「ページのインデックス登録」をサイトマップで絞り込むと、カテゴリごとの登録数が見られる。
+  const partSlug = Object.fromEntries(allParts.map(p => [slug(p.id), p]));
+  const groupOf = u => {
+    const pm = u.match(/^\/parts\/([^/]+)\/$/);
+    if (pm && partSlug[pm[1]]) return 'parts-' + partSlug[pm[1]].ds.maker.id;
+    const d = datasets.find(d => u.startsWith(makerUrl(d)));
+    return d ? d.maker.id : 'core';
+  };
+  const dateOf = u => { const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
+  const groups = {};
+  for (const u of urls) (groups[groupOf(u)] ||= []).push(u);
+  fs.mkdirSync(path.join(OUT, 'sitemaps'), { recursive: true });
+  const names = Object.keys(groups).sort((a, b) => (a === 'core' ? -1 : b === 'core' ? 1 : a.localeCompare(b)));
+  for (const g of names) {
+    fs.writeFileSync(path.join(OUT, 'sitemaps', `${g}.xml`), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `<url><loc>${SITE}${u}</loc><lastmod>${maxd(dateOf0(u), TEMPLATE_UPDATED)}</lastmod></url>`).join('\n')}
+${groups[g].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${maxd(dateOf(u), TEMPLATE_UPDATED)}</lastmod></url>`).join('\n')}
 </urlset>`);
+  }
+  const gdate = g => groups[g].map(u => maxd(dateOf(u), TEMPLATE_UPDATED)).sort().pop();
+  fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${names.map(g => `<sitemap><loc>${SITE}/sitemaps/${g}.xml</loc><lastmod>${gdate(g)}</lastmod></sitemap>`).join('\n')}
+</sitemapindex>`);
+  if (Object.values(groups).reduce((n, a) => n + a.length, 0) !== urls.length) throw new Error('サイトマップのURL数が合わない');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nDisallow: /search/\nSitemap: ${SITE}/sitemap.xml\n`);
 }
 
