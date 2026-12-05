@@ -56,6 +56,14 @@ const KINDS = {
   acfilter: { label: 'エアーフィルター', cls: 'b-dust', order: 2 },
   pcu:      { label: 'プラズマクラスターイオン発生ユニット', cls: 'b-air', order: 3 },
   acclean:  { label: '空気清浄・脱臭フィルター', cls: 'b-air', order: 4 },
+  wfilter:  { label: '浄水フィルター', cls: 'b-care', order: 1 },
+  wtank:    { label: '給水タンク', cls: 'b-care', order: 2 },
+  ice:      { label: '製氷皿・貯氷ケース', cls: 'b-dust', order: 3 },
+  pocket:   { label: 'ドアポケット・たまごしきり', cls: 'b-air', order: 4 },
+  shelf:    { label: '棚・トレー', cls: 'b-air', order: 5 },
+  case:     { label: 'ケース', cls: 'b-disp', order: 6 },
+  power:    { label: 'アダプター・ケーブル・電池', cls: 'b-disp', order: 7 },
+  pctank:   { label: 'タンク・キャップ', cls: 'b-disp', order: 6 },
 };
 
 // ---------- データ読み込み ----------
@@ -323,7 +331,7 @@ ${buckets.map(b => { const xs = ps.filter(b.test); return xs.length ? `<tr><th>$
   // 冒頭の結論：汚れ・ニオイで替えるフィルターを、交換めやすの短い順に
   const FIX = ds.answerKinds || ['vapor', 'humid', 'humidpre', 'pre', 'ag', 'dust', 'deo', 'combo', 'set', 'pfilter', 'vfilter', 'filter'];
   const isPrim = p => (ds.primaryKinds || []).includes(p.kind);
-  const fixParts = ps.filter(p => FIX.includes(p.kind)).sort((a, b) => (ds.answerPrimaryFirst ? isPrim(b) - isPrim(a) : 0) || lifeMonths(a.life) - lifeMonths(b.life)).slice(0, 5);
+  const fixParts = ps.filter(p => FIX.includes(p.kind)).sort((a, b) => (ds.answerPrimaryFirst ? isPrim(b) - isPrim(a) : 0) || (ds.answerKinds ? ds.answerKinds.indexOf(a.kind) - ds.answerKinds.indexOf(b.kind) : 0) || lifeMonths(a.life) - lifeMonths(b.life)).slice(0, 5);
   const fixLabel = p => ds.hideLife ? p.name : p.kind === 'vapor' ? `気化フィルター（${p.type === 'care' ? 'お手入れ' : '使い捨て'}）` : ['pfilter', 'vfilter'].includes(p.kind) && p.name !== KINDS[p.kind].label ? `${KINDS[p.kind].label}（${p.name}）` : KINDS[p.kind].label;
   const vaporBoth = fixParts.some(p => p.kind === 'vapor' && p.type === 'care') && fixParts.some(p => p.kind === 'vapor' && p.type === 'disposable');
   const allLong = !ds.hideLife && fixParts.every(p => p.life && ['year', 'season', 'none'].includes(p.life.unit) && lifeMonths(p.life) >= 60);
@@ -476,7 +484,7 @@ function topPage() {
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
 </section>
 
 <h2 class="h2">収録しているメーカー</h2>

@@ -1,0 +1,1903 @@
+{
+ "maker": {
+  "id": "sharp-pcig",
+  "name": "シャープ",
+  "navName": "シャープ イオン発生機",
+  "nameFull": "シャープ",
+  "category": "プラズマクラスターイオン発生機",
+  "modelLabelHint": "形名は本体の底面や背面のラベルと、取扱説明書の表紙に書かれています。「IG-」から始まる英数字です。",
+  "modelNote": "形名の末尾の「-W」「-B」「-R」などは本体色を表す記号です。検索するときは省いて入力してください。フィルターやタンクは本体色によって部品番号が違うものがあります。",
+  "partsPolicy": "シャープ公式の別売品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号・価格・交換目安は、シャープ公式サポート「プラズマクラスターイオン発生機 別売オプション品」の内容です。Amazonのボタンは、部品番号で検索して出品が見つかった部品にだけ付けています（2026/12/05確認）。",
+  "officialShop": "https://jp.sharp/support/pcig/option.html",
+  "genuineNote": "交換用ユニットはAmazonに互換品も出品されています。純正品は商品名に品番（例：IZ-C90M）と「シャープ」「純正」が入っています。品番で照合してください。"
+ },
+ "checkedAt": "2026-12-05",
+ "sourceUrl": "https://jp.sharp/support/pcig/option.html",
+ "sourceName": "シャープ プラズマクラスターイオン発生機 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/pcig/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "交換ユニット",
+ "modelTitle": "{id} の交換用プラズマクラスターイオン発生ユニット・フィルター｜品番と価格（シャープ）",
+ "makerH1": "シャープ プラズマクラスターイオン発生機の交換ユニット・フィルター 機種別一覧",
+ "makerTitle": "シャープ プラズマクラスターイオン発生機の交換ユニット 型番別一覧｜IG-シリーズ51機種",
+ "makerDesc": "シャープのプラズマクラスターイオン発生機（IG-シリーズ）の交換用イオン発生ユニット・フィルター・加湿フィルター・ACアダプターを型番から探せます。51機種それぞれに合う純正部品の品番と希望小売価格を、メーカー公式の別売品情報から一覧にしています。",
+ "primaryKinds": [
+  "pcu",
+  "filter",
+  "humid",
+  "ag"
+ ],
+ "answerKinds": [
+  "pcu",
+  "filter",
+  "humid",
+  "ag"
+ ],
+ "answerTitle": "交換用ユニット・フィルターを買い替えるときの部品",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^IG-[A-D0-9]",
+   "key": "ad",
+   "name": "IG-A〜D（IG-B20・C20・DK100ほか）"
+  },
+  {
+   "re": "^IG-[E-Z]",
+   "key": "ez",
+   "name": "IG-E〜N（IG-EK100・FK100・GK100・NM1Sほか）"
+  }
+ ],
+ "parts": [
+  {
+   "id": "2023730002",
+   "name": "マグネット",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0BQGG7TFF",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "2205120001",
+   "name": "USBコード",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B0HJ547TLX",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GK1S"
+   ]
+  },
+  {
+   "id": "2206000001",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GK1S"
+   ]
+  },
+  {
+   "id": "2811100016",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BA15",
+    "IG-BC15"
+   ]
+  },
+  {
+   "id": "2811100017",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BA15",
+    "IG-BC15"
+   ]
+  },
+  {
+   "id": "2811100018",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BA15",
+    "IG-BC15"
+   ]
+  },
+  {
+   "id": "2811100032",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "2811100032",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CC15"
+   ]
+  },
+  {
+   "id": "2811100034",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ベージュ系",
+   "amazonQuery": "2811100034",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CC15"
+   ]
+  },
+  {
+   "id": "2811100035",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CC15"
+   ]
+  },
+  {
+   "id": "2811100177",
+   "name": "アタッチメント",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FC1",
+    "IG-GC1"
+   ]
+  },
+  {
+   "id": "2811380006",
+   "name": "スタンド",
+   "kind": "acc",
+   "pack": 1,
+   "amazonQuery": "2811380006",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DX100"
+   ]
+  },
+  {
+   "id": "2811380007",
+   "name": "フィルターワク（白）",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "加湿フィルター枠（白）、外周に歯車形状のある方のフィルターワクです",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "2811380008",
+   "name": "フィルターオサエ",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "加湿フィルター枠（黒）",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "2811380015",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GTA20"
+   ]
+  },
+  {
+   "id": "2811380023",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "amazonQuery": "2811380023",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-HTA20",
+    "IG-KTA20",
+    "IG-LTA20"
+   ]
+  },
+  {
+   "id": "2811710001",
+   "name": "ネックストラップ（グレー色）",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-NM1S"
+   ]
+  },
+  {
+   "id": "2811710002",
+   "name": "ネックストラップ（黒色）",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-NM1S"
+   ]
+  },
+  {
+   "id": "2812010010",
+   "name": "取付用ベルト",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B015JEB6TU",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GCF15",
+    "IG-HCF15"
+   ]
+  },
+  {
+   "id": "2812530017",
+   "name": "デスクトップルーバー",
+   "kind": "acc",
+   "pack": 1,
+   "amazonQuery": "2812530017",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813100001",
+   "name": "ユニット清掃ブラシ",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B0GK7N8N77",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20",
+    "IG-CM1",
+    "IG-D230",
+    "IG-DK1S",
+    "IG-DK100",
+    "IG-DL1S",
+    "IG-DM1S",
+    "IG-DX100",
+    "IG-EK100",
+    "IG-EX20",
+    "IG-FK100",
+    "IG-GBP1",
+    "IG-GK1S",
+    "IG-GK100",
+    "IG-GTA20",
+    "IG-HBP1",
+    "IG-HTA20",
+    "IG-HTA30",
+    "IG-KTA20",
+    "IG-LTA20",
+    "IG-NM1S"
+   ]
+  },
+  {
+   "id": "2813100004",
+   "name": "清掃ブラシ",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B015LYGCYW",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FC1",
+    "IG-GC1",
+    "IG-HC1",
+    "IG-HC15",
+    "IG-JC1",
+    "IG-KC1"
+   ]
+  },
+  {
+   "id": "2813100005",
+   "name": "清掃ブラシ",
+   "kind": "acc",
+   "pack": 1,
+   "asin": "B077B9GJ8X",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-JC15",
+    "IG-KC15",
+    "IG-LC15",
+    "IG-MX15",
+    "IG-NX15"
+   ]
+  },
+  {
+   "id": "2813120003",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813120010",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK1S",
+    "IG-GK1S"
+   ]
+  },
+  {
+   "id": "2813120013",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100"
+   ]
+  },
+  {
+   "id": "2813120017",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FK100"
+   ]
+  },
+  {
+   "id": "2813370005",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "2813370005",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370006",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "イエロー系",
+   "amazonQuery": "2813370006",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370007",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "amazonQuery": "2813370007",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370008",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "グリーン系",
+   "amazonQuery": "2813370008",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370009",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "オレンジ系",
+   "amazonQuery": "2813370009",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370010",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブルー系",
+   "amazonQuery": "2813370010",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370011",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "amazonQuery": "2813370011",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370012",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "amazonQuery": "2813370012",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20"
+   ]
+  },
+  {
+   "id": "2813370013",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B200"
+   ]
+  },
+  {
+   "id": "2813370014",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B200"
+   ]
+  },
+  {
+   "id": "2813370015",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B200"
+   ]
+  },
+  {
+   "id": "2813370016",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B100",
+    "IG-C100"
+   ]
+  },
+  {
+   "id": "2813370017",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B100",
+    "IG-C100"
+   ]
+  },
+  {
+   "id": "2813370018",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B100",
+    "IG-C100"
+   ]
+  },
+  {
+   "id": "2813370022",
+   "name": "イオンエアフィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813370023",
+   "name": "加湿エアフィルター",
+   "kind": "humid",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "amazonQuery": "2813370023",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813370024",
+   "name": "イオンエアフィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "amazonQuery": "2813370024",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813370025",
+   "name": "加湿エアフィルター",
+   "kind": "humid",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "amazonQuery": "2813370025",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813370026",
+   "name": "イオンエアフィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813370027",
+   "name": "加湿エアフィルター",
+   "kind": "humid",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "asin": "B01A9VUHC0",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813370031",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "2813370031",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370032",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B0779ZZDXT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370033",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ブルー系",
+   "amazonQuery": "2813370033",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370034",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "オレンジ系",
+   "asin": "B0779VDWXD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370035",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "グリーン系",
+   "amazonQuery": "2813370035",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370036",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "ピンク系",
+   "amazonQuery": "2813370036",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370037",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "イエロー系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2813370038",
+   "name": "内部フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "asin": "B077B8CSHT",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-C100"
+   ]
+  },
+  {
+   "id": "2813370041",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "amazonQuery": "2813370041",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DL1S"
+   ]
+  },
+  {
+   "id": "2813370047",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "asin": "B077B9GCDM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-D230"
+   ]
+  },
+  {
+   "id": "2813370048",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-D230"
+   ]
+  },
+  {
+   "id": "2813370049",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "2813370049",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-D230"
+   ]
+  },
+  {
+   "id": "2813370059",
+   "name": "フィルターカバー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "ブラウン系",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-D230"
+   ]
+  },
+  {
+   "id": "2813370062",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-EX20"
+   ]
+  },
+  {
+   "id": "2813370077",
+   "name": "プレフィルター",
+   "kind": "filter",
+   "pack": 1,
+   "asin": "B0BJQ1NDXC",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GCF15",
+    "IG-HCF15"
+   ]
+  },
+  {
+   "id": "2813370083",
+   "name": "花粉キャッチフィルター（1枚）",
+   "kind": "filter",
+   "pack": 1,
+   "asin": "B01M5ARJB3",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-HC15",
+    "IG-JC15",
+    "IG-KC15",
+    "IG-LC15"
+   ]
+  },
+  {
+   "id": "2813370086",
+   "name": "花粉キャッチフィルター（1枚）",
+   "kind": "filter",
+   "pack": 1,
+   "amazonQuery": "2813370086",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-MX15",
+    "IG-NX15"
+   ]
+  },
+  {
+   "id": "2813440001",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "amazonQuery": "2813440001",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813440002",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "amazonQuery": "2813440002",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813440003",
+   "name": "タンクキャップ",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "amazonQuery": "2813440003",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2813850001",
+   "name": "ノズル",
+   "kind": "acc",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GBP1"
+   ]
+  },
+  {
+   "id": "2814210001",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "キャップ付",
+   "amazonQuery": "2814210001",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "2814210006",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "キャップは別売です。",
+   "asin": "B01NALI23W",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK1S",
+    "IG-GK1S"
+   ]
+  },
+  {
+   "id": "2814210007",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "キャップ付",
+   "asin": "B0779YJMFG",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100"
+   ]
+  },
+  {
+   "id": "2814210008",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "ピンク系、キャップ付",
+   "amazonQuery": "2814210008",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-EK100"
+   ]
+  },
+  {
+   "id": "2814210012",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "ブルー系、キャップ付",
+   "asin": "B0779V9R1P",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FK100"
+   ]
+  },
+  {
+   "id": "2814210013",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "グレー系、キャップ付",
+   "asin": "B0779XLNKD",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FK100"
+   ]
+  },
+  {
+   "id": "2814210015",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "グレー系、キャップ付",
+   "asin": "B01MDLQVUJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "2814210016",
+   "name": "タンク",
+   "kind": "pctank",
+   "pack": 1,
+   "typeLabel": "ピンク系、キャップ付",
+   "asin": "B01M244LKG",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "2815120003",
+   "name": "USBコード",
+   "kind": "power",
+   "pack": 1,
+   "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CM1",
+    "IG-DK1S",
+    "IG-DM1S"
+   ]
+  },
+  {
+   "id": "2815120008",
+   "name": "USBコード",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-EX20"
+   ]
+  },
+  {
+   "id": "2815120011",
+   "name": "USBケーブル",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "車内設置用 1ｍ",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FC1",
+    "IG-GC1"
+   ]
+  },
+  {
+   "id": "2815120012",
+   "name": "USBケーブル",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "室内設置用 1.8ｍ",
+   "asin": "B00TVZA67W",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FC1",
+    "IG-GC1"
+   ]
+  },
+  {
+   "id": "2815120013",
+   "name": "USBケーブル",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-HC15",
+    "IG-JC15",
+    "IG-KC15"
+   ]
+  },
+  {
+   "id": "2815120014",
+   "name": "USBケーブル",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B077BDRJ7G",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-JC1",
+    "IG-KC1"
+   ]
+  },
+  {
+   "id": "2815120015",
+   "name": "USBケーブル",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-LC15",
+    "IG-MX15",
+    "IG-NX15"
+   ]
+  },
+  {
+   "id": "2815120017",
+   "name": "USB（Type-C）充電ケーブル",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-NM1S"
+   ]
+  },
+  {
+   "id": "2816000006",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CM1",
+    "IG-DK1S",
+    "IG-DM1S"
+   ]
+  },
+  {
+   "id": "2816000012",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BC15",
+    "IG-CC15"
+   ]
+  },
+  {
+   "id": "2816000015",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DX100"
+   ]
+  },
+  {
+   "id": "2816000024",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B00TW20MQO",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DC15",
+    "IG-EC15"
+   ]
+  },
+  {
+   "id": "2816000034",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-EX20"
+   ]
+  },
+  {
+   "id": "2816000045",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B00TVYJIKY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FC15",
+    "IG-GC15"
+   ]
+  },
+  {
+   "id": "2816000047",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FC1",
+    "IG-GC1"
+   ]
+  },
+  {
+   "id": "2816000048",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GBP1",
+    "IG-HBP1"
+   ]
+  },
+  {
+   "id": "2816000051",
+   "name": "E26延長アダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GTA20",
+    "IG-HTA30"
+   ]
+  },
+  {
+   "id": "2816000053",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B015JF0WK8",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GCF15",
+    "IG-HCF15"
+   ]
+  },
+  {
+   "id": "2816000058",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B01MF77SRN",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-HC1",
+    "IG-HC15",
+    "IG-JC1",
+    "IG-JC15"
+   ]
+  },
+  {
+   "id": "2816000059",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20",
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "2816000061",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-KC1"
+   ]
+  },
+  {
+   "id": "2816000067",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-KC15"
+   ]
+  },
+  {
+   "id": "2816000069",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "asin": "B0CM5V76LB",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-LC15",
+    "IG-MX15",
+    "IG-NX15"
+   ]
+  },
+  {
+   "id": "FZ-AG01K1",
+   "name": "Ag+イオンカートリッジ（1個）",
+   "kind": "ag",
+   "pack": 1,
+   "shared": true,
+   "typeLabel": "交換目安：約1年（1日平均約2.5Lの水を使用した場合）",
+   "asin": "B009ODJPMI",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "FZ-AG01K2",
+   "name": "Ag+イオンカートリッジ（2個）",
+   "kind": "ag",
+   "pack": 1,
+   "shared": true,
+   "typeLabel": "交換目安：約1年（1日平均約2.5Lの水を使用した場合）",
+   "asin": "B01E8LTAAC",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "FZ-AG01K4",
+   "name": "Ag+イオンカートリッジ（4個）",
+   "kind": "ag",
+   "pack": 1,
+   "shared": true,
+   "typeLabel": "交換目安：約1年（1日平均約2.5Lの水を使用した場合）",
+   "asin": "B09BYZY6F7",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "IZ-B15AC",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "デスクトップルーバー付",
+   "price": 2090,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BA15",
+    "IG-BC15",
+    "IG-CC15"
+   ]
+  },
+  {
+   "id": "IZ-B15CAR",
+   "name": "カーアダプター",
+   "kind": "power",
+   "pack": 1,
+   "price": 2090,
+   "asin": "B0030VHU5O",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BA15"
+   ]
+  },
+  {
+   "id": "IZ-BB20-B",
+   "name": "電池ケース",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "壁掛けホルダー（形名：IZ-WB20-W）との併用はできません。",
+   "price": 1980,
+   "asin": "B002SW39VA",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20",
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "IZ-BEX20",
+   "name": "電池ケース",
+   "kind": "power",
+   "pack": 1,
+   "price": 2200,
+   "asin": "B008MT1UT6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-EX20"
+   ]
+  },
+  {
+   "id": "IZ-BTCM1",
+   "name": "リチウムイオン充電池",
+   "kind": "power",
+   "pack": 1,
+   "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
+   "price": 3300,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CM1"
+   ]
+  },
+  {
+   "id": "IZ-BTDM1",
+   "name": "リチウムイオン充電池",
+   "kind": "power",
+   "pack": 1,
+   "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
+   "price": 2640,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DM1S"
+   ]
+  },
+  {
+   "id": "IZ-C100M",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 6050,
+   "asin": "B085MBQPQY",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-MX15",
+    "IG-NX15"
+   ]
+  },
+  {
+   "id": "IZ-C251J",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個入）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 15730,
+   "asin": "B072JGQWGR",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-251JF"
+   ]
+  },
+  {
+   "id": "IZ-C301",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個入）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 22990,
+   "asin": "B019YSR1K0",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-301JF",
+    "IG-302JF"
+   ]
+  },
+  {
+   "id": "IZ-C75C",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 3080,
+   "asin": "B00AFSQRXQ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DC15",
+    "IG-EC15",
+    "IG-EX20",
+    "IG-FC15",
+    "IG-GC15"
+   ]
+  },
+  {
+   "id": "IZ-C75P",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "shared": true,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "asin": "B008P8FXK6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK1S",
+    "IG-GK1S"
+   ]
+  },
+  {
+   "id": "IZ-C75S",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "shared": true,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "asin": "B007RTWS1G",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-D230",
+    "IG-DK100",
+    "IG-DX100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "IZ-C80S2",
+   "name": "交換用プラズマクラスターイオン発生ユニット（2個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 27500,
+   "asin": "B084RV17MS",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GA130"
+   ]
+  },
+  {
+   "id": "IZ-C90MR",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "shared": true,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "asin": "B0HP1339BJ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-HC15",
+    "IG-HTA20",
+    "IG-HTA30",
+    "IG-JC15",
+    "IG-KC15",
+    "IG-KTA20",
+    "IG-LC15",
+    "IG-LTA20"
+   ]
+  },
+  {
+   "id": "IZ-CB100",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 7260,
+   "asin": "B002WAM6PI",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-A100",
+    "IG-B100",
+    "IG-C100"
+   ]
+  },
+  {
+   "id": "IZ-CB15",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 3080,
+   "asin": "B00358AI7Y",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BA15",
+    "IG-BC15",
+    "IG-CC15"
+   ]
+  },
+  {
+   "id": "IZ-CB20",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 3080,
+   "asin": "B0GCLWFH6D",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20",
+    "IG-C20"
+   ]
+  },
+  {
+   "id": "IZ-CB200",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 9130,
+   "asin": "B0DY3T2XGL",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B200"
+   ]
+  },
+  {
+   "id": "IZ-CBK100",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 6600,
+   "asin": "B007O3UWRM",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "IZ-CCM1",
+   "name": "交換用プラズマクラスターイオン発生ユニット（1個）",
+   "kind": "pcu",
+   "pack": 1,
+   "typeLabel": "交換目安：約2年（1日24時間運転した場合)",
+   "price": 3410,
+   "asin": "B00469040C",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-CM1",
+    "IG-DL1S",
+    "IG-DM1S",
+    "IG-GBP1",
+    "IG-GTA20",
+    "IG-HBP1",
+    "IG-NM1S"
+   ]
+  },
+  {
+   "id": "IZ-D15AC",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "デスクトップルーバー付",
+   "price": 2090,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DC15"
+   ]
+  },
+  {
+   "id": "IZ-E15AC",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "price": 1980,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-EC15",
+    "IG-FC15",
+    "IG-GC15"
+   ]
+  },
+  {
+   "id": "IZ-F251J",
+   "name": "交換用除塵フィルター（5枚入）",
+   "kind": "filter",
+   "pack": 1,
+   "price": 4400,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-251JF"
+   ]
+  },
+  {
+   "id": "IZ-FA100",
+   "name": "交換用フィルター（10枚入）",
+   "kind": "filter",
+   "pack": 1,
+   "price": 1210,
+   "asin": "B001Q6N4XW",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-A100"
+   ]
+  },
+  {
+   "id": "IZ-FD100",
+   "name": "花粉キャッチフィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "本体装着のフィルターと取り替えてご使用ください。",
+   "price": 1100,
+   "asin": "B008KEMGFU",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-DX100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "IZ-FGCF15",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "集じん・脱臭一体型フィルター（1枚）、洗える脱臭フィルター（1枚）のセット",
+   "price": 2420,
+   "asin": "B00XBKG1JU",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-GCF15",
+    "IG-HCF15"
+   ]
+  },
+  {
+   "id": "IZ-FLDK10",
+   "name": "フェイスケアルーバー",
+   "kind": "acc",
+   "pack": 1,
+   "price": 1980,
+   "asin": "B008KEMQT6",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "IZ-JAC1",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "price": 5500,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-251JF",
+    "IG-301JF",
+    "IG-302JF"
+   ]
+  },
+  {
+   "id": "IZ-MFBK10",
+   "name": "加湿フィルター",
+   "kind": "humid",
+   "pack": 1,
+   "typeLabel": "交換目安：約4年（加湿運転を1日8時間した場合）",
+   "price": 1980,
+   "noAmazon": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-BK100"
+   ]
+  },
+  {
+   "id": "IZ-MFDK10",
+   "name": "加湿フィルター",
+   "kind": "humid",
+   "pack": 1,
+   "typeLabel": "交換目安：約10年（加湿イオン運転を1日8時間した場合。）、フィルターわくは付属しておりません。",
+   "price": 2750,
+   "asin": "B0098TNHM2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK100",
+    "IG-EK100",
+    "IG-FK100",
+    "IG-GK100"
+   ]
+  },
+  {
+   "id": "IZ-MFDK1S",
+   "name": "加湿フィルター",
+   "kind": "humid",
+   "pack": 1,
+   "typeLabel": "交換目安：6ヶ月（1日24時間使用した場合）",
+   "price": 1100,
+   "asin": "B008KEMG9Q",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-DK1S",
+    "IG-GK1S"
+   ]
+  },
+  {
+   "id": "IZ-WB20-W",
+   "name": "壁掛けホルダー",
+   "kind": "acc",
+   "pack": 1,
+   "typeLabel": "電池ケース（形名：IZ-BB20-B）との併用はできません。",
+   "price": 1540,
+   "asin": "B002NWMKY2",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "IG-B20",
+    "IG-C20"
+   ]
+  }
+ ]
+}
