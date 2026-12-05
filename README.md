@@ -79,6 +79,7 @@
 ## シャープ加湿機のデータ
 
 `data/sharp-humidifier.json` は `data-src/sharp-humidifier-build.mjs` から作る（`node data-src/sharp-humidifier-build.mjs`）。
+`data/sharp-fridge.json`・`data/sharp-pcig.json` は `data-src/sharp-grouped-lib.mjs`（共通処理）を使う `data-src/sharp-fridge-build.mjs`・`data-src/sharp-pcig-build.mjs` から作る。
 `data/sharp-washer.json`・`data/sharp-cleaner.json`・`data/sharp-aircon.json` も同じ（`data-src/sharp-washer-build.mjs`・`data-src/sharp-cleaner-build.mjs`・`data-src/sharp-aircon-build.mjs`。Amazonの確認結果は `data-src/sharp-*-amazon.json`）。
 `data/sharp-heater.json`・`data/sharp-ricecooker.json` も同じ（`data-src/sharp-heater-build.mjs`・`data-src/sharp-ricecooker-build.mjs`。取得した内容は `data-src/*-options.tsv`）。
 部品に `noAmazon: true` があるとAmazonのボタンを出さない（検索しても出品が見つからなかった部品）。`amazonQuery` があると、その語でAmazonを検索する。
