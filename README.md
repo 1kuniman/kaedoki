@@ -76,6 +76,10 @@
 
 `build.mjs` の `COMPARE` に `[部品番号A, 部品番号B, 補足]` を足すと `/compare/a-vs-b/` が生成される。比較に使うのはデータにある事実（価格・入数・交換めやす・適用機種）と、補足に書く公式の記載だけ。
 
+## 交換時期ガイド（自動生成）
+
+`build.mjs` の `LIFE_GUIDES` に書いたデータセット（パナソニック加湿機・パナソニック空気清浄機・ダイキン・クリンスイ）は、`/guide/<名前>/` に交換時期ガイドを自動で作る。中身はデータセットの品番・価格・交換めやす・`lifeNote` だけから作り、機種一覧ページと機種ページからリンクする（2026-12-07追加）。
+
 ## シャープ加湿機のデータ
 
 `data/sharp-humidifier.json` は `data-src/sharp-humidifier-build.mjs` から作る（`node data-src/sharp-humidifier-build.mjs`）。
