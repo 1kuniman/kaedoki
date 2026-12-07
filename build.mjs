@@ -373,7 +373,7 @@ ${partRows}
 </table>
 <p class="sub">${hasPrice ? (ds.priceLabel ? `${priceLabel}は${esc(ds.sourceKind || 'メーカーカタログ')}記載の税込価格です。` : '直販価格はメーカー直販サイトの税込価格です。') : ''}Amazonの価格は出品者によって変わります。</p>
 
-${costHtml}${monthHtml}${freqHtml}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}
+${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}
 
 <h2 class="h2">買う前に確認すること</h2>
 <ul class="notes">
@@ -451,6 +451,7 @@ function makerPage(ds) {
 <h1 class="h1">${ds.makerH1 ? esc(ds.makerH1) : `${esc(maker.name)} ${esc(maker.category)}の交換${pw} 機種別一覧`}</h1>
 <p class="lead">${ds.modelList.length}機種を収録。形名を選ぶと、その機種に合う交換部品の部品番号${ds.hideLife ? 'と価格' : 'と交換のめやす'}が表示されます。</p>
 ${datasets.filter(d => d !== ds && d.maker.name === maker.name).map(d => `<p class="sub">${esc(maker.name)}の${esc(d.maker.category)}（${d.modelList.length}機種）は → <a href="${makerUrl(d)}">${esc(maker.name)} ${esc(d.maker.category)}の交換${(d.partWord || 'フィルター').replace(/^交換/, '')}一覧</a></p>`).join('')}
+${guideLink(ds)}
 ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多い順）`, `${esc(maker.name)}の${esc(maker.category)}で、適用機種の多い純正部品です。自分の機種に合うかは、下の一覧から型番を選んで確認してください。`)}
 <div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
@@ -737,6 +738,90 @@ ${buyBox(ds, [...cares].sort((a, b) => b.models.length - a.models.length).slice(
     desc: 'ダイニチ加湿器の抗菌気化フィルターのクエン酸洗浄。ぬるま湯4Lにクエン酸約25g（大さじ2杯半）で30分〜2時間、臭いは重曹約150gで約60分。頻度、やってはいけないこと、交換の目安を取扱説明書からまとめました。',
     canonical: U, ds, crumbs: [{ name: 'ダイニチのフィルターの洗い方' }], body,
   });
+}
+
+// ---------- メーカー別の交換時期ガイド（データセットの公式データから生成） ----------
+const LIFE_GUIDES = {
+  'panasonic-humidifier': {
+    url: '/guide/panasonic-humidifier-filter-life/',
+    name: 'パナソニック加湿機の交換時期',
+    h1: 'パナソニック加湿機のフィルター交換時期と品番一覧',
+    title: 'パナソニック加湿機のフィルター交換時期｜約10年・約4シーズン・約1シーズンの品番一覧',
+    desc: 'パナソニック加湿機（FE-KX・FE-KF・FE-KXなど）の加湿フィルター・クリーニングフィルター・除菌剤の交換めやすと品番、1か月あたりの費用を、パナソニック公式の別売品資料からまとめました。',
+    lead: 'パナソニックの加湿機の加湿フィルターは、品番によって交換のめやすが「約10年」「約4シーズン」「約1シーズン」と大きく違います。自分の機種のフィルターがどれかを、パナソニック公式の別売品資料の品番・価格・交換のめやすから確認できるように一覧にしました。',
+    cost: true,
+  },
+  panasonic: {
+    url: '/guide/panasonic-airpurifier-filter-life/',
+    name: 'パナソニック空気清浄機の交換時期',
+    h1: 'パナソニック加湿空気清浄機のフィルター交換時期と品番一覧',
+    title: 'パナソニック加湿空気清浄機のフィルター交換時期｜加湿・集じん・脱臭フィルターの品番一覧',
+    desc: 'パナソニック加湿空気清浄機（F-VXシリーズなど）の加湿フィルター・集じんフィルター・脱臭フィルターの交換めやすと品番・価格を、パナソニック公式カタログからまとめました。',
+    lead: 'パナソニックの加湿空気清浄機の加湿・集じん・脱臭フィルターの交換めやすと品番を、パナソニック公式カタログの記載から一覧にしました。交換めやすの条件（1日の運転時間など）もあわせて載せています。',
+  },
+  daikin: {
+    url: '/guide/daikin-airpurifier-filter-life/',
+    name: 'ダイキン空気清浄機の交換時期',
+    h1: 'ダイキン空気清浄機のフィルター交換時期と品番一覧',
+    title: 'ダイキン空気清浄機のフィルター交換時期｜メーカーが公表している交換めやすと品番一覧',
+    desc: 'ダイキン空気清浄機（MCK・ACKシリーズなど）の集じんフィルター・脱臭フィルター・加湿フィルター・ストリーマユニットなどの交換めやすと品番・価格を、ダイキン公式の情報からまとめました。',
+    lead: 'ダイキンの空気清浄機の交換部品について、ダイキン公式通販と公式製品ページで交換めやすが公表されているものと、公表されていないもの（取扱説明書で確認が必要なもの）を分けて一覧にしました。',
+  },
+  cleansui: {
+    url: '/guide/cleansui-cartridge-life/',
+    name: 'クリンスイの交換時期',
+    h1: 'クリンスイ浄水器のカートリッジ交換時期と品番一覧',
+    title: 'クリンスイ浄水器のカートリッジ交換時期｜約3か月・約6か月・約1年の品番一覧',
+    desc: 'クリンスイ浄水器（ポット型・蛇口直結型など）の交換用浄水カートリッジの交換めやすと品番・価格を、クリンスイ公式オンラインストアの記載からまとめました。',
+    lead: 'クリンスイの浄水器の交換用カートリッジは、品番によって交換めやすが違います。クリンスイ公式オンラインストアの記載をもとに、交換めやすと品番・価格を一覧にしました。使用量や水質によって変わるため、めやすとして見てください。',
+  },
+};
+const guideLink = ds => { const g = LIFE_GUIDES[ds.maker.id]; return g ? `<p>${esc(ds.maker.name)}の${esc(ds.maker.category)}の交換時期をまとめて見るなら → <a href="${g.url}">${esc(g.h1)}</a></p>` : ''; };
+
+function lifeGuide(ds) {
+  const g = LIFE_GUIDES[ds.maker.id];
+  const parts = ds.parts.filter(p => !p.shared);
+  const kinds = [...new Set(parts.map(p => p.kind))].sort((a, b) => KINDS[a].order - KINDS[b].order);
+  const pn = p => `<a class="pn" href="${partUrl(p.id)}">${p.id}</a>`;
+  const top = (xs, n) => { const ys = [...xs].sort((a, b) => b.models.length - a.models.length); return ys.slice(0, n).map(p => `${pn(p)}${p.price ? ` <span class="sub">${yen(p.price)}${p.packLabel ? `（${esc(p.packLabel)}）` : ''}</span>` : ''}`).join('<br>') + (ys.length > n ? `<br><span class="sub">ほか${ys.length - n}点</span>` : ''); };
+  const rows = kinds.flatMap(k => { const xs = parts.filter(p => p.kind === k); return [...new Set(xs.map(lifeLabel))].sort((a, b) => (a === '取扱説明書で確認') - (b === '取扱説明書で確認') || lifeMonths(xs.find(p => lifeLabel(p) === a).life) - lifeMonths(xs.find(p => lifeLabel(p) === b).life)).map(l => [k, l, xs.filter(p => lifeLabel(p) === l)]); });
+  const notes = [];
+  for (const [k, l, xs] of rows) for (const n of new Set(xs.map(p => p.lifeNote).filter(Boolean))) { const ids = xs.filter(p => p.lifeNote === n); notes.push(`<li><strong>${esc(KINDS[k].label)}（${esc(l)}）</strong>${ids.length <= 3 ? `：${ids.map(p => p.id).join('・')}` : ''}<br>${esc(n)}</li>`); }
+  const costRows = g.cost ? parts.filter(p => p.life && p.price && p.pack === 1 && ['month', 'season', 'year'].includes(p.life.unit)).map(p => ({ p, m: lifeMonths(p.life) })).sort((a, b) => a.p.price / a.m - b.p.price / b.m) : [];
+  const groups = groupBySeries(ds, ds.modelList);
+  const pk = (ds.primaryKinds || kinds).filter(k => kinds.includes(k)).slice(0, 3);
+  const seriesCell = (gr, k) => { const cnt = {}; gr.models.flatMap(m => m.parts).filter(id => ds.partById[id] && ds.partById[id].kind === k).forEach(id => { cnt[id] = (cnt[id] || 0) + 1; }); const xs = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]); return xs.length ? xs.slice(0, 3).map(id => `<a href="${partUrl(id)}">${id}</a><br><span class="sub">${esc(lifeLabel(ds.partById[id]))}</span>`).join('<br>') + (xs.length > 3 ? `<br><span class="sub">ほか${xs.length - 3}点</span>` : '') : '—'; };
+  const body = `
+<h1 class="h1">${esc(g.h1)}</h1>
+<p class="lead">${esc(g.lead)}</p>
+
+<h2 class="h2">交換のめやす（部品の種類別）</h2>
+<table class="tbl freq">
+<thead><tr><th>部品</th><th>交換のめやす</th><th>品番（適用機種の多い順）</th></tr></thead>
+<tbody>${rows.map(([k, l, xs]) => `<tr><th>${esc(KINDS[k].label)}</th><td>${esc(l)}</td><td>${top(xs, 5)}</td></tr>`).join('')}</tbody>
+</table>
+<p class="sub">価格は${esc(ds.priceLabel || 'メーカー公式の価格')}（${esc(ds.sourceName)}の記載）で、Amazonの価格は出品者によって変わります。「取扱説明書で確認」は、公式の資料に交換めやすの記載がない部品です。</p>
+${costRows.length ? `
+<h2 class="h2">1か月あたりの費用（参考）</h2>
+<p>${esc(ds.priceLabel || '公式の価格')}を、交換めやすの月数で割った金額です。加湿フィルターは機種ごとに使える品番が決まっているため、好きなものを選べるわけではありません。自分の機種のフィルターが、年にいくらくらいかかるかの参考にしてください。</p>
+<table class="tbl parts">
+<thead><tr><th>品番</th><th>種類</th><th>価格</th><th>交換めやす</th><th>1か月あたり</th></tr></thead>
+<tbody>${costRows.map(({ p, m }) => `<tr><td>${pn(p)}</td><td>${esc(KINDS[p.kind].label)}</td><td class="price">${yen(p.price)}</td><td>${esc(p.life.label)}</td><td class="price">約${yen(Math.round(p.price / m))}</td></tr>`).join('')}</tbody>
+</table>
+<p class="sub">1か月あたり＝価格÷交換めやすの月数（1シーズン＝約6か月）。交換めやすは1日8時間運転した場合の目安で、使い方や水質によって変わります。</p>` : ''}
+
+<h2 class="h2">交換めやすの条件（公式の記載）</h2>
+<ul class="notes">${notes.join('')}</ul>
+
+<h2 class="h2">シリーズ別の主な品番</h2>
+<table class="tbl sg">
+<thead><tr><th>シリーズ</th>${pk.map(k => `<th>${esc(KINDS[k].label)}</th>`).join('')}</tr></thead>
+<tbody>${groups.map(gr => `<tr><td><a href="${makerUrl(ds)}#s-${gr.key}">${esc(gr.name)}</a><br><span class="sub">${gr.models.length <= 6 ? gr.models.map(m => m.id).join('、') : `${gr.models.slice(0, 4).map(m => m.id).join('、')} ほか${gr.models.length - 4}機種`}</span></td>${pk.map(k => `<td>${seriesCell(gr, k)}</td>`).join('')}</tr>`).join('')}</tbody>
+</table>
+<p>自分の機種の品番は、<a href="${makerUrl(ds)}">${esc(ds.maker.name)} ${esc(ds.maker.category)}の機種一覧</a>から形名のページを開くと確認できます。型番の場所は「<a href="/guide/find-model-number/">型番の確認方法</a>」にまとめています。</p>
+${buyBox(ds, topPartsOf(ds, 6), 'よく使われる交換部品（使える機種が多い順）')}
+<p class="src">出典：<a href="${esc(ds.sourceUrl)}" rel="noopener" target="_blank">${esc(ds.sourceName)}</a>（品番・価格・交換めやす）。${fmtDate(ds.checkedAt)}確認</p>`;
+  return layout({ title: g.title, desc: g.desc, canonical: g.url, ds, crumbs: [{ name: g.name }], body });
 }
 
 function sharpScheduleGuide(ds) {
@@ -1063,6 +1148,7 @@ for (const ds of datasets) {
   if (ds.maker.id === 'dainichi') { write('guide/dainichi-filter-genuine-vs-compatible/index.html', dainichiCompatGuide(ds)); urls.push('/guide/dainichi-filter-genuine-vs-compatible/'); }
   if (ds.maker.id === 'sharp') { write('guide/sharp-filter-schedule/index.html', sharpScheduleGuide(ds)); urls.push('/guide/sharp-filter-schedule/'); }
   if (ds.maker.id === 'sharp') { write('guide/sharp-humidifier-filter-care/index.html', sharpCareGuide(ds)); urls.push('/guide/sharp-humidifier-filter-care/'); }
+  if (LIFE_GUIDES[ds.maker.id]) { write(LIFE_GUIDES[ds.maker.id].url.slice(1) + 'index.html', lifeGuide(ds)); urls.push(LIFE_GUIDES[ds.maker.id].url); }
 }
 write('compare/index.html', compareIndex()); urls.push('/compare/');
 for (const c of COMPARE) { write(`compare/${slug(c[0])}-vs-${slug(c[1])}/index.html`, comparePage(c)); urls.push(compareUrl(c[0], c[1])); }
