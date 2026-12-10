@@ -1,0 +1,394 @@
+{
+ "checkedAt": null,
+ "rule": "未確認（2026-12-10時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
+ "AN-58RC1": {
+  "unchecked": true
+ },
+ "AN-52RC1": {
+  "unchecked": true
+ },
+ "AN-52RC2": {
+  "unchecked": true
+ },
+ "AN-52RC3": {
+  "unchecked": true
+ },
+ "AN-52RC5": {
+  "unchecked": true
+ },
+ "AN-37RC1": {
+  "unchecked": true
+ },
+ "AN-37RC2": {
+  "unchecked": true
+ },
+ "0126380056": {
+  "unchecked": true
+ },
+ "0106380602": {
+  "unchecked": true
+ },
+ "0106380067": {
+  "unchecked": true
+ },
+ "0106380512": {
+  "unchecked": true
+ },
+ "0106380416": {
+  "unchecked": true
+ },
+ "0106380481": {
+  "unchecked": true
+ },
+ "0106380568": {
+  "unchecked": true
+ },
+ "0106380513": {
+  "unchecked": true
+ },
+ "0106380616": {
+  "unchecked": true
+ },
+ "0106380620": {
+  "unchecked": true
+ },
+ "0106380562": {
+  "unchecked": true
+ },
+ "0106380608": {
+  "unchecked": true
+ },
+ "0106380615": {
+  "unchecked": true
+ },
+ "0106380614": {
+  "unchecked": true
+ },
+ "0106380577": {
+  "unchecked": true
+ },
+ "0106380588": {
+  "unchecked": true
+ },
+ "0106380533": {
+  "unchecked": true
+ },
+ "0106380590": {
+  "unchecked": true
+ },
+ "0106380603": {
+  "unchecked": true
+ },
+ "0106380436": {
+  "unchecked": true
+ },
+ "0106380524": {
+  "unchecked": true
+ },
+ "0106380563": {
+  "unchecked": true
+ },
+ "0106380518": {
+  "unchecked": true
+ },
+ "0106380548": {
+  "unchecked": true
+ },
+ "0106380565": {
+  "unchecked": true
+ },
+ "0106380580": {
+  "unchecked": true
+ },
+ "0106380471": {
+  "unchecked": true
+ },
+ "0106380327": {
+  "unchecked": true
+ },
+ "0106380502": {
+  "unchecked": true
+ },
+ "0106380486": {
+  "unchecked": true
+ },
+ "0106380538": {
+  "unchecked": true
+ },
+ "0106380558": {
+  "unchecked": true
+ },
+ "0106380507": {
+  "unchecked": true
+ },
+ "0106380617": {
+  "unchecked": true
+ },
+ "0106380619": {
+  "unchecked": true
+ },
+ "0106380587": {
+  "unchecked": true
+ },
+ "0106380559": {
+  "unchecked": true
+ },
+ "0106380517": {
+  "unchecked": true
+ },
+ "0106380525": {
+  "unchecked": true
+ },
+ "0106380459": {
+  "unchecked": true
+ },
+ "0106380482": {
+  "unchecked": true
+ },
+ "0106380611": {
+  "unchecked": true
+ },
+ "0106380426": {
+  "unchecked": true
+ },
+ "0106380135": {
+  "unchecked": true
+ },
+ "0106380114": {
+  "unchecked": true
+ },
+ "0106380085": {
+  "unchecked": true
+ },
+ "0106380168": {
+  "unchecked": true
+ },
+ "0106380073": {
+  "unchecked": true
+ },
+ "0106380106": {
+  "unchecked": true
+ },
+ "0106380148": {
+  "unchecked": true
+ },
+ "0106380092": {
+  "unchecked": true
+ },
+ "0106380134": {
+  "unchecked": true
+ },
+ "0106380166": {
+  "unchecked": true
+ },
+ "0106380098": {
+  "unchecked": true
+ },
+ "0106380158": {
+  "unchecked": true
+ },
+ "0106380549": {
+  "unchecked": true
+ },
+ "0105000027": {
+  "unchecked": true
+ },
+ "0106000158": {
+  "unchecked": true
+ },
+ "0106000154": {
+  "unchecked": true
+ },
+ "AN-110AG1": {
+  "unchecked": true
+ },
+ "AN-120AG1": {
+  "unchecked": true
+ },
+ "AN-130AG1": {
+  "unchecked": true
+ },
+ "AN-130AG2": {
+  "unchecked": true
+ },
+ "AN-37AG2": {
+  "unchecked": true
+ },
+ "AN-37AG3": {
+  "unchecked": true
+ },
+ "AN-37AG4": {
+  "unchecked": true
+ },
+ "AN-52AG1": {
+  "unchecked": true
+ },
+ "AN-52AG2": {
+  "unchecked": true
+ },
+ "AN-52AG3": {
+  "unchecked": true
+ },
+ "AN-52AG4": {
+  "unchecked": true
+ },
+ "AN-52AG5": {
+  "unchecked": true
+ },
+ "AN-52AG6": {
+  "unchecked": true
+ },
+ "AN-52AG7": {
+  "unchecked": true
+ },
+ "AN-52AG9": {
+  "unchecked": true
+ },
+ "AN-52AM1": {
+  "unchecked": true
+ },
+ "AN-65AG1": {
+  "unchecked": true
+ },
+ "AN-80AG1": {
+  "unchecked": true
+ },
+ "LL22-B1": {
+  "unchecked": true
+ },
+ "MH-653W": {
+  "unchecked": true
+ },
+ "MH-653B": {
+  "unchecked": true
+ },
+ "MH-851B": {
+  "unchecked": true
+ },
+ "MH-851W": {
+  "unchecked": true
+ },
+ "MH-451B": {
+  "unchecked": true
+ },
+ "MH-451W": {
+  "unchecked": true
+ },
+ "MH-651B": {
+  "unchecked": true
+ },
+ "MH-651W": {
+  "unchecked": true
+ },
+ "AN-40WL2": {
+  "unchecked": true
+ },
+ "AN-WS50": {
+  "unchecked": true
+ },
+ "KSW46A": {
+  "unchecked": true
+ },
+ "AN-52WS1": {
+  "unchecked": true
+ },
+ "AN-52WS2": {
+  "unchecked": true
+ },
+ "WALL_INTERIOR_TV_STAND_anataIRO_REGULAR_TYPE": {
+  "unchecked": true
+ },
+ "WALL_INTERIOR_TV_STAND_S1_HIGH_TYPE": {
+  "unchecked": true
+ },
+ "WALL_INTERIOR_TV_STAND_S1_LOW_TYPE": {
+  "unchecked": true
+ },
+ "WALL_INTERIOR_TV_STAND_anataIRO_LARGE_TYPE": {
+  "unchecked": true
+ },
+ "RG-TKS40M": {
+  "unchecked": true
+ },
+ "AN-20WL1": {
+  "unchecked": true
+ },
+ "HT-SB602": {
+  "unchecked": true
+ },
+ "HT-SB60": {
+  "unchecked": true
+ },
+ "HT-SB20": {
+  "unchecked": true
+ },
+ "HT-SL50": {
+  "unchecked": true
+ },
+ "8A-C22CX1": {
+  "unchecked": true
+ },
+ "AN-SA1": {
+  "unchecked": true
+ },
+ "8A-C31AX1": {
+  "unchecked": true
+ },
+ "HT-SP100": {
+  "unchecked": true
+ },
+ "HT-SB700": {
+  "unchecked": true
+ },
+ "HT-SB117": {
+  "unchecked": true
+ },
+ "AN-110FS1": {
+  "unchecked": true
+ },
+ "AN-26FS4": {
+  "unchecked": true
+ },
+ "AN-32FS1": {
+  "unchecked": true
+ },
+ "AN-42FR2": {
+  "unchecked": true
+ },
+ "AN-45FR1": {
+  "unchecked": true
+ },
+ "AN-46FR2": {
+  "unchecked": true
+ },
+ "AN-52FR1": {
+  "unchecked": true
+ },
+ "AN-52FR2": {
+  "unchecked": true
+ },
+ "AN-52FR3": {
+  "unchecked": true
+ },
+ "AN-52FR5": {
+  "unchecked": true
+ },
+ "AS-SH1190": {
+  "unchecked": true
+ },
+ "AN-110TBS": {
+  "unchecked": true
+ },
+ "AN-110TBL": {
+  "unchecked": true
+ },
+ "AN-R600": {
+  "unchecked": true
+ },
+ "TV120L": {
+  "unchecked": true
+ },
+ "AN-65SR3": {
+  "unchecked": true
+ }
+}

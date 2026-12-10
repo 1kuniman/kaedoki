@@ -73,6 +73,16 @@ const KINDS = {
   tsuyu:    { label: 'つゆ受け', cls: 'b-disp', order: 3 },
   tray:     { label: '角皿・トレー', cls: 'b-dust', order: 3 },
   rack:     { label: '調理網', cls: 'b-disp', order: 4 },
+  mount:    { label: '壁掛け金具・壁寄せスタンド', cls: 'b-dust', order: 2 },
+  sound:    { label: 'サウンドバー・シアターバー', cls: 'b-air', order: 4 },
+  stand:    { label: 'スタンド・ラック', cls: 'b-disp', order: 6 },
+  ink:      { label: 'インクリボン・インク', cls: 'b-care', order: 1 },
+  paper:    { label: '記録紙・用紙', cls: 'b-dust', order: 2 },
+  gear:     { label: 'インクリボン用ギア', cls: 'b-disp', order: 4 },
+  cell:     { label: '充電池', cls: 'b-air', order: 3 },
+  handset:  { label: '増設子機', cls: 'b-disp', order: 5 },
+  plate:    { label: '丸皿・回転網', cls: 'b-care', order: 1 },
+  steamcup: { label: 'スチームカップ', cls: 'b-disp', order: 5 },
 };
 
 // ---------- データ読み込み ----------
@@ -225,7 +235,7 @@ ${cfg.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${
     </form>
   </div>
   <nav class="gnav"><div class="wrap">
-    ${datasets.map(d => `<a href="${makerUrl(d)}">${esc(d.maker.navName || d.maker.name)}</a>`).join('')}<a href="/parts/">部品番号一覧</a><a href="/guide/dainichi-filter-life/">ダイニチ交換時期</a><a href="/guide/sharp-filter-schedule/">シャープ交換時期</a><a href="/guide/dainichi-filter-cost/">費用比較</a>
+    ${datasets.map(d => `<a href="${makerUrl(d)}">${esc(d.maker.navName || d.maker.name)}</a>`).join('')}<a href="/parts/">部品番号一覧</a><a href="/guide/dainichi-filter-life/">ダイニチ交換時期</a><a href="/guide/sharp-filter-schedule/">シャープ交換時期</a><a href="/guide/dainichi-filter-cost/">費用比較</a><a href="/guide/">ガイド一覧</a>
   </div></nav>
 </header>
 ${crumbs.length ? `<div class="wrap crumbs"><a href="/">トップ</a>${crumbs.map(c => c.url ? ` &gt; <a href="${c.url}">${esc(c.name)}</a>` : ` &gt; <span>${esc(c.name)}</span>`).join('')}</div>` : ''}
@@ -237,7 +247,7 @@ ${aside ? sidebar(ds) : ''}
 </div>
 <footer class="site-foot">
   <div class="wrap">
-    <p class="foot-links"><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー・免責事項</a><a href="/contact/">お問い合わせ</a><a href="/parts/">部品番号一覧</a><a href="/guide/find-model-number/">型番の確認方法</a><a href="/compare/">部品の比較</a></p>
+    <p class="foot-links"><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー・免責事項</a><a href="/contact/">お問い合わせ</a><a href="/parts/">部品番号一覧</a><a href="/guide/find-model-number/">型番の確認方法</a><a href="/guide/">ガイド一覧</a><a href="/compare/">部品の比較</a></p>
     <p class="foot-note">Amazonのアソシエイトとして、${esc(cfg.siteName)}は適格販売により収入を得ています。価格はメーカー直販サイトまたはメーカーカタログの掲載価格（税込）で、確認日時点のものです。購入前に販売ページで適用機種を必ずご確認ください。</p>
     <p class="copy">&copy; ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
   </div>
@@ -459,7 +469,7 @@ ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-
 <ul class="model-grid">${g.models.map(m => `<li><a href="${modelUrl(ds, m.id)}">${m.id}</a></li>`).join('')}</ul>`).join('')}
 <p class="src">出典：<a href="${esc(ds.sourceUrl || maker.officialShop)}" rel="noopener" target="_blank">${esc(ds.sourceName || `${maker.name} 公式サポート`)}</a>${ds.modelSources ? '・各機種の取扱説明書' : ''}（${fmtDate(ds.checkedAt)}確認）。ここにない形名は、まだ収録していないか、メーカーの部品供給が終わっている可能性があります。</p>`;
   return layout({
-    title: ds.makerTitle || `${maker.name} ${maker.category}の交換${pw}・部品 型番別一覧｜${topIds.slice(0, 2).join('・')}など${ds.modelList.length}機種`,
+    title: ds.makerTitle || `${maker.name} ${maker.category}の交換${pw} 型番別一覧｜${topIds.slice(0, 2).join('・')}など${ds.modelList.length}機種の品番・価格${ds.hideLife ? '' : '・交換時期'}`,
     desc: ds.makerDesc || `${maker.name}の${maker.category}の交換${pw}・部品を型番から探せます。${topIds.slice(0, 3).join('・')}など、${ds.modelList.length}機種それぞれに合う純正部品の部品番号と価格をメーカー公式の情報から一覧にしています。`,
     canonical: makerUrl(ds), ds, crumbs: [{ name: `${maker.name} ${maker.category}` }], body,
   });
@@ -494,7 +504,7 @@ function topPage() {
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」「CV-」「PJ-」「KN-」「AX-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」「CV-」「PJ-」「KN-」「AX-」「RE-」「UX-」「LC-」「BD-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
 </section>
 
 <h2 class="h2">収録しているメーカー</h2>
@@ -776,6 +786,34 @@ const LIFE_GUIDES = {
     lead: 'クリンスイの浄水器の交換用カートリッジは、品番によって交換めやすが違います。クリンスイ公式オンラインストアの記載をもとに、交換めやすと品番・価格を一覧にしました。使用量や水質によって変わるため、めやすとして見てください。',
   },
 };
+Object.assign(LIFE_GUIDES, {
+  'sharp-humidifier': {
+    url: '/guide/sharp-humidifier-filter-life/',
+    name: 'シャープ加湿機の交換時期',
+    h1: 'シャープ加湿機のフィルター交換時期と品番一覧',
+    title: 'シャープ加湿機（HV-シリーズ）のフィルター交換時期｜1シーズン・3シーズン・8シーズンの品番一覧',
+    desc: 'シャープの加湿機（HV-シリーズ）の加湿フィルター・Ag+イオンカートリッジ・プラズマクラスターイオン発生ユニットの交換めやすと品番、1か月あたりの費用を、シャープ公式の別売オプション品ページからまとめました。',
+    lead: 'シャープの加湿機（HV-シリーズ）の加湿フィルターは、品番によって交換めやすが「1シーズン」「3シーズン」「8シーズン」と違います。シャープ公式の別売オプション品ページの品番・価格・交換めやすを一覧にしました。',
+    cost: true,
+  },
+  'sharp-heater': {
+    url: '/guide/sharp-heater-filter-life/',
+    name: 'シャープ加湿ファンヒーターの交換時期',
+    h1: 'シャープ加湿セラミックファンヒーターのフィルター交換時期と品番一覧',
+    title: 'シャープ加湿セラミックファンヒーターのフィルター交換時期｜加湿・脱臭フィルターの品番一覧',
+    desc: 'シャープの加湿セラミックファンヒーター（HX-シリーズ）の加湿フィルター・脱臭フィルター・Ag+イオンカートリッジの交換めやすと品番、1か月あたりの費用を、シャープ公式の別売オプション品ページからまとめました。',
+    lead: 'シャープの加湿セラミックファンヒーター（HX-シリーズ）の加湿フィルター・脱臭フィルター・Ag+イオンカートリッジの交換めやすと品番を、シャープ公式の別売オプション品ページの記載から一覧にしました。',
+    cost: true,
+  },
+  dyson: {
+    url: '/guide/dyson-filter-battery-life/',
+    name: 'ダイソンの交換時期',
+    h1: 'ダイソンのフィルター・バッテリー交換時期と品番一覧',
+    title: 'ダイソンのフィルター・バッテリー交換時期｜空気清浄機・掃除機の品番一覧',
+    desc: 'ダイソンの空気清浄機のフィルターと、コードレス掃除機のフィルター・バッテリーの交換の目安と品番・価格を、ダイソン公式の交換用パーツページとよくある質問からまとめました。',
+    lead: 'ダイソンは、空気清浄機のフィルターは本体やアプリが交換時期を知らせ、掃除機のフィルターは洗って使うとしています。バッテリーは運転時間が短くなったときが交換の目安です。ダイソン公式の情報から、交換の目安と品番を一覧にしました。',
+  },
+});
 const guideLink = ds => { const g = LIFE_GUIDES[ds.maker.id]; return g ? `<p>${esc(ds.maker.name)}の${esc(ds.maker.category)}の交換時期をまとめて見るなら → <a href="${g.url}">${esc(g.h1)}</a></p>` : ''; };
 
 function lifeGuide(ds) {
@@ -1152,6 +1190,39 @@ for (const ds of datasets) {
 }
 write('compare/index.html', compareIndex()); urls.push('/compare/');
 for (const c of COMPARE) { write(`compare/${slug(c[0])}-vs-${slug(c[1])}/index.html`, comparePage(c)); urls.push(compareUrl(c[0], c[1])); }
+// ガイドの一覧ページ（書き出した /guide/*/ の見出しから作る）と、AIアシスタント向けの llms.txt
+{
+  const gdir = path.join(OUT, 'guide');
+  const items = fs.readdirSync(gdir).filter(d => fs.existsSync(path.join(gdir, d, 'index.html'))).map(d => {
+    const h = fs.readFileSync(path.join(gdir, d, 'index.html'), 'utf8');
+    const h1 = (h.match(/<h1[^>]*>([^<]+)<\/h1>/) || [])[1] || d;
+    const desc = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+    return { url: `/guide/${d}/`, h1, desc };
+  }).sort((a, b) => a.url.localeCompare(b.url));
+  const body = `
+<h1 class="h1">交換時期・お手入れガイド一覧</h1>
+<p class="lead">メーカー公式の資料（別売品ページ・取扱説明書・公式通販）にもとづいて、交換部品の交換時期・費用・お手入れの方法をまとめたガイドの一覧です。</p>
+<ul class="notes">${items.map(g => `<li><a href="${g.url}"><strong>${g.h1}</strong></a><br><span class="sub">${g.desc}</span></li>`).join('')}</ul>
+<p>型番の場所がわからないときは「<a href="/guide/find-model-number/">型番の確認方法</a>」を見てください。</p>`;
+  write('guide/index.html', layout({ title: '交換時期・お手入れガイド一覧｜メーカー公式資料から作成', desc: 'ダイニチ・シャープ・パナソニック・ダイキン・ダイソン・クリンスイの交換フィルター・部品の交換時期、費用、お手入れ方法のガイド一覧。メーカー公式の資料にもとづいています。', canonical: '/guide/', crumbs: [{ name: 'ガイド一覧' }], body }));
+  urls.push('/guide/');
+  const llms = `# ${cfg.siteName}
+
+> 家電の型番から、合う純正の交換部品（フィルター・リモコン・内釜など）の部品番号・メーカー価格・交換のめやすを調べられるサイトです。部品番号と対応機種は、メーカー公式の資料（別売品ページ・カタログ・公式通販）だけから転記しています。互換性の推測はしていません。
+
+## メーカー・カテゴリ別の機種一覧
+${datasets.map(d => `- [${d.maker.name} ${d.maker.category}（${d.modelList.length}機種）](${SITE}${makerUrl(d)})${d.sourceName ? `: 出典 ${d.sourceName}` : ""}`).join('\n')}
+
+## ガイド
+${items.map(g => `- [${g.h1}](${SITE}${g.url})`).join('\n')}
+
+## URLの形
+- 機種ページ: ${SITE}/<メーカー>/<型番を小文字にしたもの>/ （例 ${SITE}${modelUrl(datasets[0], datasets[0].modelList[0].id)}）
+- 部品ページ: ${SITE}/parts/<部品番号を小文字にしたもの>/
+- 部品番号の一覧: ${SITE}/parts/
+`;
+  fs.writeFileSync(path.join(OUT, 'llms.txt'), llms);
+}
 staticPages();
 assets();
 seo(urls);
