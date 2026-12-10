@@ -1,0 +1,550 @@
+{
+ "checkedAt": null,
+ "rule": "未確認（2026-12-10時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
+ "3501101130": {
+  "unchecked": true
+ },
+ "3501101131": {
+  "unchecked": true
+ },
+ "3501110040": {
+  "unchecked": true
+ },
+ "3501110041": {
+  "unchecked": true
+ },
+ "3502930101": {
+  "unchecked": true
+ },
+ "3502930130": {
+  "unchecked": true
+ },
+ "3502930139": {
+  "unchecked": true
+ },
+ "3502930141": {
+  "unchecked": true
+ },
+ "3502930142": {
+  "unchecked": true
+ },
+ "3502930144": {
+  "unchecked": true
+ },
+ "3502930147": {
+  "unchecked": true
+ },
+ "3502930149": {
+  "unchecked": true
+ },
+ "3502930153": {
+  "unchecked": true
+ },
+ "3502930157": {
+  "unchecked": true
+ },
+ "3502930163": {
+  "unchecked": true
+ },
+ "3502930168": {
+  "unchecked": true
+ },
+ "3502930169": {
+  "unchecked": true
+ },
+ "3502930179": {
+  "unchecked": true
+ },
+ "3502930197": {
+  "unchecked": true
+ },
+ "3502930198": {
+  "unchecked": true
+ },
+ "3502930209": {
+  "unchecked": true
+ },
+ "3502930211": {
+  "unchecked": true
+ },
+ "3502930216": {
+  "unchecked": true
+ },
+ "3502930218": {
+  "unchecked": true
+ },
+ "3502930219": {
+  "unchecked": true
+ },
+ "3504160085": {
+  "unchecked": true
+ },
+ "3504160121": {
+  "unchecked": true
+ },
+ "3504160134": {
+  "unchecked": true
+ },
+ "3504160135": {
+  "unchecked": true
+ },
+ "3504160138": {
+  "unchecked": true
+ },
+ "3504160139": {
+  "unchecked": true
+ },
+ "3504160160": {
+  "unchecked": true
+ },
+ "3504160167": {
+  "unchecked": true
+ },
+ "3504160169": {
+  "unchecked": true
+ },
+ "3504160171": {
+  "unchecked": true
+ },
+ "3504160173": {
+  "unchecked": true
+ },
+ "3504160182": {
+  "unchecked": true
+ },
+ "3504160184": {
+  "unchecked": true
+ },
+ "3504160186": {
+  "unchecked": true
+ },
+ "3504160187": {
+  "unchecked": true
+ },
+ "3504160188": {
+  "unchecked": true
+ },
+ "3504160191": {
+  "unchecked": true
+ },
+ "3504160196": {
+  "unchecked": true
+ },
+ "3504210061": {
+  "unchecked": true
+ },
+ "3504210062": {
+  "unchecked": true
+ },
+ "3504210079": {
+  "unchecked": true
+ },
+ "3504210080": {
+  "unchecked": true
+ },
+ "3504210089": {
+  "unchecked": true
+ },
+ "3504210094": {
+  "unchecked": true
+ },
+ "3504210095": {
+  "unchecked": true
+ },
+ "3504210102": {
+  "unchecked": true
+ },
+ "3504210109": {
+  "unchecked": true
+ },
+ "3504210110": {
+  "unchecked": true
+ },
+ "3504280050": {
+  "unchecked": true
+ },
+ "3504280061": {
+  "unchecked": true
+ },
+ "3504280063": {
+  "unchecked": true
+ },
+ "3504280065": {
+  "unchecked": true
+ },
+ "3504280066": {
+  "unchecked": true
+ },
+ "3504280067": {
+  "unchecked": true
+ },
+ "3504280068": {
+  "unchecked": true
+ },
+ "3504280069": {
+  "unchecked": true
+ },
+ "3504280070": {
+  "unchecked": true
+ },
+ "3509111286": {
+  "unchecked": true
+ },
+ "3509111287": {
+  "unchecked": true
+ },
+ "3509111289": {
+  "unchecked": true
+ },
+ "3509111302": {
+  "unchecked": true
+ },
+ "3509111304": {
+  "unchecked": true
+ },
+ "3509111306": {
+  "unchecked": true
+ },
+ "3509111307": {
+  "unchecked": true
+ },
+ "3509111308": {
+  "unchecked": true
+ },
+ "3509111309": {
+  "unchecked": true
+ },
+ "3509111314": {
+  "unchecked": true
+ },
+ "3509111317": {
+  "unchecked": true
+ },
+ "3509111318": {
+  "unchecked": true
+ },
+ "3509111319": {
+  "unchecked": true
+ },
+ "3509111320": {
+  "unchecked": true
+ },
+ "3509111321": {
+  "unchecked": true
+ },
+ "3509111322": {
+  "unchecked": true
+ },
+ "3509111326": {
+  "unchecked": true
+ },
+ "3509111327": {
+  "unchecked": true
+ },
+ "3509111328": {
+  "unchecked": true
+ },
+ "3509111330": {
+  "unchecked": true
+ },
+ "3509111331": {
+  "unchecked": true
+ },
+ "3509111332": {
+  "unchecked": true
+ },
+ "3509111334": {
+  "unchecked": true
+ },
+ "3509111335": {
+  "unchecked": true
+ },
+ "3509111336": {
+  "unchecked": true
+ },
+ "3509111337": {
+  "unchecked": true
+ },
+ "3509111338": {
+  "unchecked": true
+ },
+ "3509111341": {
+  "unchecked": true
+ },
+ "3509111342": {
+  "unchecked": true
+ },
+ "3509111345": {
+  "unchecked": true
+ },
+ "3509111349": {
+  "unchecked": true
+ },
+ "3509111351": {
+  "unchecked": true
+ },
+ "3509111352": {
+  "unchecked": true
+ },
+ "3509111353": {
+  "unchecked": true
+ },
+ "3509111354": {
+  "unchecked": true
+ },
+ "3509111360": {
+  "unchecked": true
+ },
+ "3509111362": {
+  "unchecked": true
+ },
+ "3509111364": {
+  "unchecked": true
+ },
+ "3509111369": {
+  "unchecked": true
+ },
+ "3509111372": {
+  "unchecked": true
+ },
+ "3509111377": {
+  "unchecked": true
+ },
+ "3509162508": {
+  "unchecked": true
+ },
+ "3509162509": {
+  "unchecked": true
+ },
+ "3509162513": {
+  "unchecked": true
+ },
+ "3509162514": {
+  "unchecked": true
+ },
+ "3509162541": {
+  "unchecked": true
+ },
+ "3509162545": {
+  "unchecked": true
+ },
+ "3509162550": {
+  "unchecked": true
+ },
+ "3509162552": {
+  "unchecked": true
+ },
+ "3509162553": {
+  "unchecked": true
+ },
+ "3509162562": {
+  "unchecked": true
+ },
+ "3509162563": {
+  "unchecked": true
+ },
+ "3509162564": {
+  "unchecked": true
+ },
+ "3509162569": {
+  "unchecked": true
+ },
+ "3509162570": {
+  "unchecked": true
+ },
+ "3509162571": {
+  "unchecked": true
+ },
+ "3509162572": {
+  "unchecked": true
+ },
+ "3509162573": {
+  "unchecked": true
+ },
+ "3509162575": {
+  "unchecked": true
+ },
+ "3509162577": {
+  "unchecked": true
+ },
+ "3509162578": {
+  "unchecked": true
+ },
+ "3509162579": {
+  "unchecked": true
+ },
+ "3509162580": {
+  "unchecked": true
+ },
+ "3509162585": {
+  "unchecked": true
+ },
+ "3509162586": {
+  "unchecked": true
+ },
+ "3509162588": {
+  "unchecked": true
+ },
+ "3509162593": {
+  "unchecked": true
+ },
+ "3509162602": {
+  "unchecked": true
+ },
+ "3509162604": {
+  "unchecked": true
+ },
+ "3509162605": {
+  "unchecked": true
+ },
+ "3509162616": {
+  "unchecked": true
+ },
+ "3509162617": {
+  "unchecked": true
+ },
+ "3509162620": {
+  "unchecked": true
+ },
+ "3509162623": {
+  "unchecked": true
+ },
+ "3509162624": {
+  "unchecked": true
+ },
+ "3509162625": {
+  "unchecked": true
+ },
+ "3509162626": {
+  "unchecked": true
+ },
+ "3509162627": {
+  "unchecked": true
+ },
+ "3509162628": {
+  "unchecked": true
+ },
+ "3509162640": {
+  "unchecked": true
+ },
+ "3509162642": {
+  "unchecked": true
+ },
+ "3509162643": {
+  "unchecked": true
+ },
+ "3509162652": {
+  "unchecked": true
+ },
+ "3509162653": {
+  "unchecked": true
+ },
+ "3509162661": {
+  "unchecked": true
+ },
+ "3509162662": {
+  "unchecked": true
+ },
+ "3509162663": {
+  "unchecked": true
+ },
+ "3509162664": {
+  "unchecked": true
+ },
+ "3509162665": {
+  "unchecked": true
+ },
+ "3509162666": {
+  "unchecked": true
+ },
+ "3509162667": {
+  "unchecked": true
+ },
+ "3509162668": {
+  "unchecked": true
+ },
+ "3509162669": {
+  "unchecked": true
+ },
+ "3509162670": {
+  "unchecked": true
+ },
+ "3509162678": {
+  "unchecked": true
+ },
+ "3509162679": {
+  "unchecked": true
+ },
+ "3509162692": {
+  "unchecked": true
+ },
+ "3509162693": {
+  "unchecked": true
+ },
+ "3509162694": {
+  "unchecked": true
+ },
+ "3509162695": {
+  "unchecked": true
+ },
+ "3509162697": {
+  "unchecked": true
+ },
+ "3509162698": {
+  "unchecked": true
+ },
+ "3509162699": {
+  "unchecked": true
+ },
+ "3509162702": {
+  "unchecked": true
+ },
+ "3509162705": {
+  "unchecked": true
+ },
+ "3509162706": {
+  "unchecked": true
+ },
+ "3509162707": {
+  "unchecked": true
+ },
+ "3509162709": {
+  "unchecked": true
+ },
+ "3509162710": {
+  "unchecked": true
+ },
+ "3509162711": {
+  "unchecked": true
+ },
+ "3509162714": {
+  "unchecked": true
+ },
+ "3509162715": {
+  "unchecked": true
+ },
+ "3509162717": {
+  "unchecked": true
+ },
+ "3509162718": {
+  "unchecked": true
+ },
+ "3509162734": {
+  "unchecked": true
+ },
+ "3509450048": {
+  "unchecked": true
+ },
+ "3509450055": {
+  "unchecked": true
+ },
+ "3509450059": {
+  "unchecked": true
+ },
+ "AK-BT1": {
+  "unchecked": true
+ },
+ "RK-TB1": {
+  "unchecked": true
+ }
+}

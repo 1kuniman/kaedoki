@@ -34,13 +34,15 @@ export function buildGrouped(cfg) {
   for (const o of Object.values(opts)) byId[o.id] = { ...o, models: new Set() };
   for (const pr of pairSet) { const [id, model] = pr.split(':'); byId[id].models.add(model); }
 
-  const clean = s => s.replace(/\\n/g, '').replace(/([。、])?\s*<br>\s*/g, (m, q) => q === '。' ? '。' : '、').replace(/、$/, '').trim();
+  // modelFilter（正規表現の文字列）：取得元の「機種」欄に入っている別売品自体の品番などを機種から外す（照合は外す前に済ませる）
+  if (cfg.modelFilter) { const mf = new RegExp(cfg.modelFilter); for (const o of Object.values(byId)) for (const m of [...o.models]) if (!mf.test(m)) o.models.delete(m); }
+  const clean = s => s.replace(/\\n/g, '').replace(/([。、])?\s*<br>\s*/g, (m, q) => q === '。' ? '。' : '、').replace(/、+/g, '、').replace(/^、|、$/g, '').trim();
   const parts = Object.values(byId).filter(o => o.models.size && !(cfg.skip || []).includes(o.id)).map(o => {
     const p = { id: o.id, name: o.name, kind: cfg.kindOf(o.name), pack: 1 };
     if ((cfg.shared || []).includes(o.id)) p.shared = true;
     const labels = [];
     if (o.price && !/^\d+$/.test(o.price)) labels.push(o.price);
-    if (o.note) labels.push(clean(o.note));
+    if (o.note && clean(o.note)) labels.push(clean(o.note));
     if (labels.length) p.typeLabel = labels.join('。');
     if (o.eol) p.stockNote = '生産終了（シャープ公式の別売品ページの表示）';
     if (/^\d+$/.test(o.price) && !p.shared) p.price = Number(o.price);
@@ -48,6 +50,7 @@ export function buildGrouped(cfg) {
     if (!a) throw new Error('Amazonの確認結果がない: ' + o.id);
     if (a.asin) p.asin = a.asin;
     else if (a.search) p.amazonQuery = o.id;
+    else if (a.unchecked) { /* Amazon未確認：メーカー名＋品番の検索リンク（ほかの未確認データと同じ扱い） */ }
     else p.noAmazon = true;
     p.life = null;
     p.lifeNote = 'シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。';

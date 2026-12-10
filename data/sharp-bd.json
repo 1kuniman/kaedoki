@@ -1,0 +1,1473 @@
+{
+ "maker": {
+  "id": "sharp-bd",
+  "name": "シャープ",
+  "navName": "シャープBD",
+  "nameFull": "シャープ",
+  "category": "ブルーレイレコーダー（AQUOSブルーレイ）",
+  "modelLabelHint": "形名は本体の背面や前面のラベルと、取扱説明書の表紙に書かれています。「4B-C」「2B-C」「BD-」から始まる英数字です。",
+  "modelNote": "",
+  "partsPolicy": "シャープ公式の別売オプション品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "品番は、シャープ公式サポート「ブルーレイディスクレコーダー 別売オプション品」の内容です（取扱説明書・クックブック類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは「シャープ＋品番」での検索結果を開きます。互換品も表示されることがあるので、商品名の品番で純正品かを確認してください。",
+  "officialShop": "https://jp.sharp/support/bd/option.html",
+  "genuineNote": "リモコンはAmazonに互換品も多く出品されています。純正品は商品名に品番と「シャープ」「純正」が入っています。"
+ },
+ "checkedAt": "2026-12-10",
+ "sourceUrl": "https://jp.sharp/support/bd/option.html",
+ "sourceName": "シャープ ブルーレイディスクレコーダー 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/bd/option.html",
+ "modelSourceName": "シャープ ブルーレイディスクレコーダー 別売オプション品",
+ "partWord": "リモコン",
+ "modelTitle": "{id} のリモコン｜品番（シャープ AQUOSブルーレイ）",
+ "makerH1": "シャープ AQUOSブルーレイのリモコン・電源コード 機種別一覧",
+ "makerTitle": "シャープ AQUOSブルーレイのリモコン 型番別一覧｜BD-・2B-C・4B-Cシリーズ167機種",
+ "makerDesc": "シャープのブルーレイディスクレコーダー（BD-・2B-C・4B-Cシリーズ）の純正リモコン・付属同等リモコン・電源コードを型番から探せます。167機種それぞれに対応する品番を、メーカー公式の別売オプション品情報から一覧にしています。",
+ "primaryKinds": [
+  "remote",
+  "power"
+ ],
+ "answerKinds": [
+  "remote",
+  "power"
+ ],
+ "answerTitle": "リモコンを買い替えるときの品番",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^4B-",
+   "key": "b4",
+   "name": "4B-（4Kレコーダー）"
+  },
+  {
+   "re": "^2B-",
+   "key": "b2",
+   "name": "2B-"
+  },
+  {
+   "re": "^BD-[A-N]",
+   "key": "an",
+   "name": "BD-A〜N（BD-NW520ほか）"
+  },
+  {
+   "re": "^BD-[S-W]",
+   "key": "sw",
+   "name": "BD-S〜W（BD-W1800ほか）"
+  },
+  {
+   "re": "^TU-",
+   "key": "tu",
+   "name": "TU-（チューナー）"
+  }
+ ],
+ "parts": [
+  {
+   "id": "AN-65RC2",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "オープン価格",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05BW1",
+    "2B-C05CW1",
+    "2B-C05DW1",
+    "2B-C05EW1",
+    "2B-C10BT1",
+    "2B-C10BT3",
+    "2B-C10BW1",
+    "2B-C10BW2",
+    "2B-C10CT1",
+    "2B-C10CT4",
+    "2B-C10CW1",
+    "2B-C10CW2",
+    "2B-C10DT1",
+    "2B-C10DW1",
+    "2B-C10DW2",
+    "2B-C10ET1",
+    "2B-C10EW1",
+    "2B-C10EW2",
+    "2B-C10GW1",
+    "2B-C20BT3",
+    "2B-C20BW1",
+    "2B-C20CT1",
+    "2B-C20CT4",
+    "2B-C20CW1",
+    "2B-C20DT1",
+    "2B-C20DW1",
+    "2B-C20ET1",
+    "2B-C20EW1",
+    "2B-C20GT1",
+    "2B-C20GW1",
+    "2B-C30CW1",
+    "2B-C30DW1",
+    "4B-C10BT3",
+    "4B-C10DW3",
+    "4B-C10EW3",
+    "4B-C20AT3",
+    "4B-C20BT3",
+    "4B-C20DT3",
+    "4B-C20DW3",
+    "4B-C20ET3",
+    "4B-C20EW3",
+    "4B-C20GT3",
+    "4B-C30DT3",
+    "4B-C30DW3",
+    "4B-C40AT3",
+    "4B-C40BT3",
+    "4B-C40DT3",
+    "4B-C40ET3",
+    "4B-C40EW3",
+    "4B-C40GT3",
+    "4B-C60ET3",
+    "BD-AV70",
+    "BD-D1",
+    "BD-H30",
+    "BD-H50",
+    "BD-H51",
+    "BD-HDS53",
+    "BD-HDS55",
+    "BD-HDS63",
+    "BD-HDS65",
+    "BD-HDW53",
+    "BD-HDW55",
+    "BD-HDW63",
+    "BD-HDW65",
+    "BD-HDW70",
+    "BD-HDW73",
+    "BD-HDW75",
+    "BD-HDW80",
+    "BD-HDW700",
+    "BD-HW51",
+    "BD-NS500",
+    "BD-NS510",
+    "BD-NS520",
+    "BD-NT1000",
+    "BD-NT1200",
+    "BD-NT2000",
+    "BD-NT2200",
+    "BD-NT3000",
+    "BD-NW500",
+    "BD-NW510",
+    "BD-NW520",
+    "BD-NW1000",
+    "BD-NW1100",
+    "BD-NW1200",
+    "BD-NW2000",
+    "BD-NW2100",
+    "BD-NW2200",
+    "BD-S520",
+    "BD-S550",
+    "BD-S560",
+    "BD-S570",
+    "BD-S580",
+    "BD-SP1000",
+    "BD-T510",
+    "BD-T1100",
+    "BD-T1300",
+    "BD-T1500",
+    "BD-T1650",
+    "BD-T1700",
+    "BD-T1800",
+    "BD-T2100",
+    "BD-T2300",
+    "BD-T2500",
+    "BD-T2600",
+    "BD-T2700",
+    "BD-T2800",
+    "BD-T3600",
+    "BD-T3700",
+    "BD-T3800",
+    "BD-UT1100",
+    "BD-UT1200",
+    "BD-UT2100",
+    "BD-UT2200",
+    "BD-UT3100",
+    "BD-UT3200",
+    "BD-UW2200",
+    "BD-W500",
+    "BD-W510",
+    "BD-W515",
+    "BD-W520",
+    "BD-W550",
+    "BD-W550SW",
+    "BD-W560",
+    "BD-W560SW",
+    "BD-W570",
+    "BD-W570SW",
+    "BD-W580",
+    "BD-W1000",
+    "BD-W1100",
+    "BD-W1200",
+    "BD-W1300",
+    "BD-W1500",
+    "BD-W1600",
+    "BD-W1700",
+    "BD-W1800",
+    "BD-W1800W",
+    "BD-W2000",
+    "BD-W2300",
+    "BD-W2600",
+    "BD-W2700",
+    "BD-W2800",
+    "BD-WW1000",
+    "BD-WW1100",
+    "BD-WW1200",
+    "TU-UD1000"
+   ]
+  },
+  {
+   "id": "AN-65RC1",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "オープン価格",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05BW1",
+    "2B-C05CW1",
+    "2B-C05DW1",
+    "2B-C05EW1",
+    "2B-C10BT1",
+    "2B-C10BT3",
+    "2B-C10BW1",
+    "2B-C10BW2",
+    "2B-C10CT1",
+    "2B-C10CT4",
+    "2B-C10CW1",
+    "2B-C10CW2",
+    "2B-C10DT1",
+    "2B-C10DW1",
+    "2B-C10DW2",
+    "2B-C10ET1",
+    "2B-C10EW1",
+    "2B-C10EW2",
+    "2B-C10GW1",
+    "2B-C20BT3",
+    "2B-C20BW1",
+    "2B-C20CT1",
+    "2B-C20CT4",
+    "2B-C20CW1",
+    "2B-C20DT1",
+    "2B-C20DW1",
+    "2B-C20ET1",
+    "2B-C20EW1",
+    "2B-C20GT1",
+    "2B-C20GW1",
+    "2B-C30CW1",
+    "2B-C30DW1",
+    "4B-C10BT3",
+    "4B-C10DW3",
+    "4B-C10EW3",
+    "4B-C20AT3",
+    "4B-C20BT3",
+    "4B-C20DT3",
+    "4B-C20DW3",
+    "4B-C20ET3",
+    "4B-C20EW3",
+    "4B-C20GT3",
+    "4B-C30DT3",
+    "4B-C30DW3",
+    "4B-C40AT3",
+    "4B-C40BT3",
+    "4B-C40DT3",
+    "4B-C40ET3",
+    "4B-C40EW3",
+    "4B-C40GT3",
+    "4B-C60ET3",
+    "BD-AV70",
+    "BD-D1",
+    "BD-H30",
+    "BD-H50",
+    "BD-H51",
+    "BD-HDS53",
+    "BD-HDS55",
+    "BD-HDS63",
+    "BD-HDS65",
+    "BD-HDW53",
+    "BD-HDW55",
+    "BD-HDW63",
+    "BD-HDW65",
+    "BD-HDW70",
+    "BD-HDW73",
+    "BD-HDW75",
+    "BD-HDW80",
+    "BD-HDW700",
+    "BD-HW51",
+    "BD-NS500",
+    "BD-NS510",
+    "BD-NS520",
+    "BD-NT1000",
+    "BD-NT1200",
+    "BD-NT2000",
+    "BD-NT2200",
+    "BD-NT3000",
+    "BD-NW500",
+    "BD-NW510",
+    "BD-NW520",
+    "BD-NW1000",
+    "BD-NW1100",
+    "BD-NW1200",
+    "BD-NW2000",
+    "BD-NW2100",
+    "BD-NW2200",
+    "BD-S520",
+    "BD-S550",
+    "BD-S560",
+    "BD-S570",
+    "BD-S580",
+    "BD-SP1000",
+    "BD-T510",
+    "BD-T1100",
+    "BD-T1300",
+    "BD-T1500",
+    "BD-T1650",
+    "BD-T1700",
+    "BD-T1800",
+    "BD-T2100",
+    "BD-T2300",
+    "BD-T2500",
+    "BD-T2600",
+    "BD-T2700",
+    "BD-T2800",
+    "BD-T3600",
+    "BD-T3700",
+    "BD-T3800",
+    "BD-UT1100",
+    "BD-UT1200",
+    "BD-UT2100",
+    "BD-UT2200",
+    "BD-UT3100",
+    "BD-UT3200",
+    "BD-UW2200",
+    "BD-W500",
+    "BD-W510",
+    "BD-W515",
+    "BD-W520",
+    "BD-W550",
+    "BD-W550SW",
+    "BD-W560",
+    "BD-W560SW",
+    "BD-W570",
+    "BD-W570SW",
+    "BD-W580",
+    "BD-W1000",
+    "BD-W1100",
+    "BD-W1200",
+    "BD-W1300",
+    "BD-W1500",
+    "BD-W1600",
+    "BD-W1700",
+    "BD-W1800",
+    "BD-W1800W",
+    "BD-W2000",
+    "BD-W2300",
+    "BD-W2600",
+    "BD-W2700",
+    "BD-W2800",
+    "BD-WW1000",
+    "BD-WW1100",
+    "BD-WW1200",
+    "TU-UD1000"
+   ]
+  },
+  {
+   "id": "0046380279",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "4B-C20AT3",
+    "4B-C40AT3"
+   ]
+  },
+  {
+   "id": "0046380283",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "4B-C10BT3",
+    "4B-C20BT3",
+    "4B-C40BT3"
+   ]
+  },
+  {
+   "id": "0046380289",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "4B-C10DW3",
+    "4B-C20DT3",
+    "4B-C20DW3",
+    "4B-C30DT3",
+    "4B-C30DW3",
+    "4B-C40DT3"
+   ]
+  },
+  {
+   "id": "0046380292",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "4B-C10EW3",
+    "4B-C20ET3",
+    "4B-C20EW3",
+    "4B-C40ET3",
+    "4B-C40EW3",
+    "4B-C60ET3"
+   ]
+  },
+  {
+   "id": "0046380294",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "4B-C20GT3",
+    "4B-C40GT3"
+   ]
+  },
+  {
+   "id": "0046380277",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05BW1",
+    "2B-C10BT1",
+    "2B-C10BW1",
+    "2B-C20BW1",
+    "BD-NS520",
+    "BD-NT1200",
+    "BD-NT2200",
+    "BD-NW520",
+    "BD-NW1200",
+    "BD-NW2200"
+   ]
+  },
+  {
+   "id": "0046380281",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05BW1",
+    "2B-C10BT1",
+    "2B-C10BW1",
+    "2B-C20BW1"
+   ]
+  },
+  {
+   "id": "0046380280",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10BT3",
+    "2B-C20BT3"
+   ]
+  },
+  {
+   "id": "0046380278",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10BW2",
+    "BD-WW1200"
+   ]
+  },
+  {
+   "id": "0046380284",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05CW1",
+    "2B-C10CT1",
+    "2B-C10CW1",
+    "2B-C20CT1",
+    "2B-C20CW1",
+    "2B-C30CW1"
+   ]
+  },
+  {
+   "id": "0046380286",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10CT4",
+    "2B-C20CT4"
+   ]
+  },
+  {
+   "id": "0046380285",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10CW2"
+   ]
+  },
+  {
+   "id": "0046380287",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05DW1",
+    "2B-C10DT1",
+    "2B-C10DW1",
+    "2B-C20DT1",
+    "2B-C20DW1",
+    "2B-C30DW1"
+   ]
+  },
+  {
+   "id": "0046380288",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10DW2"
+   ]
+  },
+  {
+   "id": "0046380290",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05EW1",
+    "2B-C10ET1",
+    "2B-C10EW1",
+    "2B-C20ET1",
+    "2B-C20EW1"
+   ]
+  },
+  {
+   "id": "0046380291",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10EW2"
+   ]
+  },
+  {
+   "id": "0046380293",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10GW1",
+    "2B-C20GT1",
+    "2B-C20GW1"
+   ]
+  },
+  {
+   "id": "0045000116",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C10GW1",
+    "2B-C20GT1",
+    "2B-C20GW1",
+    "4B-C20GT3",
+    "4B-C40GT3"
+   ]
+  },
+  {
+   "id": "0046380264",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "TU-UD1000"
+   ]
+  },
+  {
+   "id": "0046380192",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-AV1",
+    "BD-AV10"
+   ]
+  },
+  {
+   "id": "0046380228",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-AV70"
+   ]
+  },
+  {
+   "id": "0046380241",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-D1"
+   ]
+  },
+  {
+   "id": "0046380242",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-H30",
+    "BD-H50"
+   ]
+  },
+  {
+   "id": "0046380251",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-H51"
+   ]
+  },
+  {
+   "id": "0046380134",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HD100"
+   ]
+  },
+  {
+   "id": "0046380203",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HD22"
+   ]
+  },
+  {
+   "id": "0046380210",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDS32"
+   ]
+  },
+  {
+   "id": "0046380220",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDS43"
+   ]
+  },
+  {
+   "id": "0046380224",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDS53",
+    "BD-HDS55"
+   ]
+  },
+  {
+   "id": "0046380230",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDS63",
+    "BD-HDS65",
+    "BD-HDW63",
+    "BD-HDW65"
+   ]
+  },
+  {
+   "id": "0046380209",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDV22"
+   ]
+  },
+  {
+   "id": "0046380196",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW15",
+    "BD-HDW20"
+   ]
+  },
+  {
+   "id": "0046380202",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW22",
+    "BD-HDW25",
+    "BD-HDW30"
+   ]
+  },
+  {
+   "id": "0046380212",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW32",
+    "BD-HDW35",
+    "BD-HDW40"
+   ]
+  },
+  {
+   "id": "0045000095",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW40"
+   ]
+  },
+  {
+   "id": "0046380218",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW43",
+    "BD-HDW45",
+    "BD-HDW50"
+   ]
+  },
+  {
+   "id": "0105000027",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "shared": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-AV1",
+    "BD-AV10",
+    "BD-HD22",
+    "BD-HD100",
+    "BD-HDS32",
+    "BD-HDW32",
+    "BD-HDW35",
+    "BD-HDW43",
+    "BD-HDW45"
+   ]
+  },
+  {
+   "id": "0046380221",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW53"
+   ]
+  },
+  {
+   "id": "0046380222",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW55"
+   ]
+  },
+  {
+   "id": "0046380227",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW70",
+    "BD-HDW700"
+   ]
+  },
+  {
+   "id": "0046380236",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW73",
+    "BD-HDW75",
+    "BD-HDW80"
+   ]
+  },
+  {
+   "id": "0046380182",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP1"
+   ]
+  },
+  {
+   "id": "0045000088",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW15",
+    "BD-HDW20",
+    "BD-HDW22",
+    "BD-HDW25",
+    "BD-HDW30",
+    "BD-HP1"
+   ]
+  },
+  {
+   "id": "0046380214",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP21"
+   ]
+  },
+  {
+   "id": "0045000096",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "アース端子付",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP21"
+   ]
+  },
+  {
+   "id": "0045000097",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "3極対応",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP21"
+   ]
+  },
+  {
+   "id": "0046380243",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP35"
+   ]
+  },
+  {
+   "id": "0046380233",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP90"
+   ]
+  },
+  {
+   "id": "0045000104",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP90"
+   ]
+  },
+  {
+   "id": "0046000018",
+   "name": "ACアダプター",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HP90"
+   ]
+  },
+  {
+   "id": "0046380250",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HW51"
+   ]
+  },
+  {
+   "id": "0046380273",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-NS500",
+    "BD-NS510",
+    "BD-NT1000",
+    "BD-NT2000",
+    "BD-NT3000",
+    "BD-NW500",
+    "BD-NW510",
+    "BD-NW1000",
+    "BD-NW1100",
+    "BD-NW2000",
+    "BD-NW2100"
+   ]
+  },
+  {
+   "id": "0046380256",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-S520"
+   ]
+  },
+  {
+   "id": "0046380262",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-S550",
+    "BD-T1500",
+    "BD-T2500",
+    "BD-W550",
+    "BD-W1500"
+   ]
+  },
+  {
+   "id": "0046380265",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-S560",
+    "BD-T1650",
+    "BD-T2600",
+    "BD-T3600",
+    "BD-W560",
+    "BD-W1600",
+    "BD-W2600"
+   ]
+  },
+  {
+   "id": "0046380267",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-S570",
+    "BD-S580",
+    "BD-T1700",
+    "BD-T2700",
+    "BD-T3700",
+    "BD-W570",
+    "BD-W1700",
+    "BD-W2700"
+   ]
+  },
+  {
+   "id": "0046380259",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-SP1000"
+   ]
+  },
+  {
+   "id": "0046380253",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-T510",
+    "BD-T1100",
+    "BD-T2100"
+   ]
+  },
+  {
+   "id": "0046380257",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-T1300",
+    "BD-T2300",
+    "BD-W515",
+    "BD-W1300",
+    "BD-W2300"
+   ]
+  },
+  {
+   "id": "0045000111",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "アース端子付",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW50",
+    "BD-HDW53",
+    "BD-HDW55",
+    "BD-HDW70",
+    "BD-HDW700",
+    "BD-T1100",
+    "BD-T1300",
+    "BD-T1500",
+    "BD-T2100",
+    "BD-T2300",
+    "BD-T2500",
+    "BD-T2600",
+    "BD-T3600"
+   ]
+  },
+  {
+   "id": "0045000112",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "typeLabel": "3極対応",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-HDW50",
+    "BD-HDW53",
+    "BD-HDW55",
+    "BD-HDW70",
+    "BD-HDW700",
+    "BD-T1100",
+    "BD-T1300",
+    "BD-T2100",
+    "BD-T2300"
+   ]
+  },
+  {
+   "id": "0046380270",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-T1800",
+    "BD-T2800",
+    "BD-T3800",
+    "BD-W580",
+    "BD-W1800",
+    "BD-W2800"
+   ]
+  },
+  {
+   "id": "0046380275",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-UT1100",
+    "BD-UT2100",
+    "BD-UT3100"
+   ]
+  },
+  {
+   "id": "0046380276",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-UT1200",
+    "BD-UT2200",
+    "BD-UT3200",
+    "BD-UW2200"
+   ]
+  },
+  {
+   "id": "0046380245",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-W500",
+    "BD-W510",
+    "BD-W1000",
+    "BD-W1100",
+    "BD-W2000"
+   ]
+  },
+  {
+   "id": "0046380255",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-W520",
+    "BD-W1200"
+   ]
+  },
+  {
+   "id": "0046380263",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-W550SW"
+   ]
+  },
+  {
+   "id": "0045000081",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-AV70",
+    "BD-D1",
+    "BD-H30",
+    "BD-H50",
+    "BD-H51",
+    "BD-HDS43",
+    "BD-HDS53",
+    "BD-HDS55",
+    "BD-HDS63",
+    "BD-HDS65",
+    "BD-HDW63",
+    "BD-HDW65",
+    "BD-HDW73",
+    "BD-HDW75",
+    "BD-HDW80",
+    "BD-HP35",
+    "BD-HW51",
+    "BD-S520",
+    "BD-S550",
+    "BD-SP1000",
+    "BD-T510",
+    "BD-W500",
+    "BD-W510",
+    "BD-W515",
+    "BD-W520",
+    "BD-W550",
+    "BD-W550SW",
+    "BD-W1000",
+    "BD-W1100",
+    "BD-W1200",
+    "BD-W1300",
+    "BD-W1500",
+    "BD-W2000",
+    "BD-W2300"
+   ]
+  },
+  {
+   "id": "0046380266",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-W560SW"
+   ]
+  },
+  {
+   "id": "0046380268",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-W570SW"
+   ]
+  },
+  {
+   "id": "0045000113",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-S560",
+    "BD-S570",
+    "BD-T1650",
+    "BD-T1700",
+    "BD-T2700",
+    "BD-T3700",
+    "BD-W560",
+    "BD-W560SW",
+    "BD-W570",
+    "BD-W570SW",
+    "BD-W1600",
+    "BD-W1700",
+    "BD-W2600",
+    "BD-W2700",
+    "TU-UD1000"
+   ]
+  },
+  {
+   "id": "0046380271",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-W1800W"
+   ]
+  },
+  {
+   "id": "0046380274",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "BD-WW1000",
+    "BD-WW1100"
+   ]
+  },
+  {
+   "id": "0045000114",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "2B-C05BW1",
+    "2B-C05CW1",
+    "2B-C05DW1",
+    "2B-C05EW1",
+    "2B-C10BT1",
+    "2B-C10BT3",
+    "2B-C10BW1",
+    "2B-C10BW2",
+    "2B-C10CT1",
+    "2B-C10CT4",
+    "2B-C10CW1",
+    "2B-C10CW2",
+    "2B-C10DT1",
+    "2B-C10DW1",
+    "2B-C10DW2",
+    "2B-C10ET1",
+    "2B-C10EW1",
+    "2B-C10EW2",
+    "2B-C20BT3",
+    "2B-C20BW1",
+    "2B-C20CT1",
+    "2B-C20CT4",
+    "2B-C20CW1",
+    "2B-C20DT1",
+    "2B-C20DW1",
+    "2B-C20ET1",
+    "2B-C20EW1",
+    "2B-C30CW1",
+    "2B-C30DW1",
+    "4B-C10BT3",
+    "4B-C10DW3",
+    "4B-C10EW3",
+    "4B-C20AT3",
+    "4B-C20BT3",
+    "4B-C20DT3",
+    "4B-C20DW3",
+    "4B-C20ET3",
+    "4B-C20EW3",
+    "4B-C30DT3",
+    "4B-C30DW3",
+    "4B-C40AT3",
+    "4B-C40BT3",
+    "4B-C40DT3",
+    "4B-C40ET3",
+    "4B-C40EW3",
+    "4B-C60ET3",
+    "BD-NS500",
+    "BD-NS510",
+    "BD-NS520",
+    "BD-NT1000",
+    "BD-NT1200",
+    "BD-NT2000",
+    "BD-NT2200",
+    "BD-NT3000",
+    "BD-NW500",
+    "BD-NW510",
+    "BD-NW520",
+    "BD-NW1000",
+    "BD-NW1100",
+    "BD-NW1200",
+    "BD-NW2000",
+    "BD-NW2100",
+    "BD-NW2200",
+    "BD-S580",
+    "BD-T1800",
+    "BD-T2800",
+    "BD-T3800",
+    "BD-UT1100",
+    "BD-UT1200",
+    "BD-UT2100",
+    "BD-UT2200",
+    "BD-UT3100",
+    "BD-UT3200",
+    "BD-UW2200",
+    "BD-W580",
+    "BD-W1800",
+    "BD-W1800W",
+    "BD-W2800",
+    "BD-WW1000",
+    "BD-WW1100",
+    "BD-WW1200"
+   ]
+  }
+ ]
+}

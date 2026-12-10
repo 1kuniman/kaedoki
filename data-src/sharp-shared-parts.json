@@ -1,5 +1,49 @@
 {
- "sharp-dehumid": ["IZ-C90MR", "IZ-C90S"],
- "sharp-fan": ["IZ-C75S", "2813100001"],
- "sharp-hotcook": ["3629390001"]
+ "sharp-dehumid": [
+  "IZ-C90MR",
+  "IZ-C90S"
+ ],
+ "sharp-fan": [
+  "IZ-C75S",
+  "2813100001"
+ ],
+ "sharp-hotcook": [
+  "3629390001"
+ ],
+ "sharp-fax": [
+  "1429320034",
+  "1429320042",
+  "JD-KS210",
+  "JD-KS200",
+  "JD-KE110",
+  "JD-KS120",
+  "JD-KS110",
+  "JD-KS100",
+  "CJ-KS80",
+  "CJ-KS7",
+  "CJ-KS50",
+  "CJ-KS60",
+  "JD-M003",
+  "5959320090",
+  "JD-KS28",
+  "JD-KS25",
+  "JD-KS21",
+  "JD-KS18",
+  "JD-KS17",
+  "JD-KS15",
+  "JD-KS11",
+  "JD-A002"
+ ],
+ "sharp-oven": [
+  "3504160135",
+  "3504160139",
+  "3504160167",
+  "3504160186",
+  "3509450059",
+  "RK-TB1",
+  "AK-BT1"
+ ],
+ "sharp-bd": [
+  "0105000027"
+ ]
 }
