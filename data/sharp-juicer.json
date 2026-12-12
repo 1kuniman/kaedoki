@@ -1,0 +1,838 @@
+{
+ "maker": {
+  "id": "sharp-juicer",
+  "name": "シャープ",
+  "navName": "シャープジューサー",
+  "nameFull": "シャープ",
+  "category": "ジューサー・ブレンダー",
+  "modelLabelHint": "形名は「EJ-」「EM-」から始まる英数字です。",
+  "modelNote": "",
+  "partsPolicy": "シャープ公式の別売オプション品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「ブレンダー／ジューサー 別売オプション品」の内容です（取扱説明書・メニュー集類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは「シャープ＋部品番号」での検索結果を開きます。互換品も表示されることがあるので、商品名の部品番号で純正品かを確認してください。",
+  "officialShop": "https://jp.sharp/support/juicer/option.html",
+  "genuineNote": "部品番号は「218 292 0008」のように区切って書かれていることもあるので、数字が同じかを照合してください。"
+ },
+ "checkedAt": "2026-12-12",
+ "sourceUrl": "https://jp.sharp/support/juicer/option.html",
+ "sourceName": "シャープ ブレンダー／ジューサー 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/juicer/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "部品",
+ "modelTitle": "{id} の交換部品（スクリュー・フィルター・パッキン）｜部品番号（シャープ）",
+ "makerH1": "シャープ ジューサー・ブレンダーの交換部品 機種別一覧",
+ "makerTitle": "シャープ ジューサー（EJ-）・ブレンダー（EM-）の交換部品 型番別一覧｜スクリュー・フィルター・パッキン",
+ "makerDesc": "シャープのスロージューサー（EJ-CP10A・EJ-GP1など）とブレンダー（EM-SB1など）の交換部品（スクリュー・フィルター・パッキン・タンク・ジュースカップ）の部品番号と希望小売価格を、シャープ公式の別売オプション品ページから9機種分まとめました。",
+ "primaryKinds": [
+  "screw",
+  "filter",
+  "packing",
+  "jtank",
+  "jlid",
+  "brush"
+ ],
+ "answerKinds": [
+  "screw",
+  "filter",
+  "packing",
+  "jtank"
+ ],
+ "answerTitle": "スクリュー・フィルター・パッキンの部品番号",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^EJ-",
+   "key": "ej",
+   "name": "EJ-"
+  },
+  {
+   "re": "^EM-",
+   "key": "em",
+   "name": "EM-"
+  }
+ ],
+ "parts": [
+  {
+   "id": "2181100145",
+   "name": "ドリンクフタ部",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2420,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1",
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2181120050",
+   "name": "ボトルスタンド",
+   "kind": "acc",
+   "pack": 1,
+   "price": 1540,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1",
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2181120051",
+   "name": "保存容器スタンド（外側）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 1100,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2181120052",
+   "name": "保存容器スタンド（内側）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 880,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2181370005",
+   "name": "タンブラー（大）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2200,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-P10A"
+   ]
+  },
+  {
+   "id": "2181370006",
+   "name": "タンブラー（小）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2090,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-P10A"
+   ]
+  },
+  {
+   "id": "2181740028",
+   "name": "切り替えダイヤル（コントローラーK）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2200,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2182140043",
+   "name": "真空フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "price": 330,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1",
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2182300007",
+   "name": "真空カバー",
+   "kind": "acc",
+   "pack": 1,
+   "price": 440,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1",
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2182760003",
+   "name": "タンク",
+   "kind": "jtank",
+   "pack": 1,
+   "price": 3520,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2182760007",
+   "name": "タンク",
+   "kind": "jtank",
+   "pack": 1,
+   "price": 3520,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP10B",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2182760008",
+   "name": "タンク",
+   "kind": "jtank",
+   "pack": 1,
+   "price": 5500,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2182760009",
+   "name": "タンク",
+   "kind": "jtank",
+   "pack": 1,
+   "price": 3520,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP1"
+   ]
+  },
+  {
+   "id": "2182920001",
+   "name": "スクリュー",
+   "kind": "screw",
+   "pack": 1,
+   "price": 10450,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2182920002",
+   "name": "スクリュー",
+   "kind": "screw",
+   "pack": 1,
+   "typeLabel": "本体底面製造ラベル ～10D4",
+   "price": 10450,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2182920004",
+   "name": "スクリュー",
+   "kind": "screw",
+   "pack": 1,
+   "typeLabel": "本体底面製造ラベル 11D4～",
+   "price": 10450,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2182920007",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "typeLabel": "フィルターパッキン付",
+   "price": 4620,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-GP1",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2182920008",
+   "name": "スクリュー",
+   "kind": "screw",
+   "pack": 1,
+   "price": 11000,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1"
+   ]
+  },
+  {
+   "id": "2182920009",
+   "name": "フローズン用アタッチメント",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2182920011",
+   "name": "スクリュー",
+   "kind": "screw",
+   "pack": 1,
+   "price": 11000,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2182920012",
+   "name": "スクリュー",
+   "kind": "screw",
+   "pack": 1,
+   "price": 4950,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183040001",
+   "name": "プッシャー",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183040002",
+   "name": "プッシャー",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183040003",
+   "name": "プッシャー",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2183040004",
+   "name": "プッシャー",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2183040005",
+   "name": "プッシャー",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 1045,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183040006",
+   "name": "プッシャー",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 1650,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183100006",
+   "name": "タンククリーナー（シリコンブラシ付）",
+   "kind": "brush",
+   "pack": 1,
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183100007",
+   "name": "清掃用ブラシ",
+   "kind": "brush",
+   "pack": 1,
+   "price": 220,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183100008",
+   "name": "シリコンブラシ",
+   "kind": "brush",
+   "pack": 1,
+   "price": 605,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183100010",
+   "name": "清掃用ブラシ",
+   "kind": "brush",
+   "pack": 1,
+   "price": 330,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183100012",
+   "name": "スクリューパッキン",
+   "kind": "packing",
+   "pack": 1,
+   "typeLabel": "販売価格は1個の価格です。灰色から黄色に変更",
+   "price": 330,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2183100013",
+   "name": "清掃用ブラシ",
+   "kind": "brush",
+   "pack": 1,
+   "price": 715,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183100014",
+   "name": "フィルターパッキン<br>（シリコンブラシ）",
+   "kind": "packing",
+   "pack": 1,
+   "price": 330,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-GP1",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183100016",
+   "name": "清掃用ブラシ",
+   "kind": "brush",
+   "pack": 1,
+   "price": 1540,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-P10A"
+   ]
+  },
+  {
+   "id": "2183120011",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183120012",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183120013",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2183120014",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2183120024",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP1"
+   ]
+  },
+  {
+   "id": "2183120025",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 3960,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183120026",
+   "name": "ジュースストッパー（ジューサーキャップK）",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2200,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183120028",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183120029",
+   "name": "フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A"
+   ]
+  },
+  {
+   "id": "2183250011",
+   "name": "ジュースカップ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 1540,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183250012",
+   "name": "ジュースカップ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 1540,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10B"
+   ]
+  },
+  {
+   "id": "2183250013",
+   "name": "ジュースカップ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 1540,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183250017",
+   "name": "ジュースカップ(透明)",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP1",
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183250018",
+   "name": "ジュースカップ(黒)",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 2200,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP1",
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183370007",
+   "name": "フィルター",
+   "kind": "filter",
+   "pack": 1,
+   "price": 6380,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP10A"
+   ]
+  },
+  {
+   "id": "2183440001",
+   "name": "ジュースカップフタ",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 1100,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CP1",
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183440002",
+   "name": "保存用フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 1100,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-P10A"
+   ]
+  },
+  {
+   "id": "2183440003",
+   "name": "保存用フタ",
+   "kind": "jlid",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "price": 1100,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-P10A"
+   ]
+  },
+  {
+   "id": "2183920022",
+   "name": "ジュースキャップ（黄色）",
+   "kind": "jlid",
+   "pack": 1,
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-CP10B",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183920032",
+   "name": "タンクパッキン（灰色）",
+   "kind": "packing",
+   "pack": 1,
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-CF10A",
+    "EJ-CP1",
+    "EJ-CP10B",
+    "EJ-GP1",
+    "EJ-ST1"
+   ]
+  },
+  {
+   "id": "2183920035",
+   "name": "ジュースストッパーパッキン",
+   "kind": "packing",
+   "pack": 1,
+   "price": 330,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EJ-GP1"
+   ]
+  },
+  {
+   "id": "2183990015",
+   "name": "フィルターパッキン",
+   "kind": "packing",
+   "pack": 1,
+   "price": 1760,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1",
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2184210003",
+   "name": "保存容器部（Ｓ）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2728,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2184210004",
+   "name": "保存容器部（Ｍ）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2948,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2184210005",
+   "name": "保存容器部（Ｌ）",
+   "kind": "acc",
+   "pack": 1,
+   "price": 3168,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1A"
+   ]
+  },
+  {
+   "id": "2189410003",
+   "name": "カッター台取りはずし金具",
+   "kind": "acc",
+   "pack": 1,
+   "price": 2420,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "EM-SB1",
+    "EM-SB1A"
+   ]
+  }
+ ]
+}

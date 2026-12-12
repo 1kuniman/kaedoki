@@ -1,0 +1,226 @@
+{
+ "maker": {
+  "id": "sharp-led",
+  "name": "シャープ",
+  "navName": "シャープLED照明",
+  "nameFull": "シャープ",
+  "category": "LEDシーリングライト",
+  "modelLabelHint": "形名は「DL-C」から始まる英数字です。",
+  "modelNote": "",
+  "partsPolicy": "シャープ公式の別売オプション品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「LEDシーリングライト 別売オプション品」の内容です（取扱説明書・メニュー集類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは「シャープ＋部品番号」での検索結果を開きます。互換品も表示されることがあるので、商品名の部品番号で純正品かを確認してください。",
+  "officialShop": "https://jp.sharp/support/led_ceiling/option.html",
+  "genuineNote": "リモコンはAmazonに互換品（汎用リモコン）も多く出品されています。純正品は商品名に部品番号または部品コード（CRMC-A0xxSDEZ）と「シャープ」が入っています。"
+ },
+ "checkedAt": "2026-12-12",
+ "sourceUrl": "https://jp.sharp/support/led_ceiling/option.html",
+ "sourceName": "シャープ LEDシーリングライト 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/led_ceiling/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "リモコン",
+ "modelTitle": "{id} のリモコン｜部品番号（シャープ LEDシーリングライト）",
+ "makerH1": "シャープ LEDシーリングライトのリモコン 機種別一覧",
+ "makerTitle": "シャープ LEDシーリングライトのリモコン 型番別一覧｜DL-Cシリーズ50機種の部品番号",
+ "makerDesc": "シャープのLEDシーリングライト（DL-C206V・DL-C303Vなど）のリモコンの部品番号（部品コード CRMC-A0xxSDEZ）を、シャープ公式の別売オプション品ページから50機種分まとめました。",
+ "primaryKinds": [
+  "remote"
+ ],
+ "answerKinds": [
+  "remote"
+ ],
+ "answerTitle": "リモコンを買い替えるときの部品番号",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^DL-C2",
+   "key": "c2",
+   "name": "DL-C2"
+  },
+  {
+   "re": "^DL-C3",
+   "key": "c3",
+   "name": "DL-C3"
+  },
+  {
+   "re": "^DL-C4",
+   "key": "c4",
+   "name": "DL-C4"
+  },
+  {
+   "re": "^DL-C5",
+   "key": "c5",
+   "name": "DL-C5"
+  },
+  {
+   "re": "^DL-C6",
+   "key": "c6",
+   "name": "DL-C6"
+  }
+ ],
+ "parts": [
+  {
+   "id": "2866380004",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A006SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C201D",
+    "DL-C301D",
+    "DL-C501D"
+   ]
+  },
+  {
+   "id": "2866380005",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A011SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C203V",
+    "DL-C203V-M",
+    "DL-C213V",
+    "DL-C213V-M",
+    "DL-C303V",
+    "DL-C303V-M",
+    "DL-C313V",
+    "DL-C313V-M",
+    "DL-C413V",
+    "DL-C413V-M",
+    "DL-C503V",
+    "DL-C503V-M",
+    "DL-C513V",
+    "DL-C513V-M",
+    "DL-C603V"
+   ]
+  },
+  {
+   "id": "2866380006",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A010SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C301V",
+    "DL-C302V",
+    "DL-C501V",
+    "DL-C601V"
+   ]
+  },
+  {
+   "id": "2866380009",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A015SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C205V",
+    "DL-C305V"
+   ]
+  },
+  {
+   "id": "2866380010",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A018SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C304V",
+    "DL-C504V",
+    "DL-C604V"
+   ]
+  },
+  {
+   "id": "2866380012",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A020SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C206V",
+    "DL-C207V",
+    "DL-C216K",
+    "DL-C306V",
+    "DL-C307V",
+    "DL-C316K",
+    "DL-C406V",
+    "DL-C407V",
+    "DL-C506V",
+    "DL-C507V"
+   ]
+  },
+  {
+   "id": "2866380013",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A024SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C208V",
+    "DL-C308V",
+    "DL-C408V"
+   ]
+  },
+  {
+   "id": "2866380016",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A028SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C509V",
+    "DL-C609V"
+   ]
+  },
+  {
+   "id": "2866380017",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A033SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C212N",
+    "DL-C312N"
+   ]
+  },
+  {
+   "id": "2866380018",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "typeLabel": "部品コード：CRMC-A032SDEZ",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DL-C314K",
+    "DL-C414K",
+    "DL-C514K",
+    "DL-C524K",
+    "DL-C614K",
+    "DL-C624K"
+   ]
+  }
+ ]
+}

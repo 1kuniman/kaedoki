@@ -1,0 +1,688 @@
+{
+ "maker": {
+  "id": "sharp-dvd",
+  "name": "シャープ",
+  "navName": "シャープDVD",
+  "nameFull": "シャープ",
+  "category": "DVDレコーダー・プレーヤー",
+  "modelLabelHint": "形名は「DV-」から始まる英数字です。",
+  "modelNote": "",
+  "partsPolicy": "シャープ公式の別売オプション品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「DVDレコーダー・プレーヤー 別売オプション品」の内容です（取扱説明書・メニュー集類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは「シャープ＋部品番号」での検索結果を開きます。互換品も表示されることがあるので、商品名の部品番号で純正品かを確認してください。",
+  "officialShop": "https://jp.sharp/support/dvd/option.html",
+  "genuineNote": "リモコンはAmazonに互換品も多く出品されています。純正品は商品名に部品番号と「シャープ」「純正」が入っています。"
+ },
+ "checkedAt": "2026-12-12",
+ "sourceUrl": "https://jp.sharp/support/dvd/option.html",
+ "sourceName": "シャープ DVDレコーダー・プレーヤー 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/dvd/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "リモコン",
+ "modelTitle": "{id} のリモコン｜部品番号（シャープ DVDレコーダー）",
+ "makerH1": "シャープ DVDレコーダー・プレーヤーのリモコン 機種別一覧",
+ "makerTitle": "シャープ DVDレコーダーのリモコン 型番別一覧｜DV-シリーズ76機種の部品番号",
+ "makerDesc": "シャープのDVDレコーダー・プレーヤー（DV-AC52・DV-ACW55・DV-HRD20など）の付属リモコン・電源コードの部品番号を、シャープ公式の別売オプション品ページから76機種分まとめました。",
+ "primaryKinds": [
+  "remote",
+  "power"
+ ],
+ "answerKinds": [
+  "remote",
+  "power"
+ ],
+ "answerTitle": "リモコンを買い替えるときの部品番号",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^DV-A",
+   "key": "a",
+   "name": "DV-A（DV-AC52ほか）"
+  },
+  {
+   "re": "^DV-[G-N]",
+   "key": "gn",
+   "name": "DV-G〜N（DV-HRD20ほか）"
+  },
+  {
+   "re": "^DV-[R-T]",
+   "key": "rt",
+   "name": "DV-R〜T"
+  }
+ ],
+ "parts": [
+  {
+   "id": "0046380170",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AC32",
+    "DV-AC34"
+   ]
+  },
+  {
+   "id": "0046380181",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AC52",
+    "DV-AC55"
+   ]
+  },
+  {
+   "id": "0046380191",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AC72",
+    "DV-AC75"
+   ]
+  },
+  {
+   "id": "0046380197",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AC82"
+   ]
+  },
+  {
+   "id": "0046380177",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ACV32"
+   ]
+  },
+  {
+   "id": "0046380185",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ACV52"
+   ]
+  },
+  {
+   "id": "0046380173",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ACW38"
+   ]
+  },
+  {
+   "id": "0046380178",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AC32",
+    "DV-AC34",
+    "DV-ACV32",
+    "DV-ACW38"
+   ]
+  },
+  {
+   "id": "0046380180",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ACW52",
+    "DV-ACW55",
+    "DV-ACW60"
+   ]
+  },
+  {
+   "id": "0046380187",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ACW72",
+    "DV-ACW75",
+    "DV-ACW80"
+   ]
+  },
+  {
+   "id": "0046380198",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ACW82",
+    "DV-ACW85",
+    "DV-ACW90"
+   ]
+  },
+  {
+   "id": "0046380158",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AR11"
+   ]
+  },
+  {
+   "id": "0046380159",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AR12"
+   ]
+  },
+  {
+   "id": "0046380162",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ARV22"
+   ]
+  },
+  {
+   "id": "0046380160",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-ARW12",
+    "DV-ARW15",
+    "DV-ARW22",
+    "DV-ARW25"
+   ]
+  },
+  {
+   "id": "0046380061",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-GH55"
+   ]
+  },
+  {
+   "id": "0046380066",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-GH550"
+   ]
+  },
+  {
+   "id": "0046380084",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-GH600"
+   ]
+  },
+  {
+   "id": "0046380164",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-GH700",
+    "DV-GH750",
+    "DV-GH750A"
+   ]
+  },
+  {
+   "id": "0046380092",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HR300",
+    "DV-HR350"
+   ]
+  },
+  {
+   "id": "0046380120",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HR400",
+    "DV-HR450"
+   ]
+  },
+  {
+   "id": "0046380161",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HR50"
+   ]
+  },
+  {
+   "id": "0046380144",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HR500"
+   ]
+  },
+  {
+   "id": "0046380081",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRD1",
+    "DV-HRD10"
+   ]
+  },
+  {
+   "id": "0046380094",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRD2"
+   ]
+  },
+  {
+   "id": "0046380103",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRD20",
+    "DV-HRD200"
+   ]
+  },
+  {
+   "id": "0046380138",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRD3"
+   ]
+  },
+  {
+   "id": "0046380139",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRD30",
+    "DV-HRD300"
+   ]
+  },
+  {
+   "id": "0105000027",
+   "name": "電源コード",
+   "kind": "power",
+   "pack": 1,
+   "shared": true,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-AC52",
+    "DV-AC55",
+    "DV-AC72",
+    "DV-AC75",
+    "DV-AC82",
+    "DV-ACW38",
+    "DV-ACW52",
+    "DV-ACW55",
+    "DV-ACW60",
+    "DV-ACW72",
+    "DV-ACW75",
+    "DV-ACW80",
+    "DV-ACW82",
+    "DV-ACW85",
+    "DV-ACW90",
+    "DV-AR11",
+    "DV-AR12",
+    "DV-ARW12",
+    "DV-ARW15",
+    "DV-ARW22",
+    "DV-ARW25",
+    "DV-HRD1",
+    "DV-HRD2",
+    "DV-HRD3",
+    "DV-HRD10",
+    "DV-HRD20",
+    "DV-HRD30",
+    "DV-HRD200",
+    "DV-HRD300"
+   ]
+  },
+  {
+   "id": "0046380131",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRW30",
+    "DV-HRW35"
+   ]
+  },
+  {
+   "id": "0046380165",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRW40"
+   ]
+  },
+  {
+   "id": "0046380136",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-HRW50",
+    "DV-HRW55"
+   ]
+  },
+  {
+   "id": "0046380057",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-NC55"
+   ]
+  },
+  {
+   "id": "0046380064",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-NC550"
+   ]
+  },
+  {
+   "id": "0046380087",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-NC600"
+   ]
+  },
+  {
+   "id": "0046380113",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-NC700"
+   ]
+  },
+  {
+   "id": "0046380143",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-NC750",
+    "DV-NC750A"
+   ]
+  },
+  {
+   "id": "0046380080",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-RW100"
+   ]
+  },
+  {
+   "id": "0046380132",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-RW190"
+   ]
+  },
+  {
+   "id": "0046380099",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-RW200"
+   ]
+  },
+  {
+   "id": "0046380156",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-RW60"
+   ]
+  },
+  {
+   "id": "0046380166",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-RW65"
+   ]
+  },
+  {
+   "id": "0046380154",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SF1"
+   ]
+  },
+  {
+   "id": "0046380041",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SF10",
+    "DV-SF20"
+   ]
+  },
+  {
+   "id": "0046380068",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SF50"
+   ]
+  },
+  {
+   "id": "0041020002",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SF60",
+    "DV-SF70P"
+   ]
+  },
+  {
+   "id": "0046380112",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SF80P"
+   ]
+  },
+  {
+   "id": "0046380140",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SF80PA"
+   ]
+  },
+  {
+   "id": "0046380072",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SR100"
+   ]
+  },
+  {
+   "id": "0046380085",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SR200"
+   ]
+  },
+  {
+   "id": "0046380098",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-SR3"
+   ]
+  },
+  {
+   "id": "0046380157",
+   "name": "リモコン",
+   "kind": "remote",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "DV-TR11",
+    "DV-TR12",
+    "DV-TR14"
+   ]
+  }
+ ]
+}

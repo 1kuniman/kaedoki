@@ -33,8 +33,8 @@ const N = allModels.length;
 const ds = {
   maker: {
     id: 'sharp-fax', name: 'シャープ', navName: 'シャープFAX', nameFull: 'シャープ', category: 'ファクシミリ（FAX）',
-    modelLabelHint: '形名は本体の底面や背面に貼られたラベルと、取扱説明書の表紙に書かれています。「UX-」から始まる英数字です。',
-    modelNote: '形名の末尾の「CL」「CW」は親機・子機の構成（子機1台付き・2台付きなど）を表す記号です。',
+    modelLabelHint: '形名は「UX-」から始まる英数字です。',
+    modelNote: '',
     partsPolicy: 'シャープ公式の別売オプション品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。',
     partialNote: '品番は、シャープ公式サポート「ファクシミリ 別売オプション品」の内容です（取扱説明書・クックブック類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは「シャープ＋品番」での検索結果を開きます。互換品も表示されることがあるので、商品名の品番で純正品かを確認してください。',
     officialShop: SRC,
@@ -51,7 +51,7 @@ const ds = {
   modelTitle: '{id} のインクリボン・充電池｜品番（シャープ FAX）',
   makerH1: 'シャープ FAXのインクリボン・記録紙・充電池 機種別一覧',
   makerTitle: 'シャープ FAXのインクリボン・充電池 型番別一覧｜UX-シリーズ{n}機種の品番'.replace('{n}', N.toLocaleString('en-US')),
-  makerDesc: 'シャープのFAX（UX-シリーズ）のインクリボン（UX-NR8G・UX-NR9Gなど）・感熱記録紙・充電池・増設子機を型番から探せます。{n}機種それぞれに対応する品番と希望小売価格を、メーカー公式の別売オプション品情報から一覧にしています。'.replace('{n}', N.toLocaleString('en-US')),
+  makerDesc: 'シャープのFAX（UX-シリーズ）のインクリボン（UXNR9G・UXNR5A4など）・感熱記録紙・充電池・増設子機を型番から探せます。{n}機種それぞれに対応する品番と希望小売価格を、メーカー公式の別売オプション品情報から一覧にしています。'.replace('{n}', N.toLocaleString('en-US')),
   primaryKinds: ["ink", "paper", "gear", "cell", "handset"],
   answerKinds: ["ink", "paper", "cell"],
   answerTitle: 'インクリボン・記録紙・充電池の品番',
