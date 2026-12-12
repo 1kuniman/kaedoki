@@ -15,7 +15,7 @@
   function find(q, list) {
     var b = bare(q);
     if (!b) return { exact: null, hits: [] };
-    var PFX = /^(HD|HV|HX|KI|KC|KS|ES|EC|AY|SJ|IG|CV|PJ|KN|AX|RE|UX|LC|BD|FU|FP|FE|F)/;
+    var PFX = /^(HD|HV|HX|KI|KC|KS|ES|EC|AY|SJ|IG|CV|PJ|KN|AX|RE|UX|LC|BD|DV|DL|EJ|FU|FP|FE|F)/;
     var b2 = b.replace(PFX, '');
     var exact = null, loose = [], starts = [], contains = [];
     list.forEach(function (it) {

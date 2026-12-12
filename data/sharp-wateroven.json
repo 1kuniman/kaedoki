@@ -1,0 +1,335 @@
+{
+ "maker": {
+  "id": "sharp-wateroven",
+  "name": "シャープ",
+  "navName": "シャープ グリエ",
+  "nameFull": "シャープ",
+  "category": "ヘルシオ グリエ・トースター",
+  "modelLabelHint": "形名は「AX-」から始まる英数字です。",
+  "modelNote": "",
+  "partsPolicy": "シャープ公式の別売オプション品ページには、購入はお買いあげの販売店かシャープ製品取扱店へ相談するよう書かれています。一部は公式ストア「COCORO STORE」でも購入できます。",
+  "partialNote": "部品番号は、シャープ公式サポート「ヘルシオ トースター／ヘルシオ グリエ／ヘルシオ グリエレンジ 別売オプション品」の内容です（取扱説明書・メニュー集類は除く）。価格の記載がない部品は「—」と表示しています。Amazonのボタンは「シャープ＋部品番号」での検索結果を開きます。互換品も表示されることがあるので、商品名の部品番号で純正品かを確認してください。",
+  "officialShop": "https://jp.sharp/support/wateroven/option.html",
+  "genuineNote": "部品番号は「350 421 0084」のように区切って書かれていることもあるので、数字が同じかを照合してください。"
+ },
+ "checkedAt": "2026-12-12",
+ "sourceUrl": "https://jp.sharp/support/wateroven/option.html",
+ "sourceName": "シャープ ヘルシオ トースター／ヘルシオ グリエ／ヘルシオ グリエレンジ 別売オプション品",
+ "sourceKind": "メーカー公式の別売品検索",
+ "priceLabel": "希望小売価格",
+ "modelSourceUrl": "https://jp.sharp/support/wateroven/option_result.html?productId={id}",
+ "modelSourceName": "シャープ {id} の別売オプション品",
+ "partWord": "部品",
+ "modelTitle": "{id} の水タンク・トレイ・焼き網｜部品番号（シャープ ヘルシオ）",
+ "makerH1": "シャープ ヘルシオ グリエ・トースターの交換部品 機種別一覧",
+ "makerTitle": "シャープ ヘルシオ グリエ・トースターの交換部品 型番別一覧｜水タンク・トレイ・焼き網",
+ "makerDesc": "シャープのヘルシオ グリエ・ヘルシオ トースター・ヘルシオ グリエレンジ（AX-H1・AX-GR1など）の水タンク・トレイ・焼き網の部品番号と希望小売価格を、シャープ公式の別売オプション品ページから6機種分まとめました。",
+ "primaryKinds": [
+  "wtank",
+  "tray",
+  "rack"
+ ],
+ "answerKinds": [
+  "wtank",
+  "tray",
+  "rack"
+ ],
+ "answerTitle": "水タンク・トレイ・焼き網の部品番号",
+ "answerPrimaryFirst": true,
+ "hideLife": true,
+ "showFrequency": false,
+ "series": [
+  {
+   "re": "^AX-",
+   "key": "ax",
+   "name": "AX-"
+  }
+ ],
+ "parts": [
+  {
+   "id": "3503230842",
+   "name": "水タンクフタ（タンクフタ）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1",
+    "AX-H2",
+    "AX-HR2"
+   ]
+  },
+  {
+   "id": "3503230850",
+   "name": "水タンクフタ（タンクフタ）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1",
+    "AX-H2",
+    "AX-HR2"
+   ]
+  },
+  {
+   "id": "3503230853",
+   "name": "水タンクフタ（タンクフタ）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "price": 660,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1"
+   ]
+  },
+  {
+   "id": "3503480897",
+   "name": "トレイ",
+   "kind": "tray",
+   "pack": 1,
+   "price": 5720,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HR2"
+   ]
+  },
+  {
+   "id": "3504160177",
+   "name": "パンクズトレイ",
+   "kind": "tray",
+   "pack": 1,
+   "price": 2200,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1"
+   ]
+  },
+  {
+   "id": "3504160179",
+   "name": "焼き網",
+   "kind": "rack",
+   "pack": 1,
+   "price": 5500,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-HR2"
+   ]
+  },
+  {
+   "id": "3504160185",
+   "name": "パンクズトレイ",
+   "kind": "tray",
+   "pack": 1,
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GR1",
+    "AX-GR2"
+   ]
+  },
+  {
+   "id": "3504160192",
+   "name": "コーティングトレー",
+   "kind": "tray",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-WT1"
+   ]
+  },
+  {
+   "id": "3504160193",
+   "name": "パンクズトレー",
+   "kind": "tray",
+   "pack": 1,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-WT1"
+   ]
+  },
+  {
+   "id": "3504210084",
+   "name": "水タンク一式（キュウスイタンクK）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1",
+    "AX-H2",
+    "AX-HR2"
+   ]
+  },
+  {
+   "id": "3504210086",
+   "name": "水タンク一式（キュウスイタンクK）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1",
+    "AX-H2",
+    "AX-HR2"
+   ]
+  },
+  {
+   "id": "3504210087",
+   "name": "水タンク一式（キュウスイタンクK）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "price": 2640,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1"
+   ]
+  },
+  {
+   "id": "3504210117",
+   "name": "水タンク一式（キュウスイタンクK）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "price": 3520,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GR1"
+   ]
+  },
+  {
+   "id": "3504210118",
+   "name": "水タンク一式（キュウスイタンクK）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "レッド系",
+   "price": 3520,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GR1",
+    "AX-GR2"
+   ]
+  },
+  {
+   "id": "3504210126",
+   "name": "水タンク一式（キュウスイタンクK）",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "price": 3520,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GR2"
+   ]
+  },
+  {
+   "id": "3504210146",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ブラック系",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-WT1"
+   ]
+  },
+  {
+   "id": "3504210147",
+   "name": "水タンク",
+   "kind": "wtank",
+   "pack": 1,
+   "typeLabel": "ホワイト系",
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-WT1"
+   ]
+  },
+  {
+   "id": "3509450058",
+   "name": "焼き網",
+   "kind": "rack",
+   "pack": 1,
+   "price": 4510,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H2"
+   ]
+  },
+  {
+   "id": "3509450066",
+   "name": "焼き網",
+   "kind": "rack",
+   "pack": 1,
+   "price": 3300,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GR1",
+    "AX-GR2"
+   ]
+  },
+  {
+   "id": "YX-H1LK",
+   "name": "焼き網",
+   "kind": "rack",
+   "pack": 1,
+   "price": 1870,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1"
+   ]
+  },
+  {
+   "id": "YX-H1TR",
+   "name": "トレイ",
+   "kind": "tray",
+   "pack": 1,
+   "price": 1100,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-H1"
+   ]
+  },
+  {
+   "id": "YX-H1CT",
+   "name": "コーティングトレイ",
+   "kind": "tray",
+   "pack": 1,
+   "price": 2200,
+   "life": null,
+   "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
+   "models": [
+    "AX-GR1",
+    "AX-GR2",
+    "AX-H1",
+    "AX-H2"
+   ]
+  }
+ ]
+}

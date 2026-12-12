@@ -83,6 +83,10 @@ const KINDS = {
   handset:  { label: '増設子機', cls: 'b-disp', order: 5 },
   plate:    { label: '丸皿・回転網', cls: 'b-care', order: 1 },
   steamcup: { label: 'スチームカップ', cls: 'b-disp', order: 5 },
+  screw:    { label: 'スクリュー', cls: 'b-care', order: 1 },
+  jlid:     { label: 'フタ・カップ・プッシャー', cls: 'b-disp', order: 3 },
+  jtank:    { label: 'タンク', cls: 'b-dust', order: 2 },
+  brush:    { label: '清掃用ブラシ', cls: 'b-disp', order: 6 },
 };
 
 // ---------- データ読み込み ----------
@@ -383,7 +387,7 @@ ${partRows}
 </table>
 <p class="sub">${hasPrice ? (ds.priceLabel ? `${priceLabel}は${esc(ds.sourceKind || 'メーカーカタログ')}記載の税込価格です。` : '直販価格はメーカー直販サイトの税込価格です。') : ''}Amazonの価格は出品者によって変わります。</p>
 
-${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}
+${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}
 
 <h2 class="h2">買う前に確認すること</h2>
 <ul class="notes">
@@ -461,7 +465,7 @@ function makerPage(ds) {
 <h1 class="h1">${ds.makerH1 ? esc(ds.makerH1) : `${esc(maker.name)} ${esc(maker.category)}の交換${pw} 機種別一覧`}</h1>
 <p class="lead">${ds.modelList.length}機種を収録。形名を選ぶと、その機種に合う交換部品の部品番号${ds.hideLife ? 'と価格' : 'と交換のめやす'}が表示されます。</p>
 ${datasets.filter(d => d !== ds && d.maker.name === maker.name).map(d => `<p class="sub">${esc(maker.name)}の${esc(d.maker.category)}（${d.modelList.length}機種）は → <a href="${makerUrl(d)}">${esc(maker.name)} ${esc(d.maker.category)}の交換${(d.partWord || 'フィルター').replace(/^交換/, '')}一覧</a></p>`).join('')}
-${guideLink(ds)}
+${guideLink(ds)}${pickGuideLink(ds)}
 ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多い順）`, `${esc(maker.name)}の${esc(maker.category)}で、適用機種の多い純正部品です。自分の機種に合うかは、下の一覧から型番を選んで確認してください。`)}
 <div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
@@ -504,7 +508,7 @@ function topPage() {
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」「CV-」「PJ-」「KN-」「AX-」「RE-」「UX-」「LC-」「BD-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」「CV-」「PJ-」「KN-」「AX-」「RE-」「UX-」「LC-」「BD-」「DV-」「DL-」「EJ-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
 </section>
 
 <h2 class="h2">収録しているメーカー</h2>
@@ -862,6 +866,62 @@ ${buyBox(ds, topPartsOf(ds, 6), 'よく使われる交換部品（使える機�
   return layout({ title: g.title, desc: g.desc, canonical: g.url, ds, crumbs: [{ name: g.name }], body });
 }
 
+// ---------- 部品の選び方ガイド（データセットの公式データから生成） ----------
+const PICK_GUIDES = {
+  'sharp-tv': { url: '/guide/aquos-remote/', h1: 'AQUOSの純正リモコンの品番と違い（対応機種数つき）' },
+  'sharp-fax': { url: '/guide/sharp-fax-ink-ribbon/', h1: 'シャープFAXのインクリボンの品番と1mあたりの価格' },
+};
+const pickGuideLink = ds => { const g = PICK_GUIDES[ds.maker.id]; return g ? `<p>品番の違いをまとめて見るなら → <a href="${g.url}">${esc(g.h1)}</a></p>` : ''; };
+const eolMark = p => /生産終了/.test(p.stockNote || '') ? '<br><span class="sub">生産終了</span>' : '';
+const cleanLabel = p => (p.typeLabel || '').replace(/、?生産終了[^、。]*/g, '').replace(/^オープン価格。?/, '').trim();
+
+function aquosRemoteGuide(ds) {
+  const g = PICK_GUIDES['sharp-tv'];
+  const remotes = ds.parts.filter(p => p.kind === 'remote' && !p.shared);
+  const named = remotes.filter(p => /^AN-/.test(p.id)).sort((a, b) => b.models.length - a.models.length);
+  const bundled = remotes.filter(p => !/^AN-/.test(p.id));
+  const body = `
+<h1 class="h1">${esc(g.h1)}</h1>
+<p class="lead">シャープの液晶テレビAQUOSで使えるリモコンは、シャープ公式の「AQUOS 動作確認情報」で、別売の「AQUOS純正リモコン」（AN-で始まる品番）と、機種ごとの「付属品／付属同等品のリモコン」（10桁の部品番号）に分かれて載っています。品番ごとの説明と、使える機種の数を一覧にしました。</p>
+
+<h2 class="h2">AQUOS純正リモコン（別売品）</h2>
+<table class="tbl parts">
+<thead><tr><th>品番</th><th>公式の説明</th><th>使える機種</th><th>購入先</th></tr></thead>
+<tbody>${named.map(p => `<tr><td><a class="pn" href="${partUrl(p.id)}">${p.id}</a>${eolMark(p)}</td><td>${esc(cleanLabel(p)) || '—'}</td><td>${p.models.length}機種</td><td>${amzBtn(ds, p)}</td></tr>`).join('')}</tbody>
+</table>
+<p class="sub">「使える機種」は、シャープ公式の動作確認情報にその品番が載っている機種の数です。「生産終了」はシャープ公式ページの表示です。</p>
+
+<h2 class="h2">付属品／付属同等品のリモコン</h2>
+<p>テレビに付いていたリモコンと同じもの（または同等品）は、機種ごとに10桁の部品番号が決まっています。公式の動作確認情報には${bundled.length}種類が載っています。自分のテレビの部品番号は、<a href="${makerUrl(ds)}">AQUOSの機種一覧</a>から形名のページを開くと確認できます。</p>
+<p>公式の説明が付いているものの例：</p>
+<ul class="notes">${bundled.filter(p => cleanLabel(p)).slice(0, 8).map(p => `<li><a class="pn" href="${partUrl(p.id)}">${p.id}</a>：${esc(cleanLabel(p))}（${p.models.length}機種）</li>`).join('')}</ul>
+<p>形名の場所がわからないときは「<a href="/guide/find-model-number/">型番の確認方法</a>」を見てください。</p>
+<p class="src">出典：<a href="${esc(ds.sourceUrl)}" rel="noopener" target="_blank">${esc(ds.sourceName)}</a>。${fmtDate(ds.checkedAt)}確認</p>`;
+  return layout({ title: 'AQUOSの純正リモコンの品番一覧｜AN-52RC5・AN-37RC2などの違いと対応機種数', desc: 'シャープの液晶テレビAQUOSの純正リモコン（AN-52RC5・AN-37RC1・AN-58RC1など）の違いと、それぞれが使える機種の数を、シャープ公式の動作確認情報からまとめました。付属品・付属同等品のリモコンの部品番号の探し方も載せています。', canonical: g.url, ds, crumbs: [{ name: 'AQUOSリモコンの品番' }], body });
+}
+
+function faxInkGuide(ds) {
+  const g = PICK_GUIDES['sharp-fax'];
+  const inks = ds.parts.filter(p => p.kind === 'ink' && !p.shared).map(p => {
+    const len = +((p.name.match(/1本(\d+)m/) || [])[1] || 0); const n = +((p.name.match(/(\d+)本入/) || [])[1] || 1);
+    return { p, len, n, perM: len && p.price ? p.price / (len * n) : null };
+  }).sort((a, b) => b.p.models.length - a.p.models.length);
+  const gearNote = (inks.find(x => /ギア/.test(x.p.typeLabel || '')) || {}).p;
+  const body = `
+<h1 class="h1">${esc(g.h1)}</h1>
+<p class="lead">シャープのFAX（UX-シリーズ）のインクリボン・インクカートリッジの品番を、シャープ公式の別売オプション品ページの記載から一覧にしました。インクリボンは、希望小売価格を長さ（1本の長さ×本数）で割った「1mあたりの価格」も載せています。</p>
+
+<h2 class="h2">インクリボン・インクの品番一覧</h2>
+<table class="tbl parts">
+<thead><tr><th>品番</th><th>内容</th><th>希望小売価格</th><th>1mあたり</th><th>使える機種</th><th>購入先</th></tr></thead>
+<tbody>${inks.map(({ p, perM }) => `<tr><td><a class="pn" href="${partUrl(p.id)}">${p.id}</a>${eolMark(p)}</td><td>${esc(p.name)}</td><td class="price">${p.price ? yen(p.price) : '—'}</td><td class="price">${perM ? `約${perM.toFixed(1)}円` : '—'}</td><td>${p.models.length}機種</td><td>${amzBtn(ds, p)}</td></tr>`).join('')}</tbody>
+</table>
+<p class="sub">1mあたり＝希望小売価格÷（1本の長さ×本数）。インクカートリッジは長さの記載がないため「—」です。機種によって使える品番が決まっているので、自分の機種の品番は<a href="${makerUrl(ds)}">FAXの機種一覧</a>から形名のページで確認してください。</p>
+${gearNote ? `<h2 class="h2">ギア付きタイプについて（公式の記載）</h2><p>${esc(gearNote.id)}：${esc(cleanLabel(gearNote))}</p>` : ''}
+<p class="src">出典：<a href="${esc(ds.sourceUrl)}" rel="noopener" target="_blank">${esc(ds.sourceName)}</a>（品番・価格）。${fmtDate(ds.checkedAt)}確認</p>`;
+  return layout({ title: 'シャープFAXのインクリボン品番一覧｜UXNR9G・UXNR5A4などの1mあたりの価格と対応機種数', desc: 'シャープのFAX（UX-シリーズ）のインクリボン（UXNR9G・UXNR5A4・UXNR2A4など）とインクカートリッジの品番・希望小売価格・1mあたりの価格・使える機種の数を、シャープ公式の別売オプション品ページからまとめました。', canonical: g.url, ds, crumbs: [{ name: 'FAXインクリボンの品番' }], body });
+}
+
 function sharpScheduleGuide(ds) {
   const order = ['pre', 'humidpre', 'ag', 'combo', 'set', 'humid', 'dust', 'deo', 'ion'];
   const byKind = order.map(k => [k, ds.parts.filter(p => p.kind === k)]).filter(([, xs]) => xs.length);
@@ -1187,6 +1247,8 @@ for (const ds of datasets) {
   if (ds.maker.id === 'sharp') { write('guide/sharp-filter-schedule/index.html', sharpScheduleGuide(ds)); urls.push('/guide/sharp-filter-schedule/'); }
   if (ds.maker.id === 'sharp') { write('guide/sharp-humidifier-filter-care/index.html', sharpCareGuide(ds)); urls.push('/guide/sharp-humidifier-filter-care/'); }
   if (LIFE_GUIDES[ds.maker.id]) { write(LIFE_GUIDES[ds.maker.id].url.slice(1) + 'index.html', lifeGuide(ds)); urls.push(LIFE_GUIDES[ds.maker.id].url); }
+  if (ds.maker.id === 'sharp-tv') { write('guide/aquos-remote/index.html', aquosRemoteGuide(ds)); urls.push('/guide/aquos-remote/'); }
+  if (ds.maker.id === 'sharp-fax') { write('guide/sharp-fax-ink-ribbon/index.html', faxInkGuide(ds)); urls.push('/guide/sharp-fax-ink-ribbon/'); }
 }
 write('compare/index.html', compareIndex()); urls.push('/compare/');
 for (const c of COMPARE) { write(`compare/${slug(c[0])}-vs-${slug(c[1])}/index.html`, comparePage(c)); urls.push(compareUrl(c[0], c[1])); }

@@ -44,7 +44,7 @@ export function buildGrouped(cfg) {
     if (o.price && !/^\d+$/.test(o.price)) labels.push(o.price);
     if (o.note && clean(o.note)) labels.push(clean(o.note));
     if (labels.length) p.typeLabel = labels.join('。');
-    if (o.eol) p.stockNote = '生産終了（シャープ公式の別売品ページの表示）';
+    if (o.eol) p.stockNote = `生産終了（シャープ公式の${cfg.pageName || '別売品ページ'}の表示）`;
     if (/^\d+$/.test(o.price) && !p.shared) p.price = Number(o.price);
     const a = AMZ[o.id];
     if (!a) throw new Error('Amazonの確認結果がない: ' + o.id);
@@ -53,7 +53,7 @@ export function buildGrouped(cfg) {
     else if (a.unchecked) { /* Amazon未確認：メーカー名＋品番の検索リンク（ほかの未確認データと同じ扱い） */ }
     else p.noAmazon = true;
     p.life = null;
-    p.lifeNote = 'シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。';
+    p.lifeNote = `シャープ公式の${cfg.pageName || '別売品ページ'}の注記に交換の目安がある部品は、部品の説明に載せています。`;
     p.models = [...o.models].sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
     return p;
   });
