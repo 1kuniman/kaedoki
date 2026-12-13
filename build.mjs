@@ -1109,7 +1109,8 @@ function oldPartMap() {
 function assets() {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(path.join(ROOT, 'src'))) fs.copyFileSync(path.join(ROOT, 'src', f), path.join(OUT, 'assets', f));
-  fs.copyFileSync(path.join(ROOT, 'src-root', 'favicon.svg'), path.join(OUT, 'favicon.svg'));
+  // src-root/ のファイル（favicon.svg・.htaccess・.kaedoki-site 等）は dist/ のルートへコピーする
+  for (const f of fs.readdirSync(path.join(ROOT, 'src-root'))) { const src = path.join(ROOT, 'src-root', f); if (fs.statSync(src).isFile()) fs.copyFileSync(src, path.join(OUT, f)); }
   const index = [
     ...datasets.flatMap(ds => ds.modelList.map(m => ({ k: m.id, u: modelUrl(ds, m.id), t: 'm', s: `${ds.maker.name}・${m.series.name}` }))),
     ...datasets.flatMap(ds => Object.entries(ds.aliases || {}).filter(([, id]) => ds.hasPage.has(id)).map(([a, id]) => ({ k: a, u: modelUrl(ds, id), t: 'm', s: `${ds.maker.name} ${id}（型式 ${a}）` }))),
