@@ -1,0 +1,85 @@
+name: Deploy to mixhost
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-mixhost
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check whether mixhost deployment is configured
+        id: secrets
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$FTP_PASSWORD" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::FTP_HOST / FTP_USER / FTP_PASSWORD が未登録のため、mixhostへの配置をスキップしました。"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.secrets.outputs.enabled == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.secrets.outputs.enabled == 'true'
+        with:
+          node-version: '22'
+
+      - name: Build site
+        if: steps.secrets.outputs.enabled == 'true'
+        run: |
+          node build.mjs
+          test -f dist/index.html
+          test -f dist/.htaccess
+          test -f dist/.kaedoki-site
+          test -f dist/404.html
+          test -f dist/sitemap.xml
+          test -f dist/robots.txt
+          pages=$(find dist -name index.html | wc -l)
+          echo "index.html: $pages"
+          test "$pages" -ge 1000
+
+      - name: Install lftp
+        if: steps.secrets.outputs.enabled == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Deploy dist to mixhost over FTPS
+        if: steps.secrets.outputs.enabled == 'true'
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+        run: |
+          set -euo pipefail
+          remote_dir="${FTP_DIR:-.}"
+          lftp_base="set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate no; set net:max-retries 2; set net:timeout 30; open -u \"$FTP_USER\",\"$FTP_PASSWORD\" \"$FTP_HOST\"; cd \"$remote_dir\""
+          # 誤った配置先のファイルを消さないため、目印ファイル（中身が kaedoki）が
+          # 配置先にあるときだけ mirror --delete を有効にする。初回は削除なしで配置し、
+          # 目印ファイル自体も dist に含めて配置するので次回から削除が効く。
+          if lftp -c "$lftp_base; cat .kaedoki-site" 2>/dev/null | grep -q '^kaedoki$'; then
+            delete_flag="--delete"
+            echo "目印ファイルを確認: 削除ありでミラーします"
+          else
+            delete_flag=""
+            echo "目印ファイルなし: 削除なしでミラーします（初回配置）"
+          fi
+          lftp -c "$lftp_base; mirror -R $delete_flag --parallel=4 --verbose=1 --exclude '^\\.well-known/' --exclude '^cgi-bin/' dist/ ."
+
+      - name: Deployment summary
+        if: steps.secrets.outputs.enabled == 'true'
+        run: echo "mixhostへの配置が完了しました。" >> "$GITHUB_STEP_SUMMARY"
