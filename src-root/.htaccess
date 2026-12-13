@@ -4,6 +4,11 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # プレビュー等の非正規ホスト（kaedoki-navi.com.mainmain.mixh.jp 等）は本番へ301（重複コンテンツ回避）
+  RewriteCond %{HTTP_HOST} !^kaedoki-navi\.com$ [NC]
+  RewriteCond %{HTTP_HOST} !^www\.kaedoki-navi\.com$ [NC]
+  RewriteRule ^ https://kaedoki-navi.com%{REQUEST_URI} [R=301,L]
+
   # https化＋www→apex を1回の301で正規化する
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\.kaedoki-navi\.com$ [NC]
