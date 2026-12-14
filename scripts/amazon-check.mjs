@@ -66,6 +66,7 @@ if (mode === 'search') {
       for (const r of rows) md += `- \`${r.asin}\` ${r.gen ? '◎' : r.ok ? '○' : '×'}${r.c ? '［互換等］' : ''}${r.bad ? '［セット等］' : ''} ${r.t.slice(0, 90)}${r.b ? `（${r.b}）` : ''}\n`;
     } catch (e) {
       count.error++; md += `取得失敗: ${e.message.slice(0, 120)}\n`;
+      if (count.error <= 3) console.error(`取得失敗（${p.id}）: ${e.message.slice(0, 300)}`); // APIのエラー文のみ。商品名は含まない
       if (/token/.test(e.message)) { console.error(e.message); break; }
     }
   }
