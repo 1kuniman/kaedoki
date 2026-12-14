@@ -10,7 +10,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const [file, ...opts] = process.argv.slice(2);
 const exclude = new Set((opts.find(o => o.startsWith('--exclude=')) || '').slice(10).split(',').filter(Boolean));
 const dec = JSON.parse(fs.readFileSync(file, 'utf8'));
-if (dec.mode !== 'search') throw new Error('search の結果だけを反映できます');
+if (!['search', 'recheck'].includes(dec.mode)) throw new Error('search・recheck の結果だけを反映できます');
 const asinsPath = path.join(ROOT, 'data-src/asins.json');
 const asinsText = fs.readFileSync(asinsPath, 'utf8');
 const asins = JSON.parse(asinsText);

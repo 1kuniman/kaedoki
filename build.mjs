@@ -170,7 +170,16 @@ function buyBox(ds, parts, heading, note = '') {
 const topPartsOf = (ds, n, filter = () => true) => [...ds.parts].filter(p => (ds.primaryKinds || []).includes(p.kind) && filter(p)).sort((a, b) => b.models.length - a.models.length).slice(0, n);
 const lifeMonths = l => !l ? 9999 : l.unit === 'month' ? l.value : l.unit === 'season' ? l.value * 6 : l.unit === 'year' ? l.value * 12 : 5000;
 
+// 収益の見張り：書き出すページの Amazon リンクを数える（最後に基準値と比べる）
+const LINKS = { pages: 0, links: 0, untagged: [] };
+function countLinks(rel, html) {
+  const hrefs = html.match(/href="https:\/\/www\.amazon\.co\.jp\/[^"]*"/g) || [];
+  if (hrefs.length) LINKS.pages++;
+  LINKS.links += hrefs.length;
+  for (const h of hrefs) if (!/[?&]tag=[a-z0-9-]+-22(&|")/.test(h.replace(/&amp;/g, '&'))) LINKS.untagged.push(rel);
+}
 function write(rel, html) {
+  if (rel.endsWith('.html')) countLinks(rel, html);
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
@@ -1289,4 +1298,22 @@ ${items.map(g => `- [${g.h1}](${SITE}${g.url})`).join('\n')}
 staticPages();
 assets();
 seo(urls);
+// ---------- 収益の見張り ----------
+// Amazonリンクにトラッキングタグがないページがあれば止める。
+// Amazonリンクのあるページ数・リンク数・URL数が基準値（data-src/link-baseline.json）より2%以上減ったら止める（デプロイされない）。
+// 意図して減らすとき・増えた分を基準にするときは BASELINE=update node build.mjs で基準値を書き換えてコミットする。
+{
+  if (LINKS.untagged.length) throw new Error(`トラッキングタグのないAmazonリンク: ${[...new Set(LINKS.untagged)].slice(0, 5).join(', ')} ほか`);
+  const now = { pagesWithAmazon: LINKS.pages, amazonLinks: LINKS.links, urls: urls.length };
+  const bp = path.join(ROOT, 'data-src/link-baseline.json');
+  if (process.env.BASELINE === 'update' || !fs.existsSync(bp)) {
+    fs.writeFileSync(bp, JSON.stringify(now, null, 1) + '\n');
+    console.log(`基準値を書き込みました: ${JSON.stringify(now)}`);
+  } else {
+    const base = JSON.parse(fs.readFileSync(bp, 'utf8'));
+    const drops = Object.keys(base).filter(k => now[k] < base[k] * 0.98).map(k => `${k} ${base[k]}→${now[k]}`);
+    if (drops.length) throw new Error(`Amazonリンクのあるページ・リンク・URLが基準値から2%以上減りました（${drops.join('、')}）。意図した変更なら BASELINE=update node build.mjs で基準値を更新してください`);
+    console.log(`収益の見張り: Amazonリンクのあるページ ${now.pagesWithAmazon}（基準 ${base.pagesWithAmazon}）・リンク ${now.amazonLinks}（基準 ${base.amazonLinks}）・URL ${now.urls}（基準 ${base.urls}）`);
+  }
+}
 console.log(`built: ${datasets.length} datasets, ${nModels} model pages, ${allParts.length} part pages, ${urls.length} urls${cfg.amazonTag ? '' : '  (amazonTag 未設定)'}`);

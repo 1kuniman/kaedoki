@@ -92,9 +92,15 @@
   - `search`：ASINがなく判定もまだの部品（ほかのデータセットと共有の部品を除く）を「メーカー名＋部品番号」で検索して、asin / search / なし を判定
   - `verify`：登録済みのASINが今も取得できるか、商品名に部品番号が入っているかを確認
 - 結果：Artifacts の `amazon-decisions`（ASINと判定のみ、7日）と `amazon-review`（商品名を含む確認用、1日）
+- 結果の受け取り：Claudeの作業環境からは Artifacts を取れないため、ジョブのログにも同じ内容を出す。読み取ったら `gh api -X DELETE repos/1kuniman/kaedoki/actions/runs/<run_id>/logs` でログを消す（商品名は24時間以内に破棄）
+- `recheck`：前回「ボタンなし」だった部品を同じ基準で見直す
 - 反映：`amazon-review` を見て、互換品・別番号の出品を除く部品番号を決め、`node scripts/apply-amazon-decisions.mjs amazon-decisions.json --exclude=ID,ID` → シャープの別売品データは `node data-src/sharp-<名前>-build.mjs` → `node build.mjs`
 - 判定ルールは `scripts/amazon-rules.mjs`。Amazonから取得した商品名はリポジトリに保存しない（アソシエイト・プログラム・ポリシーのIPライセンス2(h)：画像以外も最長24時間。ASINは期限なしで保存可）
 - 未確認：marketplace の値（`www.amazon.co.jp`）、searchItems のURL、リクエスト上限。最初は `limit` を小さくして試す
+
+## 収益の見張り（2026-12-15追加）
+
+`node build.mjs` の最後に、Amazonリンクにトラッキングタグ（`-22`）がないページがないか、Amazonリンクのあるページ数・リンク数・URL数が `data-src/link-baseline.json` より2%以上減っていないかを確かめる。どちらかに当たるとビルドが失敗し、mixhostへの配置も止まる。ページやリンクが増えたPRでは `BASELINE=update node build.mjs` で基準値を更新してコミットする（減らすのが意図した変更のときも同じ）。
 
 ## 2026-12-12 追加分
 
