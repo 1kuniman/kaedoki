@@ -3,12 +3,13 @@
 # 結果は実行ページの Artifacts:
 #   amazon-decisions … 判定結果（ASINと判定のみ）。7日で消える
 #   amazon-review    … 確認用（Amazonの商品名を含む）。1日で消える
+# 同じ内容をログにも出す（商品名を含むため、読み取ったら実行ログを削除する）
 name: amazon-check
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "search（未判定の部品を検索）または verify（登録済みASINの確認）"
+        description: "search（未判定の部品を検索）・recheck（ボタンなしの部品を見直し）・verify（登録済みASINの確認）"
         default: "search"
       datasets:
         description: "対象のデータセットID（カンマ区切り。空なら全部）"
@@ -35,6 +36,13 @@ jobs:
           DATASETS: ${{ inputs.datasets }}
           LIMIT: ${{ inputs.limit }}
         run: node scripts/amazon-check.mjs "$MODE" "$DATASETS" "$LIMIT"
+      # Claudeの作業環境からは Artifacts をダウンロードできないため、ログにも出す。
+      # 商品名を含むので、Claudeが読み取ったら実行ログを削除する（DELETE /actions/runs/{id}/logs）。24時間以内に必ず消す。
+      - name: 結果をログに出す
+        if: always()
+        run: |
+          echo "::group::amazon-decisions.json"; cat amazon-decisions.json 2>/dev/null || true; echo "::endgroup::"
+          echo "::group::amazon-review.md"; cat amazon-review.md 2>/dev/null || true; echo "::endgroup::"
       - uses: actions/upload-artifact@v4
         with:
           name: amazon-decisions

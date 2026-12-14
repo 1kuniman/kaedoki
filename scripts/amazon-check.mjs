@@ -3,6 +3,8 @@
 // 使い方:
 //   node scripts/amazon-check.mjs search [データセットID,...] [最大件数]
 //     … ASINがなく「ボタンなし」「検索」の判定もまだの部品を、メーカー名＋部品番号で検索して判定する
+//   node scripts/amazon-check.mjs recheck [データセットID,...] [最大件数]
+//     … 前回「ボタンなし」だった部品を同じ基準で見直す
 //   node scripts/amazon-check.mjs verify
 //     … 登録済みのASINが今も取得できるか、商品名に部品番号が入っているかを確かめる
 //
@@ -45,8 +47,9 @@ if (!hasCredentials()) { console.log('Creators API の認証情報がないた�
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // 日本時間の日付
 const RES = ['itemInfo.title', 'itemInfo.byLineInfo'];
 
-if (mode === 'search') {
-  const targets = loadParts().filter(x => !x.p.asin && !x.p.noAmazon && !x.p.amazonQuery && (!onlyDs || onlyDs.has(x.ds))).slice(0, limit);
+if (mode === 'search' || mode === 'recheck') {
+  // search：まだ判定していない部品。recheck：前回「ボタンなし」だった部品（その後に出品されたかを見直す）
+  const targets = loadParts().filter(x => !x.p.asin && (mode === 'recheck' ? x.p.noAmazon : !x.p.noAmazon && !x.p.amazonQuery) && (!onlyDs || onlyDs.has(x.ds))).slice(0, limit);
   const results = {}; const count = { asin: 0, search: 0, none: 0, error: 0 };
   let md = `# Amazon出品の確認（search、${new Date().toISOString()}）\n\nAmazonから取得した商品名を含むため、保存・転載しない（24時間以内に破棄）。\n`;
   for (const { ds, maker, p } of targets) {
@@ -89,5 +92,5 @@ if (mode === 'search') {
   fs.writeFileSync('amazon-review.md', md);
   console.log(`ASIN ${asins.length} 件：ok ${count.ok}・商品名に部品番号なし ${count.mismatch}・取得できず ${count.missing}`);
 } else {
-  console.error(`mode は search か verify: ${mode}`); process.exit(1);
+  console.error(`mode は search・recheck・verify のどれか: ${mode}`); process.exit(1);
 }
