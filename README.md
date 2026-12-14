@@ -83,6 +83,19 @@
 - `/guide/` はガイドの一覧ページ（`dist/guide/*/` の見出しから自動で作る）。`/llms.txt` はAIアシスタント向けのサイト説明。
 - 交換時期ガイド（`LIFE_GUIDES`）にシャープ加湿機・シャープ加湿セラミックファンヒーター・ダイソンを追加。
 
+## Amazon出品の確認（Creators API、2026-12-15追加）
+
+ブラウザでAmazonを開かずに、Amazon公式の Creators API で出品を確認する。
+
+- Secrets（ackovia と同じ名前）：`CREATORS_API_CREDENTIAL_ID` / `CREATORS_API_CREDENTIAL_SECRET`
+- 実行：Actions → `amazon-check` → Run workflow
+  - `search`：ASINがなく判定もまだの部品（ほかのデータセットと共有の部品を除く）を「メーカー名＋部品番号」で検索して、asin / search / なし を判定
+  - `verify`：登録済みのASINが今も取得できるか、商品名に部品番号が入っているかを確認
+- 結果：Artifacts の `amazon-decisions`（ASINと判定のみ、7日）と `amazon-review`（商品名を含む確認用、1日）
+- 反映：`amazon-review` を見て、互換品・別番号の出品を除く部品番号を決め、`node scripts/apply-amazon-decisions.mjs amazon-decisions.json --exclude=ID,ID` → シャープの別売品データは `node data-src/sharp-<名前>-build.mjs` → `node build.mjs`
+- 判定ルールは `scripts/amazon-rules.mjs`。Amazonから取得した商品名はリポジトリに保存しない（アソシエイト・プログラム・ポリシーのIPライセンス2(h)：画像以外も最長24時間。ASINは期限なしで保存可）
+- 未確認：marketplace の値（`www.amazon.co.jp`）、searchItems のURL、リクエスト上限。最初は `limit` を小さくして試す
+
 ## 2026-12-12 追加分
 
 - シャープのジューサー・ブレンダー（`sharp-juicer`）・DVDレコーダー（`sharp-dvd`）・LEDシーリングライト（`sharp-led`）・ヘルシオ グリエ／トースター（`sharp-wateroven`）を追加。Amazonは未確認（`unchecked`）。
