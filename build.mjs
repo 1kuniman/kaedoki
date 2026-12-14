@@ -770,6 +770,8 @@ const LIFE_GUIDES = {
     name: 'パナソニック加湿機の交換時期',
     h1: 'パナソニック加湿機のフィルター交換時期と品番一覧',
     title: 'パナソニック加湿機のフィルター交換時期｜約10年・約4シーズン・約1シーズンの品番一覧',
+    costText: '加湿フィルターは機種ごとに使える品番が決まっているため、好きなものを選べるわけではありません。自分の機種のフィルターが、年にいくらくらいかかるかの参考にしてください。',
+    costNote: '交換めやすは1日8時間運転した場合の目安で、使い方や水質によって変わります。',
     desc: 'パナソニック加湿機（FE-KX・FE-KF・FE-KXなど）の加湿フィルター・クリーニングフィルター・除菌剤の交換めやすと品番、1か月あたりの費用を、パナソニック公式の別売品資料からまとめました。',
     lead: 'パナソニックの加湿機の加湿フィルターは、品番によって交換のめやすが「約10年」「約4シーズン」「約1シーズン」と大きく違います。自分の機種のフィルターがどれかを、パナソニック公式の別売品資料の品番・価格・交換のめやすから確認できるように一覧にしました。',
     cost: true,
@@ -818,6 +820,15 @@ Object.assign(LIFE_GUIDES, {
     lead: 'シャープの加湿セラミックファンヒーター（HX-シリーズ）の加湿フィルター・脱臭フィルター・Ag+イオンカートリッジの交換めやすと品番を、シャープ公式の別売オプション品ページの記載から一覧にしました。',
     cost: true,
   },
+  'panasonic-water': {
+    url: '/guide/panasonic-water-cartridge-life/',
+    name: 'パナソニック浄水器の交換時期',
+    h1: 'パナソニック浄水器・アルカリイオン整水器のカートリッジ交換時期と品番一覧',
+    title: 'パナソニック浄水器・整水器のカートリッジ交換時期｜4か月・6か月・1年・2年の品番一覧',
+    desc: 'パナソニックの浄水器（蛇口直結型・ポット型・据置型・ビルトイン型）とアルカリイオン整水器・還元水素水生成器の交換用カートリッジの交換目安と品番、1か月あたりの費用を、パナソニック公式の交換用カートリッジ対応一覧表（2025年4月現在）からまとめました。',
+    lead: 'パナソニックの浄水器・アルカリイオン整水器のカートリッジは、品番によって交換目安が4か月・6か月・1年・2年と違います。パナソニック公式の交換用カートリッジ対応一覧表の品番・メーカー希望小売価格・交換目安を一覧にしました。',
+    cost: true,
+  },
   dyson: {
     url: '/guide/dyson-filter-battery-life/',
     name: 'ダイソンの交換時期',
@@ -838,7 +849,7 @@ function lifeGuide(ds) {
   const rows = kinds.flatMap(k => { const xs = parts.filter(p => p.kind === k); return [...new Set(xs.map(lifeLabel))].sort((a, b) => (a === '取扱説明書で確認') - (b === '取扱説明書で確認') || lifeMonths(xs.find(p => lifeLabel(p) === a).life) - lifeMonths(xs.find(p => lifeLabel(p) === b).life)).map(l => [k, l, xs.filter(p => lifeLabel(p) === l)]); });
   const notes = [];
   for (const [k, l, xs] of rows) for (const n of new Set(xs.map(p => p.lifeNote).filter(Boolean))) { const ids = xs.filter(p => p.lifeNote === n); notes.push(`<li><strong>${esc(KINDS[k].label)}（${esc(l)}）</strong>${ids.length <= 3 ? `：${ids.map(p => p.id).join('・')}` : ''}<br>${esc(n)}</li>`); }
-  const costRows = g.cost ? parts.filter(p => p.life && p.price && p.pack === 1 && ['month', 'season', 'year'].includes(p.life.unit)).map(p => ({ p, m: lifeMonths(p.life) })).sort((a, b) => a.p.price / a.m - b.p.price / b.m) : [];
+  const costRows = g.cost ? parts.filter(p => p.life && p.price && p.pack === 1 && !p.packLifeUnknown && ['month', 'season', 'year'].includes(p.life.unit)).map(p => ({ p, m: lifeMonths(p.life) })).sort((a, b) => a.p.price / a.m - b.p.price / b.m) : [];
   const groups = groupBySeries(ds, ds.modelList);
   const pk = (ds.primaryKinds || kinds).filter(k => kinds.includes(k)).slice(0, 3);
   const seriesCell = (gr, k) => { const cnt = {}; gr.models.flatMap(m => m.parts).filter(id => ds.partById[id] && ds.partById[id].kind === k).forEach(id => { cnt[id] = (cnt[id] || 0) + 1; }); const xs = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]); return xs.length ? xs.slice(0, 3).map(id => `<a href="${partUrl(id)}">${id}</a><br><span class="sub">${esc(lifeLabel(ds.partById[id]))}</span>`).join('<br>') + (xs.length > 3 ? `<br><span class="sub">ほか${xs.length - 3}点</span>` : '') : '—'; };
@@ -854,12 +865,12 @@ function lifeGuide(ds) {
 <p class="sub">価格は${esc(ds.priceLabel || 'メーカー公式の価格')}（${esc(ds.sourceName)}の記載）で、Amazonの価格は出品者によって変わります。「取扱説明書で確認」は、公式の資料に交換めやすの記載がない部品です。</p>
 ${costRows.length ? `
 <h2 class="h2">1か月あたりの費用（参考）</h2>
-<p>${esc(ds.priceLabel || '公式の価格')}を、交換めやすの月数で割った金額です。加湿フィルターは機種ごとに使える品番が決まっているため、好きなものを選べるわけではありません。自分の機種のフィルターが、年にいくらくらいかかるかの参考にしてください。</p>
+<p>${esc(ds.priceLabel || '公式の価格')}を、交換めやすの月数で割った金額です。${esc(g.costText || '交換用の部品は機種ごとに使える品番が決まっているため、好きなものを選べるわけではありません。自分の機種の部品が、年にいくらくらいかかるかの参考にしてください。')}</p>
 <table class="tbl parts">
 <thead><tr><th>品番</th><th>種類</th><th>価格</th><th>交換めやす</th><th>1か月あたり</th></tr></thead>
 <tbody>${costRows.map(({ p, m }) => `<tr><td>${pn(p)}</td><td>${esc(KINDS[p.kind].label)}</td><td class="price">${yen(p.price)}</td><td>${esc(p.life.label)}</td><td class="price">約${yen(Math.round(p.price / m))}</td></tr>`).join('')}</tbody>
 </table>
-<p class="sub">1か月あたり＝価格÷交換めやすの月数（1シーズン＝約6か月）。交換めやすは1日8時間運転した場合の目安で、使い方や水質によって変わります。</p>` : ''}
+<p class="sub">1か月あたり＝価格÷交換めやすの月数（1シーズン＝約6か月）。${esc(g.costNote || '交換めやすは公式資料の記載で、使い方によって変わります。')}</p>` : ''}
 
 <h2 class="h2">交換めやすの条件（公式の記載）</h2>
 <ul class="notes">${notes.join('')}</ul>
@@ -1181,7 +1192,7 @@ const COMPARE = [
 const compareUrl = (a, b) => `/compare/${slug(a)}-vs-${slug(b)}/`;
 const comparesOf = id => COMPARE.filter(([a, b]) => a === id || b === id);
 // 価格 ÷ 交換めやすの月数（1シーズン＝6か月）。「1個あたり」の表記なら個数分の月数で割る
-const monthlyCost = p => { if (!p.price || !p.life || !['month', 'season'].includes(p.life.unit)) return null; const m = p.life.unit === 'season' ? p.life.value * 6 : p.life.value; return Math.round(p.price / (m * (p.pack > 1 ? p.pack : 1))); };
+const monthlyCost = p => { if (p.packLifeUnknown) return null; if (!p.price || !p.life || !['month', 'season'].includes(p.life.unit)) return null; const m = p.life.unit === 'season' ? p.life.value * 6 : p.life.value; return Math.round(p.price / (m * (p.pack > 1 ? p.pack : 1))); };
 function comparePage([aId, bId, note]) {
   const A = partIndex[aId], B = partIndex[bId];
   if (!A || !B) throw new Error(`比較の部品がない: ${aId} ${bId}`);

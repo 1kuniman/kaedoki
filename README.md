@@ -98,6 +98,10 @@
 - 判定ルールは `scripts/amazon-rules.mjs`。Amazonから取得した商品名はリポジトリに保存しない（アソシエイト・プログラム・ポリシーのIPライセンス2(h)：画像以外も最長24時間。ASINは期限なしで保存可）
 - 未確認：marketplace の値（`www.amazon.co.jp`）、searchItems のURL、リクエスト上限。最初は `limit` を小さくして試す
 
+## パナソニック 浄水器・アルカリイオン整水器（2026-12-15追加）
+
+`data/panasonic-water.json` は `node data-src/panasonic-water-build.mjs` で作る。転記元はパナソニック「交換用カートリッジ対応一覧表」PDF（記載内容は2025年4月現在）で、転記は `data-src/panasonic-water-rows.mjs`。PDFのテキスト層と照合し、各カートリッジ品番の出現回数と転記の行数が一致することを確認した。入数のある品番（2個入り）は、交換目安が1個あたりか書かれていないので1か月あたりの費用を出さない（`packLifeUnknown`）。洗浄用カートリッジなどの「その他消耗品」は未転記。
+
 ## 収益の見張り（2026-12-15追加）
 
 `node build.mjs` の最後に、Amazonリンクにトラッキングタグ（`-22`）がないページがないか、Amazonリンクのあるページ数・リンク数・URL数が `data-src/link-baseline.json` より2%以上減っていないかを確かめる。どちらかに当たるとビルドが失敗し、mixhostへの配置も止まる。ページやリンクが増えたPRでは `BASELINE=update node build.mjs` で基準値を更新してコミットする（減らすのが意図した変更のときも同じ）。
