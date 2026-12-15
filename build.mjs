@@ -120,6 +120,19 @@ for (const [k, v] of Object.entries(cfg.amazonTags || {})) {
 const MODEL_DS = {};
 for (const d of datasets) for (const m of d.modelList) (MODEL_DS[m.id] ||= []).push(d);
 const allParts = datasets.flatMap(d => d.parts.filter(p => !p.shared).map(p => ({ ...p, ds: d })));
+// 取扱説明書に書かれていること（data-src/part-notes.json）
+const PART_NOTES = JSON.parse(fs.readFileSync(new URL('./data-src/part-notes.json', import.meta.url), 'utf8'));
+function partNotesHtml(p) {
+  const n = PART_NOTES[p.id];
+  if (!n) return '';
+  const m = n.manual;
+  const li = n.items.map(x => `<li><strong>${esc(x.h)}</strong><br>${esc(x.t)}${x.p ? `<span class="sub">（取扱説明書 ${esc(x.p)}ページ）</span>` : ''}</li>`).join('');
+  const links = [m.url, m.url2].filter(Boolean).map((u, i) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(m.model.split('・')[i] || m.model)} の取扱説明書（PDF）</a>`).join('・');
+  return `<h2 class="h2">この部品について（取扱説明書・公式ページの記載）</h2>
+<p class="sub">この部品を使う機種のうち ${esc(m.model)} の取扱説明書から、この部品に関係する記載をまとめました${n.items.some(x => x.src === 'official') ? '（ページ番号のない項目は、メーカー公式の別売品ページの記載です）' : ''}。</p>
+<ul class="notes">${li}</ul>
+<p class="src">出典：${links}（${fmtDate(m.checked)}確認）</p>`;
+}
 const partIndex = Object.fromEntries(allParts.map(p => [p.id, p]));
 const sharedUse = {};
 for (const d of datasets) for (const p of d.parts.filter(p => p.shared)) {
@@ -447,7 +460,7 @@ ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 <tr><th>適用機種数</th><td>${p.models.length}機種</td></tr>
 </tbody></table>
 <div class="buy">
-  ${p.noAmazon ? `<p class="sub">Amazonで部品番号 ${p.id} を検索しましたが、出品は見つかりませんでした（${fmtDate(ds.checkedAt)}確認）。購入先は、出典の公式ページで確認してください。</p>` : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
+  ${p.noAmazon ? `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>` : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
   ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
 </div>
@@ -456,6 +469,7 @@ ${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]
 ${pair ? `<h2 class="h2">${pair.id}（${esc(pair.typeLabel)}）との違い</h2>
 <p>同じ機種で使える気化フィルターに、${p.type === 'care' ? '洗わずに捨てられる使い捨てタイプ' : '洗って長く使うお手入れタイプ'}の <a href="${partUrl(pair.id)}">${pair.id}</a>（${yen(pair.price)}・${esc(pair.life.label)}）があります。${p.noCost ? '' : '5シーズン使った場合の費用比較は<a href="/guide/dainichi-filter-cost/">こちら</a>。'}</p>` : ''}
 
+${partNotesHtml(p)}
 <h2 class="h2">適用機種一覧（${p.models.length}機種）</h2>
 <p class="sub">${p.listNote ? esc(p.listNote) : p.source ? 'メーカー直販サイトの適用機種表' : ds.sourceUrl ? `${esc(ds.sourceKind || 'メーカー総合カタログ')}の適用機種表` : '各機種の取扱説明書の記載'}を、シリーズ別に並べたものです。</p>
 ${grouped.map(g => `<h3 class="h3">${esc(g.name)}</h3><ul class="model-grid">${g.models.map(x => `<li><a href="${modelUrl(ds, x.id)}">${x.id}</a></li>`).join('')}</ul>`).join('')}
