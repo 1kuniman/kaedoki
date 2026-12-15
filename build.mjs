@@ -116,6 +116,9 @@ for (const [k, v] of Object.entries(cfg.amazonTags || {})) {
   if (!datasets.some(d => d.maker.id === k)) throw new Error(`amazonTags のキーがデータセットにない: ${k}`);
   if (!/^[a-z0-9-]+-22$/.test(v)) throw new Error(`amazonTags の値がトラッキングIDの形でない: ${k}=${v}`);
 }
+// 同じ型番が2つ以上のデータセットにあるとき、機種ページどうしをリンクする
+const MODEL_DS = {};
+for (const d of datasets) for (const m of d.modelList) (MODEL_DS[m.id] ||= []).push(d);
 const allParts = datasets.flatMap(d => d.parts.filter(p => !p.shared).map(p => ({ ...p, ds: d })));
 const partIndex = Object.fromEntries(allParts.map(p => [p.id, p]));
 const sharedUse = {};
@@ -396,6 +399,7 @@ ${partRows}
 </table>
 <p class="sub">${hasPrice ? (ds.priceLabel ? `${priceLabel}は${esc(ds.sourceKind || 'メーカーカタログ')}記載の税込価格です。` : '直販価格はメーカー直販サイトの税込価格です。') : ''}Amazonの価格は出品者によって変わります。</p>
 
+${(MODEL_DS[m.id] || []).filter(d => d !== ds).map(d => `<p>${m.id} は「${esc(d.maker.name)} ${esc(d.maker.category)}」の資料にも載っています。そちらに載っている部品は → <a href="${modelUrl(d, m.id)}">${esc(d.maker.category)}としての ${m.id} のページ</a></p>`).join('')}
 ${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}
 
 <h2 class="h2">買う前に確認すること</h2>
@@ -428,13 +432,14 @@ function partPage(ds, p) {
   const noPage = p.models.filter(x => !ds.hasPage.has(x));
   const title = `${p.id} ${p.name}の対応機種（適用機種）一覧｜全${p.models.length}機種・${maker.name} ${maker.category}`;
   const desc = `${maker.name}の${p.name}（${p.id}）が使える${maker.category}の型番${p.models.length}機種の一覧。${p.price ? `${ds.priceLabel || '直販価格'}${yen(p.price)}、` : ''}${ds.hideLife ? '' : '交換のめやす、'}購入時の注意をまとめています。`;
-  const srcs = p.source ? [[p.source, `${maker.name} 公式 ${p.id}`]] : ds.sourceUrl ? [[ds.sourceUrl, ds.sourceName]] : withPage.map(x => ds.modelList.find(m => m.id === x)).filter(m => m && m.source).map(m => [m.source, `${m.id} 取扱説明書`]);
+  const srcs = p.sources ? p.sources : p.source ? [[p.source, `${maker.name} 公式 ${p.id}`]] : ds.sourceUrl ? [[ds.sourceUrl, ds.sourceName]] : withPage.map(x => ds.modelList.find(m => m.id === x)).filter(m => m && m.source).map(m => [m.source, `${m.id} 取扱説明書`]);
 
   const body = `
 <h1 class="h1">${p.id} ${esc(p.name)} ${typeBadge(p)}<span class="h1-sub">対応機種（適用機種）${p.models.length}機種</span></h1>
 <table class="tbl spec"><tbody>
 <tr><th>部品番号</th><td><strong class="pn-big">${p.id}</strong>${p.replaces ? `<span class="sub">（旧番号 ${p.replaces.join('・')} はこの番号に統合）</span>` : ''}</td></tr>
 <tr><th>部品名</th><td>${esc(p.name)}${p.typeLabel ? `（${esc(p.typeLabel)}）` : ''}${p.stockNote ? `<br><strong>${esc(p.stockNote)}</strong>` : ''}</td></tr>
+${p.newer && partIndex[p.newer] ? `<tr><th>最新品番</th><td><a class="pn" href="${partUrl(p.newer)}">${p.newer}</a><span class="sub">（メーカー公式で、${p.id} の最新品番として案内されています）</span></td></tr>` : ''}
 <tr><th>入数</th><td>${esc(p.packLabel || `${p.pack}個`)}</td></tr>
 ${p.price ? `<tr><th>${ds.priceLabel === '希望小売価格' ? 'メーカー希望小売価格' : ds.priceLabel || 'メーカー直販価格'}</th><td class="price">${yen(p.price)}<span class="sub">（税込・${fmtDate(ds.checkedAt)}確認）</span></td></tr>` : ''}
 ${ds.hideLife ? '' : `<tr><th>交換のめやす</th><td>${esc(lifeLabel(p))}<br><span class="sub">${esc(p.lifeNote)}</span></td></tr>`}
@@ -443,6 +448,7 @@ ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 </tbody></table>
 <div class="buy">
   ${p.noAmazon ? `<p class="sub">Amazonで部品番号 ${p.id} を検索しましたが、出品は見つかりませんでした（${fmtDate(ds.checkedAt)}確認）。購入先は、出典の公式ページで確認してください。</p>` : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
+  ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
 </div>
 
@@ -451,7 +457,7 @@ ${pair ? `<h2 class="h2">${pair.id}（${esc(pair.typeLabel)}）との違い</h2>
 <p>同じ機種で使える気化フィルターに、${p.type === 'care' ? '洗わずに捨てられる使い捨てタイプ' : '洗って長く使うお手入れタイプ'}の <a href="${partUrl(pair.id)}">${pair.id}</a>（${yen(pair.price)}・${esc(pair.life.label)}）があります。${p.noCost ? '' : '5シーズン使った場合の費用比較は<a href="/guide/dainichi-filter-cost/">こちら</a>。'}</p>` : ''}
 
 <h2 class="h2">適用機種一覧（${p.models.length}機種）</h2>
-<p class="sub">${p.source ? 'メーカー直販サイトの適用機種表' : ds.sourceUrl ? `${esc(ds.sourceKind || 'メーカー総合カタログ')}の適用機種表` : '各機種の取扱説明書の記載'}を、シリーズ別に並べたものです。</p>
+<p class="sub">${p.listNote ? esc(p.listNote) : p.source ? 'メーカー直販サイトの適用機種表' : ds.sourceUrl ? `${esc(ds.sourceKind || 'メーカー総合カタログ')}の適用機種表` : '各機種の取扱説明書の記載'}を、シリーズ別に並べたものです。</p>
 ${grouped.map(g => `<h3 class="h3">${esc(g.name)}</h3><ul class="model-grid">${g.models.map(x => `<li><a href="${modelUrl(ds, x.id)}">${x.id}</a></li>`).join('')}</ul>`).join('')}
 ${noPage.length ? `<h3 class="h3">その他の適用機種</h3><ul class="model-grid">${noPage.map(x => `<li><span>${x}</span></li>`).join('')}</ul>` : ''}
 
@@ -848,7 +854,7 @@ function lifeGuide(ds) {
   const top = (xs, n) => { const ys = [...xs].sort((a, b) => b.models.length - a.models.length); return ys.slice(0, n).map(p => `${pn(p)}${p.price ? ` <span class="sub">${yen(p.price)}${p.packLabel ? `（${esc(p.packLabel)}）` : ''}</span>` : ''}`).join('<br>') + (ys.length > n ? `<br><span class="sub">ほか${ys.length - n}点</span>` : ''); };
   const rows = kinds.flatMap(k => { const xs = parts.filter(p => p.kind === k); return [...new Set(xs.map(lifeLabel))].sort((a, b) => (a === '取扱説明書で確認') - (b === '取扱説明書で確認') || lifeMonths(xs.find(p => lifeLabel(p) === a).life) - lifeMonths(xs.find(p => lifeLabel(p) === b).life)).map(l => [k, l, xs.filter(p => lifeLabel(p) === l)]); });
   const notes = [];
-  for (const [k, l, xs] of rows) for (const n of new Set(xs.map(p => p.lifeNote).filter(Boolean))) { const ids = xs.filter(p => p.lifeNote === n); notes.push(`<li><strong>${esc(KINDS[k].label)}（${esc(l)}）</strong>${ids.length <= 3 ? `：${ids.map(p => p.id).join('・')}` : ''}<br>${esc(n)}</li>`); }
+  for (const [k, l, xs] of rows) for (const n of new Set(xs.filter(p => p.life || !ds.guideNotesLifeOnly).map(p => p.lifeNote).filter(Boolean))) { const ids = xs.filter(p => p.lifeNote === n); notes.push(`<li><strong>${esc(KINDS[k].label)}（${esc(l)}）</strong>${ids.length <= 3 ? `：${ids.map(p => p.id).join('・')}` : ''}<br>${esc(n)}</li>`); }
   const costRows = g.cost ? parts.filter(p => p.life && p.price && p.pack === 1 && !p.packLifeUnknown && ['month', 'season', 'year'].includes(p.life.unit)).map(p => ({ p, m: lifeMonths(p.life) })).sort((a, b) => a.p.price / a.m - b.p.price / b.m) : [];
   const groups = groupBySeries(ds, ds.modelList);
   const pk = (ds.primaryKinds || kinds).filter(k => kinds.includes(k)).slice(0, 3);
