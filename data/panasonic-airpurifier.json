@@ -4,61 +4,1446 @@
     "name": "パナソニック",
     "nameFull": "パナソニック",
     "category": "加湿空気清浄機",
-    "modelLabelHint": "品番は本体の側面または背面のラベルに書かれています。「F-VX」「F-VC」「F-PX」などから始まる英数字です。",
+    "modelLabelHint": "品番は本体の側面または背面のラベルに書かれています。「F-VX」「F-VC」「F-PX」「F-PD」などから始まる英数字です。",
     "modelNote": "品番の末尾の「-W」「-T」「-TM」などは本体色を表す記号です。検索するときは省いて入力してください。",
     "partsPolicy": "カタログには、交換のめやすは目安であり、ニオイが取れにくくなったときは早めに交換するよう書かれています。ナノイーX発生装置は交換不要です（故障時は交換が必要）。",
-    "partialNote": "このページの部品は、パナソニック総合カタログの交換フィルター表に載っているものです。表にない部品（旧機種の集じん・脱臭フィルターなど）は、取扱説明書で確認してください。",
-    "officialShop": "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+    "partialNote": "このページの部品は、パナソニック総合カタログの交換フィルター表と、パナソニック公式の消耗品・別売品サイト（空気清浄機）に載っているものです。どちらにもない部品は、取扱説明書で確認してください。交換のめやすはカタログに載っている部品だけ表示しています。",
+    "officialShop": "https://panasonic.jp/consumables/",
     "genuineNote": "互換品は性能やサイズがメーカーの想定と異なる場合があります。純正品は品番が商品名に入っているので、品番で照合してください。"
   },
-  "checkedAt": "2026-10-19",
+  "checkedAt": "2026-12-16",
   "sourceUrl": "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
-  "sourceName": "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）",
-  "sourceKind": "メーカー総合カタログ",
+  "sourceName": "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）・パナソニック公式 消耗品・別売品",
+  "sourceKind": "メーカー総合カタログ・公式の消耗品・別売品サイト",
   "priceLabel": "希望小売価格",
-  "primaryKinds": ["humid", "dust", "deo"],
+  "primaryKinds": [
+    "humid",
+    "dust",
+    "deo",
+    "combo",
+    "set",
+    "pfilter"
+  ],
   "series": [
-    { "re": "^F-VX(H|G|GB)|^F-VX\\d|^F-VE", "key": "old", "name": "F-VXH・F-VXG系ほか（旧モデル）" },
-    { "re": "^F-VX[A-Z]{1,2}(70|80S|90)$|^F-VC70X", "key": "v70", "name": "F-VX◯70・90" },
-    { "re": "^F-VX[A-Z]5[05]$|^F-VC5[05]X", "key": "v55", "name": "F-VX◯55" },
-    { "re": "^F-PX", "key": "px", "name": "F-PX（空気清浄機）" }
+    {
+      "re": "^F-VX70D$",
+      "key": "vx70d",
+      "name": "F-VX70D"
+    },
+    {
+      "re": "^F-VX(H|G|GB|F|E|D|C|B)\\d|^F-VX\\d|^F-VE|^F-VDC|^F-VR|^F-VX[A-Z]{1,2}35",
+      "key": "old",
+      "name": "F-VXH・F-VXG・F-VXF系ほか"
+    },
+    {
+      "re": "^F-VX[A-Z]{1,2}(70|80S|90)$|^F-VC70X",
+      "key": "v70",
+      "name": "F-VX◯70・90"
+    },
+    {
+      "re": "^F-VX[A-Z]5[05]$|^F-VC5[05]X",
+      "key": "v55",
+      "name": "F-VX◯55"
+    },
+    {
+      "re": "^F-VX[A-Z]40$",
+      "key": "v40",
+      "name": "F-VX◯40"
+    },
+    {
+      "re": "^F-VK",
+      "key": "vk",
+      "name": "F-VK◯20"
+    },
+    {
+      "re": "^F-PX",
+      "key": "px",
+      "name": "F-PX（空気清浄機）"
+    },
+    {
+      "re": "^F-PD|^F-PJD",
+      "key": "pd",
+      "name": "F-PD・F-PJD（空気清浄機）"
+    },
+    {
+      "re": "^F-P",
+      "key": "pother",
+      "name": "F-PS・F-PSAほか（空気清浄機）"
+    }
   ],
   "parts": [
-    { "id": "F-ZXJV90", "name": "加湿フィルター", "kind": "humid", "pack": 1, "price": 5170,
-      "life": { "unit": "year", "value": 10, "label": "約10年（約120か月）" },
+    {
+      "id": "F-ZXJV90",
+      "name": "加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年（約120か月）"
+      },
       "lifeNote": "1日8時間運転の場合の目安。",
-      "models": ["F-VXW90","F-VXW70","F-VXV90","F-VXV70","F-VC70XV","F-VXU90","F-VXU70","F-VC70XU","F-VXT90","F-VXT70","F-VC70XT","F-VXS90","F-VXS70","F-VC70XS","F-VXR90","F-VXR70","F-VC70XR","F-VXP90","F-VXP70","F-VC70XP","F-VXM90","F-VXM70","F-VC70XM","F-VXL90","F-VXL70","F-VC70XL","F-VXK90","F-VXK80S","F-VXK70","F-VC70XK","F-VXJ90","F-VXJ70","F-VC70XJ"] },
-    { "id": "FE-ZGV08", "name": "加湿フィルター", "kind": "humid", "pack": 1, "price": 5170,
-      "life": { "unit": "year", "value": 10, "label": "約10年（約120か月）" },
+      "models": [
+        "F-VXW90",
+        "F-VXW70",
+        "F-VXV90",
+        "F-VXV70",
+        "F-VC70XV",
+        "F-VXU90",
+        "F-VXU70",
+        "F-VC70XU",
+        "F-VXT90",
+        "F-VXT70",
+        "F-VC70XT",
+        "F-VXS90",
+        "F-VXS70",
+        "F-VC70XS",
+        "F-VXR90",
+        "F-VXR70",
+        "F-VC70XR",
+        "F-VXP90",
+        "F-VXP70",
+        "F-VC70XP",
+        "F-VXM90",
+        "F-VXM70",
+        "F-VC70XM",
+        "F-VXL90",
+        "F-VXL70",
+        "F-VC70XL",
+        "F-VXK90",
+        "F-VXK80S",
+        "F-VXK70",
+        "F-VC70XK",
+        "F-VXJ90",
+        "F-VXJ70",
+        "F-VC70XJ",
+        "F-VR701",
+        "F-VR901"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXJV90.html",
+          "パナソニック公式 消耗品・別売品 F-ZXJV90"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "FE-ZGV08",
+      "name": "加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年（約120か月）"
+      },
       "lifeNote": "1日8時間運転の場合の目安。",
-      "models": ["F-VXW55","F-VXV55","F-VC55XV","F-VXU55","F-VC55XU","F-VXT55","F-VC55XT","F-VXS55","F-VC55XS","F-VXR55","F-VC55XR","F-VXP55","F-VC55XP","F-VXM55","F-VC55XM","F-VXL55","F-VC55XL","F-VXK55","F-VC55XK","F-VXJ50","F-VC50XJ","F-VXH80","F-VXH70","F-VXH50","F-VXH70B2","F-VXH50B2","F-VX40A1","F-VXG80","F-VXG70","F-VXG50","F-VX70E8","F-VX50E8","F-VXGB70","F-VXGB50","F-VX40H2","F-VE40XJ"] },
-    { "id": "F-ZXTP90", "name": "集じんフィルター", "kind": "dust", "pack": 1, "price": 7700,
-      "life": { "unit": "year", "value": 10, "label": "約10年" },
+      "models": [
+        "F-VXW55",
+        "F-VXV55",
+        "F-VC55XV",
+        "F-VXU55",
+        "F-VC55XU",
+        "F-VXT55",
+        "F-VC55XT",
+        "F-VXS55",
+        "F-VC55XS",
+        "F-VXR55",
+        "F-VC55XR",
+        "F-VXP55",
+        "F-VC55XP",
+        "F-VXM55",
+        "F-VC55XM",
+        "F-VXL55",
+        "F-VC55XL",
+        "F-VXK55",
+        "F-VC55XK",
+        "F-VXJ50",
+        "F-VC50XJ",
+        "F-VXH80",
+        "F-VXH70",
+        "F-VXH50",
+        "F-VXH70B2",
+        "F-VXH50B2",
+        "F-VX40A1",
+        "F-VXG80",
+        "F-VXG70",
+        "F-VXG50",
+        "F-VX70E8",
+        "F-VX50E8",
+        "F-VXGB70",
+        "F-VXGB50",
+        "F-VX40H2",
+        "F-VE40XJ"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/FE-ZGV08.html",
+          "パナソニック公式 消耗品・別売品 FE-ZGV08"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXTP90",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 7700,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年"
+      },
       "lifeNote": "交換のめやすは（一社）日本電機工業会（JEM1467）による。使用状況によっては早まることがあります。",
-      "models": ["F-VXW90","F-VXW70","F-VXV90","F-VXV70","F-VC70XV","F-VXU90","F-VXU70","F-VC70XU","F-VXT90","F-VXT70","F-VC70XT"] },
-    { "id": "F-ZXLD90", "name": "脱臭フィルター", "kind": "deo", "pack": 1, "price": 4950,
-      "life": { "unit": "year", "value": 10, "label": "約10年" },
+      "models": [
+        "F-VXW90",
+        "F-VXW70",
+        "F-VXV90",
+        "F-VXV70",
+        "F-VC70XV",
+        "F-VXU90",
+        "F-VXU70",
+        "F-VC70XU",
+        "F-VXT90",
+        "F-VXT70",
+        "F-VC70XT"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXTP90.html",
+          "パナソニック公式 消耗品・別売品 F-ZXTP90"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXLD90",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 4950,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年"
+      },
       "lifeNote": "ニオイが取れにくくなったときは、めやす以内でも交換します。",
-      "models": ["F-VXW90","F-VXW70","F-VXV90","F-VXV70","F-VC70XV","F-VXU90","F-VXU70","F-VC70XU","F-VXT90","F-VXT70","F-VC70XT"] },
-    { "id": "F-ZXVP55", "name": "集じんフィルター", "kind": "dust", "pack": 1, "price": 8580,
-      "life": { "unit": "year", "value": 10, "label": "約10年" },
+      "models": [
+        "F-VXW90",
+        "F-VXW70",
+        "F-VXV90",
+        "F-VXV70",
+        "F-VC70XV",
+        "F-VXU90",
+        "F-VXU70",
+        "F-VC70XU",
+        "F-VXT90",
+        "F-VXT70",
+        "F-VC70XT",
+        "F-VC70XL",
+        "F-VC70XM",
+        "F-VC70XP",
+        "F-VC70XR",
+        "F-VC70XS",
+        "F-VR701",
+        "F-VR901",
+        "F-VXL70",
+        "F-VXL90",
+        "F-VXM70",
+        "F-VXM90",
+        "F-VXP70",
+        "F-VXP90",
+        "F-VXR70",
+        "F-VXR90",
+        "F-VXS70",
+        "F-VXS90"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXLD90.html",
+          "パナソニック公式 消耗品・別売品 F-ZXLD90"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXVP55",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 8580,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年"
+      },
       "lifeNote": "交換のめやすは（一社）日本電機工業会（JEM1467）による。使用状況によっては早まることがあります。",
-      "models": ["F-VXW55","F-VXV55","F-VC55XV","F-VXU55","F-VC55XU","F-VXT55","F-VC55XT","F-VXS55","F-VC55XS","F-VXR55","F-VC55XR","F-VXP55","F-VC55XP","F-VXM55","F-VC55XM","F-VXL55","F-VC55XL","F-VXK55","F-VC55XK","F-VXJ50","F-VC50XJ"] },
-    { "id": "F-ZXFD45", "name": "脱臭フィルター", "kind": "deo", "pack": 1, "price": 4620,
-      "life": { "unit": "year", "value": 10, "label": "約10年" },
+      "models": [
+        "F-VXW55",
+        "F-VXV55",
+        "F-VC55XV",
+        "F-VXU55",
+        "F-VC55XU",
+        "F-VXT55",
+        "F-VC55XT",
+        "F-VXS55",
+        "F-VC55XS",
+        "F-VXR55",
+        "F-VC55XR",
+        "F-VXP55",
+        "F-VC55XP",
+        "F-VXM55",
+        "F-VC55XM",
+        "F-VXL55",
+        "F-VC55XL",
+        "F-VXK55",
+        "F-VC55XK",
+        "F-VXJ50",
+        "F-VC50XJ"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXVP55.html",
+          "パナソニック公式 消耗品・別売品 F-ZXVP55"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXFD45",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 4620,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年"
+      },
       "lifeNote": "ニオイが取れにくくなったときは、めやす以内でも交換します。",
-      "models": ["F-VXW55","F-VXV55","F-VC55XV","F-VXU55","F-VC55XU","F-VXT55","F-VC55XT","F-VXS55","F-VC55XS","F-VXR55","F-VC55XR","F-VXP55","F-VC55XP","F-VXM55","F-VC55XM","F-VXL55","F-VC55XL","F-VXK55","F-VC55XK","F-VXJ50","F-VC50XJ"] },
-    { "id": "F-ZXUP60", "name": "集じんフィルター", "kind": "dust", "pack": 1, "price": 7260,
-      "life": { "unit": "year", "value": 10, "label": "約10年" },
+      "models": [
+        "F-VXW55",
+        "F-VXV55",
+        "F-VC55XV",
+        "F-VXU55",
+        "F-VC55XU",
+        "F-VXT55",
+        "F-VC55XT",
+        "F-VXS55",
+        "F-VC55XS",
+        "F-VXR55",
+        "F-VC55XR",
+        "F-VXP55",
+        "F-VC55XP",
+        "F-VXM55",
+        "F-VC55XM",
+        "F-VXL55",
+        "F-VC55XL",
+        "F-VXK55",
+        "F-VC55XK",
+        "F-VXJ50",
+        "F-VC50XJ",
+        "F-PXH55",
+        "F-PXJ55",
+        "F-PXK55",
+        "F-PXL55",
+        "F-PXM55",
+        "F-PXP55",
+        "F-PXR55",
+        "F-PXS55",
+        "F-PXT55",
+        "F-VX40H2",
+        "F-VX45E7",
+        "F-VX50E8",
+        "F-VXF45",
+        "F-VXG50",
+        "F-VXGB50",
+        "F-VXH50",
+        "F-VXH50B2"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXFD45.html",
+          "パナソニック公式 消耗品・別売品 F-ZXFD45"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXUP60",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 7260,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年"
+      },
       "lifeNote": "交換のめやすは（一社）日本電機工業会（JEM1467）による。",
-      "models": ["F-PX60C","F-PXY60","F-PXW60","F-PXV60","F-PXU60"] },
-    { "id": "F-ZXUD60", "name": "脱臭フィルター", "kind": "deo", "pack": 1, "price": 4840,
-      "life": { "unit": "year", "value": 10, "label": "約10年" },
+      "models": [
+        "F-PX60C",
+        "F-PXY60",
+        "F-PXW60",
+        "F-PXV60",
+        "F-PXU60"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXUP60.html",
+          "パナソニック公式 消耗品・別売品 F-ZXUP60"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXUD60",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 4840,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年"
+      },
       "lifeNote": "ニオイが取れにくくなったときは、めやす以内でも交換します。",
-      "models": ["F-PX60C","F-PXY60","F-PXW60","F-PXV60","F-PXU60"] },
-    { "id": "F-ZXP70C", "name": "集じんフィルター", "kind": "dust", "pack": 2, "packLabel": "2枚セット", "price": 7480,
-      "life": { "unit": "year", "value": 3.5, "label": "約3.5年" },
+      "models": [
+        "F-PX60C",
+        "F-PXY60",
+        "F-PXW60",
+        "F-PXV60",
+        "F-PXU60"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXUD60.html",
+          "パナソニック公式 消耗品・別売品 F-ZXUD60"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZXP70C",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 2,
+      "packLabel": "2枚セット",
+      "price": 7480,
+      "life": {
+        "unit": "year",
+        "value": 3.5,
+        "label": "約3.5年"
+      },
       "lifeNote": "交換のめやすは（一社）日本電機工業会（JEM1467）による。",
-      "models": ["F-PX70C"] }
-  ]
+      "models": [
+        "F-PX70C"
+      ],
+      "sources": [
+        [
+          "https://panasonic.jp/content/dam/panasonic/jp/ja/catalog/pdf/air_cleaner.pdf",
+          "パナソニック 空気清浄機 総合カタログ 2025-26（PDF）"
+        ],
+        [
+          "https://panasonic.jp/consumables/products/F-ZXP70C.html",
+          "パナソニック公式 消耗品・別売品 F-ZXP70C"
+        ]
+      ],
+      "listNote": "パナソニック総合カタログと公式の消耗品・別売品サイトの適用機種表"
+    },
+    {
+      "id": "F-ZHV70D",
+      "name": "加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX70D"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZHV70D.html"
+    },
+    {
+      "id": "F-ZXP55D",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PX55D"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXP55D.html"
+    },
+    {
+      "id": "F-ZHP70D",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 7480,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX70D"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZHP70D.html"
+    },
+    {
+      "id": "F-ZXLV50",
+      "name": "加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VE40XL",
+        "F-VX501"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXLV50.html"
+    },
+    {
+      "id": "F-ZXLD50",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 4620,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX501"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXLD50.html"
+    },
+    {
+      "id": "F-ZXLL40",
+      "name": "集じん・脱臭一体型フィルター",
+      "kind": "combo",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VE40XL"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXLL40.html"
+    },
+    {
+      "id": "F-ZXLP50",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX501"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXLP50.html"
+    },
+    {
+      "id": "F-ZXLP90",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 7700,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VC70XL",
+        "F-VC70XM",
+        "F-VC70XP",
+        "F-VC70XR",
+        "F-VC70XS",
+        "F-VR701",
+        "F-VR901",
+        "F-VXL70",
+        "F-VXL90",
+        "F-VXM70",
+        "F-VXM90",
+        "F-VXP70",
+        "F-VXP90",
+        "F-VXR70",
+        "F-VXR90",
+        "F-VXS70",
+        "F-VXS90"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXLP90.html"
+    },
+    {
+      "id": "F-ZXKV40",
+      "name": "加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VR401",
+        "F-VX40H3",
+        "F-VXK40",
+        "F-VXL40",
+        "F-VXM40",
+        "F-VXP40",
+        "F-VXR40",
+        "F-VXS40",
+        "F-VXT40",
+        "F-VXU40"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXKV40.html"
+    },
+    {
+      "id": "F-ZXJL40",
+      "name": "集じん・脱臭一体型フィルター",
+      "kind": "combo",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VE40XJ",
+        "F-VR401",
+        "F-VX40H3",
+        "F-VXK40",
+        "F-VXL40",
+        "F-VXM40",
+        "F-VXP40",
+        "F-VXR40",
+        "F-VXS40",
+        "F-VXT40",
+        "F-VXU40"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXJL40.html"
+    },
+    {
+      "id": "F-ZKJP20",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 2640,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VKJ20",
+        "F-VKK20",
+        "F-VKL20"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZKJP20.html"
+    },
+    {
+      "id": "F-ZKJS20",
+      "name": "集じん・脱臭フィルターセット",
+      "kind": "set",
+      "pack": 1,
+      "price": 4070,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VKJ20",
+        "F-VKK20",
+        "F-VKL20"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZKJS20.html"
+    },
+    {
+      "id": "F-ZKJD20",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 1430,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VKJ20",
+        "F-VKK20",
+        "F-VKL20"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZKJD20.html"
+    },
+    {
+      "id": "F-ZXJP50",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VC50XJ",
+        "F-VC55XK",
+        "F-VC55XL",
+        "F-VC55XM",
+        "F-VC55XP",
+        "F-VC55XR",
+        "F-VC55XS",
+        "F-VC55XT",
+        "F-VC55XU",
+        "F-VXJ50",
+        "F-VXK55",
+        "F-VXL55",
+        "F-VXM55",
+        "F-VXP55",
+        "F-VXR55",
+        "F-VXS55",
+        "F-VXT55",
+        "F-VXU55"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXJP50.html"
+    },
+    {
+      "id": "F-ZXJP90",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 7700,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VC70XJ",
+        "F-VC70XK",
+        "F-VXJ70",
+        "F-VXJ90",
+        "F-VXK70",
+        "F-VXK80S",
+        "F-VXK90"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXJP90.html"
+    },
+    {
+      "id": "F-ZDJS30",
+      "name": "集じん・脱臭フィルターセット",
+      "kind": "set",
+      "pack": 1,
+      "price": 4620,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PDJ30",
+        "F-PDK30",
+        "F-PDL30",
+        "F-PDM30",
+        "F-PDP30",
+        "F-PDR30"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZDJS30.html"
+    },
+    {
+      "id": "F-ZDJD30",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 1760,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PDJ30",
+        "F-PDK30",
+        "F-PDL30",
+        "F-PDM30",
+        "F-PDP30",
+        "F-PDR30"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZDJD30.html"
+    },
+    {
+      "id": "F-ZDJP30",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 2860,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PDJ30",
+        "F-PDK30",
+        "F-PDL30",
+        "F-PDM30",
+        "F-PDP30",
+        "F-PDR30"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZDJP30.html"
+    },
+    {
+      "id": "F-ZXHS35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 7150,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PD35Y1",
+        "F-PDF35",
+        "F-PDG35",
+        "F-PDH35",
+        "F-PJD35",
+        "F-PXF35",
+        "F-PXG35",
+        "F-PXH35",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35",
+        "F-VXH35",
+        "F-VXH35B2",
+        "F-VXJ35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXHS35.html",
+      "replaces": [
+        "F-ZXFS35"
+      ]
+    },
+    {
+      "id": "F-ZXHP35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4400,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PD35Y1",
+        "F-PDF35",
+        "F-PDG35",
+        "F-PDH35",
+        "F-PJD35",
+        "F-PXF35",
+        "F-PXG35",
+        "F-PXH35",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35",
+        "F-VXH35",
+        "F-VXH35B2",
+        "F-VXJ35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXHP35.html",
+      "replaces": [
+        "F-ZXFP35",
+        "F-ZJDP35"
+      ]
+    },
+    {
+      "id": "F-ZXHD35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 2750,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PD35Y1",
+        "F-PDF35",
+        "F-PDG35",
+        "F-PDH35",
+        "F-PJD35",
+        "F-PXF35",
+        "F-PXG35",
+        "F-PXH35",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35",
+        "F-VXH35",
+        "F-VXH35B2",
+        "F-VXJ35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXHD35.html",
+      "replaces": [
+        "F-ZXFD35",
+        "F-ZJDD35"
+      ]
+    },
+    {
+      "id": "F-ZXFS35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 7150,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PD35Y1",
+        "F-PDF35",
+        "F-PDG35",
+        "F-PDH35",
+        "F-PJD35",
+        "F-PXF35",
+        "F-PXG35",
+        "F-PXH35",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXFS35.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXHS35",
+      "newer": "F-ZXHS35"
+    },
+    {
+      "id": "F-ZXFP35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4400,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PD35Y1",
+        "F-PDF35",
+        "F-PDG35",
+        "F-PDH35",
+        "F-PJD35",
+        "F-PXF35",
+        "F-PXG35",
+        "F-PXH35",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35",
+        "F-VXH35",
+        "F-VXH35B2",
+        "F-VXJ35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXFP35.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXHP35",
+      "replaces": [
+        "F-ZJDP35"
+      ],
+      "newer": "F-ZXHP35"
+    },
+    {
+      "id": "F-ZJDP35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4400,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PJD35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZJDP35.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXHP35",
+      "newer": "F-ZXHP35"
+    },
+    {
+      "id": "F-ZXFD35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 2750,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PD35Y1",
+        "F-PDF35",
+        "F-PDG35",
+        "F-PDH35",
+        "F-PJD35",
+        "F-PXF35",
+        "F-PXG35",
+        "F-PXH35",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35",
+        "F-VXH35",
+        "F-VXH35B2",
+        "F-VXJ35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXFD35.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXHD35",
+      "replaces": [
+        "F-ZJDD35"
+      ],
+      "newer": "F-ZXHD35"
+    },
+    {
+      "id": "F-ZJDD35",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 2750,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PJD35"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZJDD35.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXHD35",
+      "newer": "F-ZXHD35"
+    },
+    {
+      "id": "F-ZXGD50",
+      "name": "脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 4950,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-P548E4",
+        "F-P548E5",
+        "F-P548E6",
+        "F-PDC50",
+        "F-PXC50",
+        "F-PXD50",
+        "F-PXE50",
+        "F-PXG50",
+        "F-VXD50"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXGD50.html",
+      "replaces": [
+        "F-ZXCD50"
+      ]
+    },
+    {
+      "id": "F-ZXGP50",
+      "name": "集じんフィルター",
+      "kind": "dust",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PXH55",
+        "F-PXJ55",
+        "F-PXK55",
+        "F-PXL55",
+        "F-PXM55",
+        "F-PXP55",
+        "F-PXR55",
+        "F-PXS55",
+        "F-PXT55",
+        "F-VX40H2",
+        "F-VX50E8",
+        "F-VXG50",
+        "F-VXGB50",
+        "F-VXH50",
+        "F-VXH50B2"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXGP50.html"
+    },
+    {
+      "id": "F-ZXGP80",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 7700,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX70E8",
+        "F-VXG70",
+        "F-VXG80",
+        "F-VXGB70",
+        "F-VXH70",
+        "F-VXH70B2",
+        "F-VXH80"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXGP80.html"
+    },
+    {
+      "id": "F-ZXFD70",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4950,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VC70XJ",
+        "F-VC70XK",
+        "F-VX70E8",
+        "F-VXE60",
+        "F-VXE65",
+        "F-VXF65",
+        "F-VXF70",
+        "F-VXG70",
+        "F-VXG80",
+        "F-VXGB70",
+        "F-VXH70",
+        "F-VXH70B2",
+        "F-VXH80",
+        "F-VXJ70",
+        "F-VXJ90",
+        "F-VXK70",
+        "F-VXK80S",
+        "F-VXK90"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXFD70.html",
+      "replaces": [
+        "F-ZXED65"
+      ]
+    },
+    {
+      "id": "F-ZXFP45",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX45E7",
+        "F-VXF45"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXFP45.html"
+    },
+    {
+      "id": "F-ZXFP70",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 7700,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VXE60",
+        "F-VXE65",
+        "F-VXF65",
+        "F-VXF70"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXFP70.html",
+      "replaces": [
+        "F-ZXEP65"
+      ]
+    },
+    {
+      "id": "FE-ZEV06",
+      "name": "加湿機交換フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VX45E7",
+        "F-VXE60",
+        "F-VXE65",
+        "F-VXF45",
+        "F-VXF65",
+        "F-VXF70"
+      ],
+      "source": "https://panasonic.jp/consumables/products/FE-ZEV06.html"
+    },
+    {
+      "id": "FE-ZDE05",
+      "name": "交換用加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 5170,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年（約120か月）"
+      },
+      "lifeNote": "1日8時間運転した場合の目安（パナソニック公式資料の記載）。",
+      "models": [
+        "F-VXD40",
+        "F-VXD50",
+        "F-VXE40",
+        "F-VXF35",
+        "F-VXG35",
+        "F-VXGB35",
+        "F-VXH35",
+        "F-VXH35B2",
+        "F-VXJ35"
+      ],
+      "shared": true
+    },
+    {
+      "id": "F-ZXDD40",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4620,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VXD40",
+        "F-VXE40"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXDD40.html"
+    },
+    {
+      "id": "F-ZXDP40",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VXD40",
+        "F-VXE40"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXDP40.html"
+    },
+    {
+      "id": "F-ZXCP50",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 6600,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-P548E4",
+        "F-P548E5",
+        "F-P548E6",
+        "F-PDC50",
+        "F-PXC50",
+        "F-PXD50",
+        "F-PXE50",
+        "F-PXG50",
+        "F-VXD50"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXCP50.html"
+    },
+    {
+      "id": "F-ZDAP16",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4400,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PDA16",
+        "F-VDC30",
+        "F-VX30E4",
+        "F-VXB30",
+        "F-VXC30"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZDAP16.html",
+      "stockNote": "生産終了（パナソニック公式）"
+    },
+    {
+      "id": "F-ZDAS16",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 6050,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PDA16",
+        "F-VDC30",
+        "F-VX30E4",
+        "F-VXB30",
+        "F-VXC30"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZDAS16.html"
+    },
+    {
+      "id": "F-ZUBD60",
+      "name": "空気清浄機フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4694,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PS28E2",
+        "F-PSA26",
+        "F-PUB60",
+        "F-PX55E3",
+        "F-PXA28",
+        "F-PXB55"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZUBD60.html",
+      "stockNote": "生産終了（パナソニック公式）"
+    },
+    {
+      "id": "F-ZXBD40",
+      "name": "空気清浄機フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4180,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PS16E2",
+        "F-PSA16",
+        "F-PXA16",
+        "F-PXB40"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXBD40.html",
+      "stockNote": "生産終了（パナソニック公式）"
+    },
+    {
+      "id": "F-ZXAD16",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 3630,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-PS16E2",
+        "F-PSA16",
+        "F-PXA16"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXAD16.html",
+      "stockNote": "生産終了（パナソニック公式）"
+    },
+    {
+      "id": "F-Z30ZD",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 3300,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-P26SZ"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-Z30ZD.html"
+    },
+    {
+      "id": "F-ZZW56",
+      "name": "空気清浄機専用交換用脱臭フィルター",
+      "kind": "deo",
+      "pack": 1,
+      "price": 4400,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-P06S1"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZZW56.html",
+      "stockNote": "生産終了（パナソニック公式）"
+    },
+    {
+      "id": "F-ZXCD50",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4950,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-P548E4",
+        "F-P548E5",
+        "F-P548E6",
+        "F-PDC50",
+        "F-PXC50",
+        "F-PXD50",
+        "F-PXE50",
+        "F-PXG50",
+        "F-VXD50"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXCD50.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXGD50",
+      "newer": "F-ZXGD50"
+    },
+    {
+      "id": "F-ZXED65",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 4950,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VXE60",
+        "F-VXE65",
+        "F-VXG70",
+        "F-VXG80"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXED65.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXFD70",
+      "newer": "F-ZXFD70"
+    },
+    {
+      "id": "F-ZXEP65",
+      "name": "空気清浄機交換フィルター",
+      "kind": "pfilter",
+      "pack": 1,
+      "price": 7700,
+      "life": null,
+      "lifeNote": "パナソニック公式の消耗品・別売品ページには交換のめやすの記載がありません。取扱説明書で確認してください。",
+      "models": [
+        "F-VXE60",
+        "F-VXE65"
+      ],
+      "source": "https://panasonic.jp/consumables/products/F-ZXEP65.html",
+      "stockNote": "生産終了（パナソニック公式）。最新品番は F-ZXFP70",
+      "newer": "F-ZXFP70"
+    },
+    {
+      "id": "FE-ZBE05",
+      "name": "交換用加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 2420,
+      "life": {
+        "unit": "season",
+        "value": 4,
+        "label": "約4シーズン（約24か月）"
+      },
+      "lifeNote": "1日8時間運転した場合の目安（パナソニック公式資料の記載）。",
+      "models": [
+        "F-VDC30",
+        "F-VX30E4",
+        "F-VXB30",
+        "F-VXC30"
+      ],
+      "shared": true
+    },
+    {
+      "id": "FE-ZHG10",
+      "name": "交換用加湿フィルター",
+      "kind": "humid",
+      "pack": 1,
+      "price": 3850,
+      "life": {
+        "unit": "year",
+        "value": 10,
+        "label": "約10年（約120か月）"
+      },
+      "lifeNote": "1日8時間運転した場合の目安（パナソニック公式資料の記載）。",
+      "models": [
+        "F-VKJ20",
+        "F-VKK20"
+      ],
+      "shared": true
+    }
+  ],
+  "guideNotesLifeOnly": true
 }
