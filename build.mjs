@@ -120,6 +120,18 @@ for (const [k, v] of Object.entries(cfg.amazonTags || {})) {
 const MODEL_DS = {};
 for (const d of datasets) for (const m of d.modelList) (MODEL_DS[m.id] ||= []).push(d);
 const allParts = datasets.flatMap(d => d.parts.filter(p => !p.shared).map(p => ({ ...p, ds: d })));
+// 楽天市場の純正品リンク（data-src/rakuten.json）。Amazonで直リンクになっていない部品だけに出す。価格・画像は出さない
+const RAKUTEN = JSON.parse(fs.readFileSync(new URL('./data-src/rakuten.json', import.meta.url), 'utf8'));
+const rakutenShops = (makerId, p) => {
+  const e = RAKUTEN.items[makerId + '|' + p.id];
+  if (!e || e.status !== 'match') return [];
+  return (e.shops || []).filter(s => typeof s.aff === 'string' && /^https:\/\/hb\.afl\.rakuten\.co\.jp\/ichiba\/[0-9a-f.]+\/\?pc=/.test(s.aff) && decodeURIComponent(s.aff.match(/[?&]pc=([^&]+)/)[1]) === s.url);
+};
+const rakutenHtml = (makerId, p) => {
+  const shops = rakutenShops(makerId, p);
+  if (!shops.length) return '';
+  return `<p class="rk-links">楽天市場で見る：${shops.map(s => `<a class="rk-link" href="${esc(s.aff)}" rel="nofollow sponsored noopener" target="_blank" data-network="rakuten" data-item="${esc(p.id)}">${esc(s.shop)}</a>`).join('<span class="sep">・</span>')}</p>`;
+};
 // 取扱説明書に書かれていること（data-src/part-notes.json）
 const PART_NOTES = JSON.parse(fs.readFileSync(new URL('./data-src/part-notes.json', import.meta.url), 'utf8'));
 function partNotesHtml(p) {
@@ -294,7 +306,7 @@ ${aside ? sidebar(ds) : ''}
 <footer class="site-foot">
   <div class="wrap">
     <p class="foot-links"><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー・免責事項</a><a href="/contact/">お問い合わせ</a><a href="/parts/">部品番号一覧</a><a href="/guide/find-model-number/">型番の確認方法</a><a href="/guide/">ガイド一覧</a><a href="/compare/">部品の比較</a></p>
-    <p class="foot-note">Amazonのアソシエイトとして、${esc(cfg.siteName)}は適格販売により収入を得ています。価格はメーカー直販サイトまたはメーカーカタログの掲載価格（税込）で、確認日時点のものです。購入前に販売ページで適用機種を必ずご確認ください。</p>
+    <p class="foot-note">Amazonのアソシエイトとして、${esc(cfg.siteName)}は適格販売により収入を得ています。楽天アフィリエイトにも参加しています。価格はメーカー直販サイトまたはメーカーカタログの掲載価格（税込）で、確認日時点のものです。購入前に販売ページで適用機種を必ずご確認ください。</p>
     <p class="copy">&copy; ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
   </div>
 </footer>
@@ -480,6 +492,8 @@ ${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` :
   ${p.noAmazon ? `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>` : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
   ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
+  ${(p.asin || ASINS[p.id]) && !p.noAmazon ? '' : rakutenHtml(maker.id, p)}
+  ${!p.noAmazon || rakutenShops(maker.id, p).length ? '<p class="aff-note">当サイトはAmazonアソシエイト・楽天アフィリエイトに参加しています。リンク先での購入で紹介料を受け取ることがあります。</p>' : ''}
 </div>${amzThumb(maker.name, p) ? '</div><script src="/assets/amz-img.js" defer></script>' : ''}
 
 ${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]) => `<a href="${compareUrl(a, b)}">${a} と ${b} の違い</a>`).join('、')}</p>` : ''}
@@ -1135,6 +1149,7 @@ function staticPages() {
 <p>当サイトでは、サイトの改善のためにアクセス解析ツールを使用する場合があります。これらのツールはCookie等を使用してトラフィックデータを収集しますが、個人を特定する情報は含みません。Cookieはブラウザの設定で無効にできます。</p>
 ${cfg.ga4Id ? '<p>現在、Google LLC の「Google アナリティクス」を使用しています。閲覧したページ、外部の販売サイトへのリンクを押したこと、ブラウザの種類などの情報が Google に送信されます。データの取り扱いは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener" target="_blank">Google のポリシー</a>をご覧ください。</p>' : ''}${cfg.vercelAnalytics ? '<p>現在、Vercel Inc. の「Vercel Web Analytics」を使用しています。閲覧したページや参照元などが、個人を特定しない形で集計されます。</p>' : ''}
 <p>Amazonアソシエイト・プログラムでは、リンク経由の購入を計測するためにAmazonがCookieを使用します。</p>
+<p>当サイトは楽天アフィリエイトにも参加しています。楽天市場へのリンク経由の購入を計測するために、楽天がCookieを使用します。</p>
 <h2 class="h2">免責事項</h2>
 <p>掲載している適用機種・価格・交換のめやすは、確認日時点のメーカー公表情報にもとづきますが、正確性を保証するものではありません。部品の購入前に、販売ページおよび取扱説明書で適用機種を必ずご確認ください。当サイトの情報を利用したことによる損害について、当サイトは責任を負いかねます。</p>
 <h2 class="h2">著作権</h2>
