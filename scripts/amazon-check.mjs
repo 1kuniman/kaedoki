@@ -58,7 +58,8 @@ if (mode === 'search' || mode === 'recheck') {
       const items = await searchItems(`${maker} ${p.id}`, cfg.amazonTag, RES, 10);
       const rows = items.map(it => {
         const t = titleOf(it), b = brandOf(it), o = own(p.id, t), c = COMPAT.test(t), bad = BAD.test(t);
-        const br = (BRAND[maker] || /$^/).test(t + ' ' + b) || /純正/.test(t);
+        // ブランド欄（byLineInfo.brand）がメーカーのものだけを純正とみなす（2026-12-16：互換品メーカーが商品名にメーカー名を入れているため、商品名では判定しない）
+        const br = (BRAND[maker] || /$^/).test(b);
         return { asin: it.asin, t, b, o, c, bad, gen: o && !c && !bad && br, ok: o && !c };
       });
       const pick = rows.find(r => r.gen && /純正/.test(r.t)) || rows.find(r => r.gen);
@@ -73,7 +74,7 @@ if (mode === 'search' || mode === 'recheck') {
       if (/token/.test(e.message)) { console.error(e.message); break; }
     }
   }
-  fs.writeFileSync('amazon-decisions.json', JSON.stringify({ mode, checkedAt: today, rule: 'scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）', results }, null, 1) + '\n');
+  fs.writeFileSync('amazon-decisions.json', JSON.stringify({ mode, checkedAt: today, rule: 'scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件。ASINはAmazonのブランド欄がメーカーのものに限る）', results }, null, 1) + '\n');
   fs.writeFileSync('amazon-review.md', md);
   console.log(`対象 ${targets.length} 件：asin ${count.asin}・search ${count.search}・なし ${count.none}・失敗 ${count.error}`);
 } else if (mode === 'verify') {

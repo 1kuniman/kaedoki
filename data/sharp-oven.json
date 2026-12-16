@@ -116,6 +116,7 @@
    "name": "つゆ受け",
    "kind": "tsuyu",
    "pack": 1,
+   "amazonQuery": "3501110041",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -132,6 +133,7 @@
    "kind": "plate",
    "pack": 1,
    "typeLabel": "ガラス製",
+   "asin": "B00H4P7VBA",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -438,6 +440,7 @@
    "kind": "plate",
    "pack": 1,
    "typeLabel": "セラミック製",
+   "asin": "B00TV78KNM",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -610,6 +613,7 @@
    "name": "回転網",
    "kind": "plate",
    "pack": 1,
+   "asin": "B019ERK612",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -624,6 +628,7 @@
    "name": "丸皿",
    "kind": "plate",
    "pack": 1,
+   "asin": "B00TV7TOS2",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -640,6 +645,7 @@
    "name": "丸皿",
    "kind": "plate",
    "pack": 1,
+   "amazonQuery": "3502930216",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -681,6 +687,7 @@
    "name": "丸皿",
    "kind": "plate",
    "pack": 1,
+   "amazonQuery": "3502930219",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1102,6 +1109,7 @@
    "kind": "wtank",
    "pack": 1,
    "typeLabel": "ホワイト系",
+   "asin": "B01MT1DP32",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1138,6 +1146,7 @@
    "name": "水タンク",
    "kind": "wtank",
    "pack": 1,
+   "asin": "B07FJ6YZFJ",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1162,6 +1171,7 @@
    "kind": "wtank",
    "pack": 1,
    "typeLabel": "ブラック系",
+   "asin": "B07F6Y4NSW",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1248,6 +1258,7 @@
    "name": "スチームカップ",
    "kind": "steamcup",
    "pack": 1,
+   "asin": "B0183L8YE6",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1350,6 +1361,7 @@
    "name": "スチームカップ",
    "kind": "steamcup",
    "pack": 1,
+   "amazonQuery": "3504280068",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1390,6 +1402,7 @@
    "name": "スチームカップ",
    "kind": "steamcup",
    "pack": 1,
+   "amazonQuery": "3504280070",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1416,6 +1429,7 @@
    "kind": "rack",
    "pack": 1,
    "typeLabel": "金属製",
+   "asin": "B07F6WFD91",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [

@@ -1,64 +1,44 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-12時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
- "2183040005": {
+ "2181100145": {
   "unchecked": true
  },
- "2183120029": {
+ "2181120050": {
   "unchecked": true
  },
- "2183120024": {
+ "2181120051": {
   "unchecked": true
  },
- "2182920008": {
+ "2181120052": {
   "unchecked": true
  },
- "2183040001": {
+ "2181370005": {
   "unchecked": true
  },
- "2183040002": {
+ "2181370006": {
   "unchecked": true
  },
- "2183120011": {
+ "2181740028": {
   "unchecked": true
  },
- "2183120012": {
+ "2182140043": {
   "unchecked": true
  },
- "2182920001": {
-  "unchecked": true
- },
- "2183370007": {
-  "unchecked": true
- },
- "2183100006": {
-  "unchecked": true
- },
- "2183100008": {
+ "2182300007": {
   "unchecked": true
  },
  "2182760003": {
   "unchecked": true
  },
- "2183250011": {
+ "2182760007": {
   "unchecked": true
  },
- "2183100007": {
+ "2182760008": {
   "unchecked": true
  },
- "2189110004": {
+ "2182760009": {
   "unchecked": true
  },
- "2183040003": {
-  "unchecked": true
- },
- "2183040004": {
-  "unchecked": true
- },
- "2183120013": {
-  "unchecked": true
- },
- "2183120014": {
+ "2182920001": {
   "unchecked": true
  },
  "2182920002": {
@@ -67,79 +47,145 @@
  "2182920004": {
   "unchecked": true
  },
- "2183100012": {
+ "2182920007": {
   "unchecked": true
  },
- "2183040006": {
-  "unchecked": true
+ "2182920008": {
+  "asin": "B01G6GJF2U"
  },
- "2183120025": {
+ "2182920009": {
   "unchecked": true
  },
  "2182920011": {
   "unchecked": true
  },
- "2183120028": {
-  "unchecked": true
- },
  "2182920012": {
   "unchecked": true
  },
- "2182920007": {
+ "2183040001": {
+  "asin": "B00HIAVGJO"
+ },
+ "2183040002": {
   "unchecked": true
  },
- "2183100014": {
+ "2183040003": {
+  "asin": "B01MRZP69Q"
+ },
+ "2183040004": {
+  "search": true
+ },
+ "2183040005": {
+  "asin": "B01N1UN5RW"
+ },
+ "2183040006": {
+  "search": true
+ },
+ "2183100006": {
   "unchecked": true
  },
- "2182760007": {
+ "2183100007": {
   "unchecked": true
  },
- "2182760009": {
-  "unchecked": true
- },
- "2182760008": {
-  "unchecked": true
- },
- "2183920032": {
-  "unchecked": true
- },
- "2183250013": {
-  "unchecked": true
- },
- "2183250018": {
-  "unchecked": true
- },
- "2183250017": {
-  "unchecked": true
- },
- "2183440001": {
-  "unchecked": true
- },
- "2183250012": {
-  "unchecked": true
- },
- "2183120026": {
-  "unchecked": true
- },
- "2183920035": {
-  "unchecked": true
- },
- "2182920009": {
-  "unchecked": true
- },
- "2183920022": {
+ "2183100008": {
   "unchecked": true
  },
  "2183100010": {
   "unchecked": true
  },
- "2189110005": {
-  "unchecked": true
- },
- "2181740028": {
+ "2183100012": {
   "unchecked": true
  },
  "2183100013": {
+  "unchecked": true
+ },
+ "2183100014": {
+  "unchecked": true
+ },
+ "2183100016": {
+  "unchecked": true
+ },
+ "2183120011": {
+  "unchecked": true
+ },
+ "2183120012": {
+  "asin": "B01NALI2I3"
+ },
+ "2183120013": {
+  "search": true
+ },
+ "2183120014": {
+  "search": true
+ },
+ "2183120024": {
+  "unchecked": true
+ },
+ "2183120025": {
+  "search": true
+ },
+ "2183120026": {
+  "search": true
+ },
+ "2183120028": {
+  "unchecked": true
+ },
+ "2183120029": {
+  "unchecked": true
+ },
+ "2183250011": {
+  "unchecked": true
+ },
+ "2183250012": {
+  "unchecked": true
+ },
+ "2183250013": {
+  "unchecked": true
+ },
+ "2183250017": {
+  "unchecked": true
+ },
+ "2183250018": {
+  "unchecked": true
+ },
+ "2183370007": {
+  "asin": "B01MT1DNSN"
+ },
+ "2183440001": {
+  "asin": "B074716T3D"
+ },
+ "2183440002": {
+  "unchecked": true
+ },
+ "2183440003": {
+  "unchecked": true
+ },
+ "2183920022": {
+  "search": true
+ },
+ "2183920032": {
+  "unchecked": true
+ },
+ "2183920035": {
+  "unchecked": true
+ },
+ "2183990015": {
+  "unchecked": true
+ },
+ "2184210003": {
+  "unchecked": true
+ },
+ "2184210004": {
+  "unchecked": true
+ },
+ "2184210005": {
+  "unchecked": true
+ },
+ "2189110004": {
+  "unchecked": true
+ },
+ "2189110005": {
+  "unchecked": true
+ },
+ "2189110007": {
   "unchecked": true
  },
  "2189110008": {
@@ -151,70 +197,24 @@
  "2189110011": {
   "unchecked": true
  },
- "2189110007": {
-  "unchecked": true
- },
- "2183440002": {
-  "unchecked": true
- },
- "2183440003": {
-  "unchecked": true
- },
- "2181370006": {
-  "unchecked": true
- },
- "2181370005": {
-  "unchecked": true
- },
- "2183100016": {
-  "unchecked": true
- },
  "2189110012": {
-  "unchecked": true
- },
- "2189160070": {
-  "unchecked": true
- },
- "2182140043": {
-  "unchecked": true
- },
- "2183990015": {
-  "unchecked": true
- },
- "2182300007": {
-  "unchecked": true
- },
- "2181120050": {
-  "unchecked": true
- },
- "2181100145": {
-  "unchecked": true
- },
- "2189410003": {
-  "unchecked": true
- },
- "2189160071": {
-  "unchecked": true
- },
- "2184210004": {
-  "unchecked": true
- },
- "2184210005": {
-  "unchecked": true
- },
- "2181120051": {
-  "unchecked": true
- },
- "2181120052": {
-  "unchecked": true
- },
- "2189160072": {
   "unchecked": true
  },
  "2189110013": {
   "unchecked": true
  },
- "2184210003": {
+ "2189160070": {
   "unchecked": true
- }
+ },
+ "2189160071": {
+  "unchecked": true
+ },
+ "2189160072": {
+  "unchecked": true
+ },
+ "2189410003": {
+  "unchecked": true
+ },
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた"
 }

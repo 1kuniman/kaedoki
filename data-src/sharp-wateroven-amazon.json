@@ -1,103 +1,103 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-12時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
- "3509450066": {
+ "3503230842": {
   "unchecked": true
  },
- "3509162555": {
+ "3503230850": {
   "unchecked": true
  },
- "3509111355": {
+ "3503230853": {
   "unchecked": true
  },
- "3509162587": {
+ "3503480897": {
   "unchecked": true
  },
- "3509111363": {
+ "3504160177": {
   "unchecked": true
  },
- "3504210118": {
-  "unchecked": true
- },
- "3504210117": {
-  "unchecked": true
- },
- "3504210126": {
+ "3504160179": {
   "unchecked": true
  },
  "3504160185": {
   "unchecked": true
  },
+ "3504160192": {
+  "unchecked": true
+ },
+ "3504160193": {
+  "search": true
+ },
+ "3504210084": {
+  "search": true
+ },
+ "3504210086": {
+  "asin": "B07F6Y1CLV"
+ },
+ "3504210087": {
+  "search": true
+ },
+ "3504210117": {
+  "unchecked": true
+ },
+ "3504210118": {
+  "unchecked": true
+ },
+ "3504210126": {
+  "unchecked": true
+ },
+ "3504210146": {
+  "search": true
+ },
+ "3504210147": {
+  "search": true
+ },
+ "3509111277": {
+  "unchecked": true
+ },
+ "3509111301": {
+  "unchecked": true
+ },
+ "3509111303": {
+  "unchecked": true
+ },
+ "3509111355": {
+  "unchecked": true
+ },
+ "3509111363": {
+  "unchecked": true
+ },
+ "3509162481": {
+  "unchecked": true
+ },
+ "3509162496": {
+  "unchecked": true
+ },
+ "3509162497": {
+  "unchecked": true
+ },
+ "3509162555": {
+  "unchecked": true
+ },
+ "3509162587": {
+  "unchecked": true
+ },
+ "3509162671": {
+  "unchecked": true
+ },
+ "3509450058": {
+  "unchecked": true
+ },
+ "3509450066": {
+  "unchecked": true
+ },
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた",
  "YX-H1LK": {
   "unchecked": true
  },
  "YX-H1TR": {
   "unchecked": true
  },
- "3509162481": {
-  "unchecked": true
- },
- "3509111277": {
-  "unchecked": true
- },
- "3509450058": {
-  "unchecked": true
- },
- "3509162496": {
-  "unchecked": true
- },
- "3509111301": {
-  "unchecked": true
- },
- "3504160179": {
-  "unchecked": true
- },
- "3503480897": {
-  "unchecked": true
- },
- "3509162497": {
-  "unchecked": true
- },
- "3509111303": {
-  "unchecked": true
- },
- "3504210084": {
-  "unchecked": true
- },
- "3503230842": {
-  "unchecked": true
- },
- "3504210086": {
-  "unchecked": true
- },
- "3503230850": {
-  "unchecked": true
- },
- "3504210087": {
-  "unchecked": true
- },
- "3503230853": {
-  "unchecked": true
- },
- "3504160177": {
-  "unchecked": true
- },
  "YX-H1CT": {
-  "unchecked": true
- },
- "3509162671": {
-  "unchecked": true
- },
- "3504210146": {
-  "unchecked": true
- },
- "3504210147": {
-  "unchecked": true
- },
- "3504160193": {
-  "unchecked": true
- },
- "3504160192": {
-  "unchecked": true
+  "asin": "B071DHLJ54"
  }
 }

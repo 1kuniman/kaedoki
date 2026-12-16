@@ -1,71 +1,71 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-10時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた",
  "AN-58RC1": {
-  "unchecked": true
+  "asin": "B01FJJNU30"
  },
  "AN-52RC1": {
-  "unchecked": true
+  "asin": "B01FJJNU9O"
  },
  "AN-52RC2": {
   "unchecked": true
  },
  "AN-52RC3": {
-  "unchecked": true
+  "asin": "B07V38MBZV"
  },
  "AN-52RC5": {
-  "unchecked": true
+  "asin": "B0BDLPKLL6"
  },
  "AN-37RC1": {
-  "unchecked": true
+  "search": true
  },
  "AN-37RC2": {
   "unchecked": true
  },
  "0126380056": {
-  "unchecked": true
+  "asin": "B00KT0W0AY"
  },
  "0106380602": {
-  "unchecked": true
+  "search": true
  },
  "0106380067": {
-  "unchecked": true
+  "asin": "B00KT0X2ZQ"
  },
  "0106380512": {
-  "unchecked": true
+  "asin": "B01MY0K48R"
  },
  "0106380416": {
-  "unchecked": true
+  "asin": "B00KT0W0GS"
  },
  "0106380481": {
-  "unchecked": true
+  "asin": "B01G6GJAWA"
  },
  "0106380568": {
   "unchecked": true
  },
  "0106380513": {
-  "unchecked": true
+  "asin": "B01MZ23LAT"
  },
  "0106380616": {
-  "unchecked": true
+  "search": true
  },
  "0106380620": {
-  "unchecked": true
+  "search": true
  },
  "0106380562": {
-  "unchecked": true
+  "search": true
  },
  "0106380608": {
-  "unchecked": true
+  "search": true
  },
  "0106380615": {
-  "unchecked": true
+  "search": true
  },
  "0106380614": {
-  "unchecked": true
+  "search": true
  },
  "0106380577": {
-  "unchecked": true
+  "search": true
  },
  "0106380588": {
   "unchecked": true
@@ -74,16 +74,16 @@
   "unchecked": true
  },
  "0106380590": {
-  "unchecked": true
+  "search": true
  },
  "0106380603": {
-  "unchecked": true
+  "search": true
  },
  "0106380436": {
-  "unchecked": true
+  "asin": "B00MLTZCGA"
  },
  "0106380524": {
-  "unchecked": true
+  "asin": "B07CZ3VP24"
  },
  "0106380563": {
   "unchecked": true
@@ -92,25 +92,25 @@
   "unchecked": true
  },
  "0106380548": {
-  "unchecked": true
+  "search": true
  },
  "0106380565": {
-  "unchecked": true
+  "search": true
  },
  "0106380580": {
   "unchecked": true
  },
  "0106380471": {
-  "unchecked": true
+  "asin": "B077BBD2RC"
  },
  "0106380327": {
-  "unchecked": true
+  "asin": "B00KPWOPX6"
  },
  "0106380502": {
-  "unchecked": true
+  "asin": "B01N0T68M3"
  },
  "0106380486": {
-  "unchecked": true
+  "asin": "B01G6GJ9IU"
  },
  "0106380538": {
   "unchecked": true
@@ -119,94 +119,94 @@
   "unchecked": true
  },
  "0106380507": {
-  "unchecked": true
+  "asin": "B079CGLL55"
  },
  "0106380617": {
-  "unchecked": true
+  "search": true
  },
  "0106380619": {
-  "unchecked": true
+  "search": true
  },
  "0106380587": {
-  "unchecked": true
+  "search": true
  },
  "0106380559": {
-  "unchecked": true
+  "search": true
  },
  "0106380517": {
-  "unchecked": true
+  "asin": "B07CYYMSZC"
  },
  "0106380525": {
-  "unchecked": true
+  "search": true
  },
  "0106380459": {
-  "unchecked": true
+  "asin": "B00ORANVQO"
  },
  "0106380482": {
-  "unchecked": true
+  "asin": "B01G6GJ674"
  },
  "0106380611": {
-  "unchecked": true
+  "search": true
  },
  "0106380426": {
-  "unchecked": true
+  "asin": "B00L61ZPP2"
  },
  "0106380135": {
-  "unchecked": true
+  "asin": "B00KT0WQOO"
  },
  "0106380114": {
   "unchecked": true
  },
  "0106380085": {
-  "unchecked": true
+  "asin": "B00KT0XGTS"
  },
  "0106380168": {
-  "unchecked": true
+  "asin": "B00KT0W6MG"
  },
  "0106380073": {
-  "unchecked": true
+  "asin": "B00KT0XDXC"
  },
  "0106380106": {
-  "unchecked": true
+  "asin": "B00KT0WWLQ"
  },
  "0106380148": {
-  "unchecked": true
+  "asin": "B00KT0W7YS"
  },
  "0106380092": {
-  "unchecked": true
+  "asin": "B00BB602XW"
  },
  "0106380134": {
-  "unchecked": true
+  "asin": "B0779VXW28"
  },
  "0106380166": {
-  "unchecked": true
+  "asin": "B0779ZC5SM"
  },
  "0106380098": {
-  "unchecked": true
+  "asin": "B0779RFVJD"
  },
  "0106380158": {
-  "unchecked": true
+  "asin": "B00KT0WAOA"
  },
  "0106380549": {
   "unchecked": true
  },
  "0105000027": {
-  "unchecked": true
+  "asin": "B01N5HQ9BJ"
  },
  "0106000158": {
   "unchecked": true
  },
  "0106000154": {
-  "unchecked": true
+  "search": true
  },
  "AN-110AG1": {
   "unchecked": true
  },
  "AN-120AG1": {
-  "unchecked": true
+  "asin": "B0000C9BDA"
  },
  "AN-130AG1": {
-  "unchecked": true
+  "asin": "B000QGDHI0"
  },
  "AN-130AG2": {
   "unchecked": true
@@ -215,10 +215,10 @@
   "unchecked": true
  },
  "AN-37AG3": {
-  "unchecked": true
+  "asin": "B00129AZS0"
  },
  "AN-37AG4": {
-  "unchecked": true
+  "asin": "B000THD22W"
  },
  "AN-52AG1": {
   "unchecked": true
@@ -236,10 +236,10 @@
   "unchecked": true
  },
  "AN-52AG6": {
-  "unchecked": true
+  "asin": "B0017SH4RQ"
  },
  "AN-52AG7": {
-  "unchecked": true
+  "asin": "B0013N40P4"
  },
  "AN-52AG9": {
   "unchecked": true
@@ -248,22 +248,22 @@
   "unchecked": true
  },
  "AN-65AG1": {
-  "unchecked": true
+  "asin": "B000ANEWX8"
  },
  "AN-80AG1": {
-  "unchecked": true
+  "asin": "B008BFC6DA"
  },
  "LL22-B1": {
   "unchecked": true
  },
  "MH-653W": {
-  "unchecked": true
+  "search": true
  },
  "MH-653B": {
-  "unchecked": true
+  "search": true
  },
  "MH-851B": {
-  "unchecked": true
+  "search": true
  },
  "MH-851W": {
   "unchecked": true
@@ -275,13 +275,13 @@
   "unchecked": true
  },
  "MH-651B": {
-  "unchecked": true
+  "search": true
  },
  "MH-651W": {
-  "unchecked": true
+  "search": true
  },
  "AN-40WL2": {
-  "unchecked": true
+  "asin": "B0068WP3F6"
  },
  "AN-WS50": {
   "unchecked": true
@@ -293,7 +293,7 @@
   "unchecked": true
  },
  "AN-52WS2": {
-  "unchecked": true
+  "asin": "B000THD22M"
  },
  "WALL_INTERIOR_TV_STAND_anataIRO_REGULAR_TYPE": {
   "unchecked": true
@@ -314,31 +314,31 @@
   "unchecked": true
  },
  "HT-SB602": {
-  "unchecked": true
+  "search": true
  },
  "HT-SB60": {
-  "unchecked": true
+  "search": true
  },
  "HT-SB20": {
-  "unchecked": true
+  "asin": "B00JE926R8"
  },
  "HT-SL50": {
   "unchecked": true
  },
  "8A-C22CX1": {
-  "unchecked": true
+  "asin": "B08MTRHKHC"
  },
  "AN-SA1": {
   "unchecked": true
  },
  "8A-C31AX1": {
-  "unchecked": true
+  "asin": "B07JF57JJS"
  },
  "HT-SP100": {
-  "unchecked": true
+  "asin": "B017XAW7A0"
  },
  "HT-SB700": {
-  "unchecked": true
+  "asin": "B0CR6M8RW3"
  },
  "HT-SB117": {
   "unchecked": true
@@ -353,7 +353,7 @@
   "unchecked": true
  },
  "AN-42FR2": {
-  "unchecked": true
+  "asin": "B000XITZ0A"
  },
  "AN-45FR1": {
   "unchecked": true
@@ -377,10 +377,10 @@
   "unchecked": true
  },
  "AN-110TBS": {
-  "unchecked": true
+  "asin": "B0002KP6KM"
  },
  "AN-110TBL": {
-  "unchecked": true
+  "asin": "B0000CBL50"
  },
  "AN-R600": {
   "unchecked": true

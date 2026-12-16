@@ -364,6 +364,7 @@
    "pack": 1,
    "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
    "price": 20900,
+   "asin": "B00TQYSB7U",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -810,6 +811,7 @@
    "kind": "paper",
    "pack": 1,
    "price": 1760,
+   "asin": "B009ELFF6K",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -867,6 +869,7 @@
    "kind": "paper",
    "pack": 1,
    "price": 990,
+   "asin": "B0001CQEHA",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -907,6 +910,7 @@
    "kind": "paper",
    "pack": 1,
    "price": 1540,
+   "asin": "B009ELFEMA",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -964,6 +968,7 @@
    "kind": "paper",
    "pack": 1,
    "price": 880,
+   "asin": "B0001CQEHK",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1005,6 +1010,7 @@
    "pack": 1,
    "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
    "price": 1760,
+   "asin": "B000FHUVO8",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1073,6 +1079,7 @@
    "pack": 1,
    "stockNote": "生産終了（シャープ公式の別売品ページの表示）",
    "price": 4730,
+   "asin": "B000BL6YBM",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1086,6 +1093,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 5280,
+   "asin": "B07KNQSBR2",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1099,6 +1107,7 @@
    "kind": "paper",
    "pack": 1,
    "price": 770,
+   "asin": "B0002JZQY4",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1252,6 +1261,7 @@
    "kind": "paper",
    "pack": 1,
    "price": 385,
+   "asin": "B0001KA8NI",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1351,6 +1361,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 2640,
+   "amazonQuery": "UXNR3A4W",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -1368,6 +1379,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 1430,
+   "asin": "B000BLAMY2",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2210,6 +2222,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 2640,
+   "asin": "B004C4S3BI",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2256,6 +2269,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 1430,
+   "asin": "B000BL8TJ2",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2303,6 +2317,7 @@
    "pack": 1,
    "typeLabel": "付属しているギア（緑色1個、白色1個）は、ギアなしタイプのインクリボンを使用するときに必要です。",
    "price": 2970,
+   "amazonQuery": "UXNR9GW",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2414,6 +2429,7 @@
    "pack": 1,
    "typeLabel": "付属しているギア（緑色1個、白色1個）は、ギアなしタイプのインクリボンを使用するときに必要です。",
    "price": 1650,
+   "amazonQuery": "UXNR9G",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2524,6 +2540,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 1870,
+   "amazonQuery": "UXNR5A4W",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2584,6 +2601,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 990,
+   "asin": "B000BHLT7A",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2660,6 +2678,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 2750,
+   "asin": "B000BL6YB2",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -2694,6 +2713,7 @@
    "kind": "ink",
    "pack": 1,
    "price": 990,
+   "asin": "B000BL6Y9O",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [

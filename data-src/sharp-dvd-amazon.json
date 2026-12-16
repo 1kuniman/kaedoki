@@ -1,38 +1,38 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-12時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた",
  "0046380170": {
-  "unchecked": true
+  "asin": "B00MBE5KDU"
  },
  "0046380181": {
-  "unchecked": true
+  "asin": "B01CE5LBCE"
  },
  "0046380191": {
-  "unchecked": true
+  "asin": "B00N4TY370"
  },
  "0046380197": {
-  "unchecked": true
+  "asin": "B0052VZESU"
  },
  "0046380177": {
   "unchecked": true
  },
  "0046380185": {
-  "unchecked": true
+  "search": true
  },
  "0046380173": {
   "unchecked": true
  },
  "0046380178": {
-  "unchecked": true
+  "asin": "B01CE69Q3E"
  },
  "0046380180": {
-  "unchecked": true
+  "asin": "B0052VZDVS"
  },
  "0046380187": {
-  "unchecked": true
+  "asin": "B010SE80A4"
  },
  "0046380198": {
-  "unchecked": true
+  "asin": "B01CE63A1S"
  },
  "0046380158": {
   "unchecked": true
@@ -44,19 +44,19 @@
   "unchecked": true
  },
  "0046380160": {
-  "unchecked": true
+  "asin": "B00KPP2A2G"
  },
  "0046380061": {
-  "unchecked": true
+  "asin": "B00KRTZJFK"
  },
  "0046380066": {
-  "unchecked": true
+  "asin": "B00KRTZL6M"
  },
  "0046380084": {
   "unchecked": true
  },
  "0046380164": {
-  "unchecked": true
+  "asin": "B0052VZDIG"
  },
  "0046380092": {
   "unchecked": true
@@ -65,22 +65,22 @@
   "unchecked": true
  },
  "0046380161": {
-  "unchecked": true
+  "asin": "B00KRTZLX0"
  },
  "0046380144": {
-  "unchecked": true
+  "asin": "B00KRTZHIY"
  },
  "0046380081": {
-  "unchecked": true
+  "asin": "B00KRTZO28"
  },
  "0046380094": {
-  "unchecked": true
+  "asin": "B00BBUPY7M"
  },
  "0046380103": {
   "unchecked": true
  },
  "0046380138": {
-  "unchecked": true
+  "asin": "B00KRU01LG"
  },
  "0046380139": {
   "unchecked": true
@@ -92,7 +92,7 @@
   "unchecked": true
  },
  "0046380165": {
-  "unchecked": true
+  "asin": "B00KRTZOP0"
  },
  "0046380136": {
   "unchecked": true
@@ -113,7 +113,7 @@
   "unchecked": true
  },
  "0046380080": {
-  "unchecked": true
+  "asin": "B00KRTZNH4"
  },
  "0046380132": {
   "unchecked": true
@@ -122,10 +122,10 @@
   "unchecked": true
  },
  "0046380156": {
-  "unchecked": true
+  "asin": "B00KRTZIEM"
  },
  "0046380166": {
-  "unchecked": true
+  "asin": "B00KRTZPSG"
  },
  "0046380154": {
   "unchecked": true
@@ -134,7 +134,7 @@
   "unchecked": true
  },
  "0046380068": {
-  "unchecked": true
+  "asin": "B00KRTZM1G"
  },
  "0041020002": {
   "unchecked": true
@@ -143,13 +143,13 @@
   "unchecked": true
  },
  "0046380140": {
-  "unchecked": true
+  "asin": "B00KRU03J6"
  },
  "0046380072": {
-  "unchecked": true
+  "asin": "B00KRTZMP2"
  },
  "0046380085": {
-  "unchecked": true
+  "asin": "B00KRTZPP4"
  },
  "0046380098": {
   "unchecked": true
