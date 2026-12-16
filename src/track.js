@@ -7,4 +7,6 @@ document.addEventListener('click', function (e) {
   var tag = '';
   try { tag = new URL(a.href).searchParams.get('tag') || ''; } catch (err) {}
   gtag('event', 'outbound_shop_click', { shop: shop, part: pn ? pn.textContent.trim() : '', page: location.pathname, tag: tag });
+  // 楽天リンク（data-network="rakuten"）は affiliate_click でも送る（network・item で区別）
+  if (a.getAttribute('data-network')) gtag('event', 'affiliate_click', { network: a.getAttribute('data-network'), item: a.getAttribute('data-item') || '', page: location.pathname });
 });

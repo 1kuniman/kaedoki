@@ -188,3 +188,9 @@ main{min-width:0}
   .amz-thumb{display:flex;align-items:center;justify-content:center;flex:none;width:160px;height:160px;box-sizing:border-box;border:1px solid var(--line);background:#fff;overflow:hidden}
   .amz-thumb img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
 }
+
+/* 楽天市場のリンク（Amazonで直リンクにできない部品だけ）と、アフィリエイトの開示 */
+.rk-links{flex-basis:100%;margin:2px 0 0;font-size:.86rem;color:var(--sub,#555)}
+.rk-links a{font-weight:600}
+.rk-links .sep{margin:0 .3em;color:#999}
+.aff-note{flex-basis:100%;margin:4px 0 0;font-size:.75rem;color:#777}
