@@ -193,4 +193,6 @@ main{min-width:0}
 .rk-links{flex-basis:100%;margin:2px 0 0;font-size:.86rem;color:var(--sub,#555)}
 .rk-links a{font-weight:600}
 .rk-links .sep{margin:0 .3em;color:#999}
+.rk-note{margin-left:.6em;font-size:.75rem;font-weight:400;color:#777}
+.stock-note{font-size:.8rem;color:#666}
 .aff-note{flex-basis:100%;margin:4px 0 0;font-size:.75rem;color:#777}
