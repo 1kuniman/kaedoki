@@ -277,6 +277,7 @@
    "kind": "screw",
    "pack": 1,
    "price": 11000,
+   "asin": "B01G6GJF2U",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -329,6 +330,7 @@
    "pack": 1,
    "typeLabel": "ホワイト系",
    "price": 660,
+   "asin": "B00HIAVGJO",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -355,6 +357,7 @@
    "pack": 1,
    "typeLabel": "ホワイト系",
    "price": 660,
+   "asin": "B01MRZP69Q",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -368,6 +371,7 @@
    "pack": 1,
    "typeLabel": "レッド系",
    "price": 660,
+   "amazonQuery": "2183040004",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -380,6 +384,7 @@
    "kind": "jlid",
    "pack": 1,
    "price": 1045,
+   "asin": "B01N1UN5RW",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -394,6 +399,7 @@
    "kind": "jlid",
    "pack": 1,
    "price": 1650,
+   "amazonQuery": "2183040006",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -523,6 +529,7 @@
    "pack": 1,
    "typeLabel": "レッド系",
    "price": 2640,
+   "asin": "B01NALI2I3",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -536,6 +543,7 @@
    "pack": 1,
    "typeLabel": "ホワイト系",
    "price": 2640,
+   "amazonQuery": "2183120013",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -549,6 +557,7 @@
    "pack": 1,
    "typeLabel": "レッド系",
    "price": 2640,
+   "amazonQuery": "2183120014",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -573,6 +582,7 @@
    "kind": "jlid",
    "pack": 1,
    "price": 3960,
+   "amazonQuery": "2183120025",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -585,6 +595,7 @@
    "kind": "jlid",
    "pack": 1,
    "price": 2200,
+   "amazonQuery": "2183120026",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -684,6 +695,7 @@
    "kind": "filter",
    "pack": 1,
    "price": 6380,
+   "asin": "B01MT1DNSN",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -696,6 +708,7 @@
    "kind": "jlid",
    "pack": 1,
    "price": 1100,
+   "asin": "B074716T3D",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -735,6 +748,7 @@
    "kind": "jlid",
    "pack": 1,
    "price": 660,
+   "amazonQuery": "2183920022",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [

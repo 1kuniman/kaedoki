@@ -1,6 +1,4 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-10時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
  "3501101130": {
   "unchecked": true
  },
@@ -11,10 +9,10 @@
   "unchecked": true
  },
  "3501110041": {
-  "unchecked": true
+  "search": true
  },
  "3502930101": {
-  "unchecked": true
+  "asin": "B00H4P7VBA"
  },
  "3502930130": {
   "unchecked": true
@@ -44,7 +42,7 @@
   "unchecked": true
  },
  "3502930163": {
-  "unchecked": true
+  "asin": "B00TV78KNM"
  },
  "3502930168": {
   "unchecked": true
@@ -62,19 +60,19 @@
   "unchecked": true
  },
  "3502930209": {
-  "unchecked": true
+  "asin": "B019ERK612"
  },
  "3502930211": {
-  "unchecked": true
+  "asin": "B00TV7TOS2"
  },
  "3502930216": {
-  "unchecked": true
+  "search": true
  },
  "3502930218": {
   "unchecked": true
  },
  "3502930219": {
-  "unchecked": true
+  "search": true
  },
  "3504160085": {
   "unchecked": true
@@ -134,7 +132,7 @@
   "unchecked": true
  },
  "3504210062": {
-  "unchecked": true
+  "asin": "B01MT1DP32"
  },
  "3504210079": {
   "unchecked": true
@@ -143,13 +141,13 @@
   "unchecked": true
  },
  "3504210089": {
-  "unchecked": true
+  "asin": "B07FJ6YZFJ"
  },
  "3504210094": {
   "unchecked": true
  },
  "3504210095": {
-  "unchecked": true
+  "asin": "B07F6Y4NSW"
  },
  "3504210102": {
   "unchecked": true
@@ -170,7 +168,7 @@
   "unchecked": true
  },
  "3504280065": {
-  "unchecked": true
+  "asin": "B0183L8YE6"
  },
  "3504280066": {
   "unchecked": true
@@ -179,13 +177,13 @@
   "unchecked": true
  },
  "3504280068": {
-  "unchecked": true
+  "search": true
  },
  "3504280069": {
   "unchecked": true
  },
  "3504280070": {
-  "unchecked": true
+  "search": true
  },
  "3509111286": {
   "unchecked": true
@@ -536,11 +534,13 @@
   "unchecked": true
  },
  "3509450055": {
-  "unchecked": true
+  "asin": "B07F6WFD91"
  },
  "3509450059": {
   "unchecked": true
  },
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた",
  "AK-BT1": {
   "unchecked": true
  },

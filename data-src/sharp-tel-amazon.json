@@ -1,115 +1,115 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-10時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
- "JD-KS28": {
-  "unchecked": true
- },
- "JD-KS25": {
-  "unchecked": true
- },
- "JD-KS21": {
-  "unchecked": true
- },
- "JD-KS18": {
-  "unchecked": true
- },
- "JD-KS17": {
-  "unchecked": true
- },
- "JD-KS15": {
-  "unchecked": true
- },
- "JD-KS11": {
-  "unchecked": true
- },
- "JD-K4C1": {
-  "unchecked": true
- },
- "JD-A002": {
-  "unchecked": true
- },
- "JD-KT510": {
-  "unchecked": true
- },
- "DZ-EC100": {
-  "unchecked": true
- },
- "JD-KT500": {
-  "unchecked": true
- },
- "JD-KE110": {
-  "unchecked": true
- },
- "JD-KS210": {
-  "unchecked": true
- },
- "JD-KS200": {
-  "unchecked": true
- },
- "JD-KS120": {
-  "unchecked": true
- },
- "JD-KS110": {
-  "unchecked": true
- },
- "JD-KS100": {
-  "unchecked": true
- },
- "JD-M224": {
-  "unchecked": true
- },
- "JD-M225": {
-  "unchecked": true
- },
- "CJ-KS80": {
-  "unchecked": true
- },
- "CJ-KS50": {
-  "unchecked": true
- },
- "CJ-KS60": {
-  "unchecked": true
- },
- "CJ-KS7": {
-  "unchecked": true
- },
- "JD-M003": {
-  "unchecked": true
- },
- "1429320042": {
-  "unchecked": true
- },
- "5959320090": {
-  "unchecked": true
- },
- "1429320030": {
-  "unchecked": true
- },
- "1429320021": {
-  "unchecked": true
- },
- "1429320025": {
+ "1419320019": {
   "unchecked": true
  },
  "1429320014": {
   "unchecked": true
  },
- "1429320028": {
+ "1429320019": {
+  "asin": "B0180X8ISE"
+ },
+ "1429320021": {
+  "search": true
+ },
+ "1429320025": {
   "unchecked": true
  },
- "1429320019": {
+ "1429320028": {
   "unchecked": true
  },
  "1429320029": {
   "unchecked": true
  },
- "1429320035": {
+ "1429320030": {
   "unchecked": true
  },
  "1429320034": {
   "unchecked": true
  },
- "1419320019": {
+ "1429320035": {
+  "unchecked": true
+ },
+ "1429320042": {
+  "search": true
+ },
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた",
+ "JD-KS28": {
+  "asin": "B002MHTPG4"
+ },
+ "JD-KS25": {
+  "asin": "B00KG8KUQA"
+ },
+ "JD-KS21": {
+  "unchecked": true
+ },
+ "JD-KS18": {
+  "asin": "B0035HBDY2"
+ },
+ "JD-KS17": {
+  "asin": "B0018P6UYQ"
+ },
+ "JD-KS15": {
+  "unchecked": true
+ },
+ "JD-KS11": {
+  "asin": "B000H3M2LK"
+ },
+ "JD-K4C1": {
+  "unchecked": true
+ },
+ "JD-A002": {
+  "asin": "B075L8932R"
+ },
+ "JD-KT510": {
+  "asin": "B01H6EUXFO"
+ },
+ "DZ-EC100": {
+  "asin": "B071YT6P3S"
+ },
+ "JD-KT500": {
+  "asin": "B00TQYSD0K"
+ },
+ "JD-KE110": {
+  "asin": "B0BSTSGZM9"
+ },
+ "JD-KS210": {
+  "asin": "B00BLE58B0"
+ },
+ "JD-KS200": {
+  "asin": "B005TPPBE6"
+ },
+ "JD-KS120": {
+  "asin": "B01ACVXOG8"
+ },
+ "JD-KS110": {
+  "asin": "B00DVZT6UQ"
+ },
+ "JD-KS100": {
+  "asin": "B005TPPBAA"
+ },
+ "JD-M224": {
+  "asin": "B075J8JJKV"
+ },
+ "JD-M225": {
+  "search": true
+ },
+ "CJ-KS80": {
+  "unchecked": true
+ },
+ "CJ-KS50": {
+  "search": true
+ },
+ "CJ-KS60": {
+  "search": true
+ },
+ "CJ-KS7": {
+  "unchecked": true
+ },
+ "JD-M003": {
+  "asin": "B075MX3ZG2"
+ },
+ "5959320090": {
   "unchecked": true
  }
 }

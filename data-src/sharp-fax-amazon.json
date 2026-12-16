@@ -1,9 +1,12 @@
 {
- "checkedAt": null,
- "rule": "未確認（2026-12-10時点でAmazonの出品を確認できなかったため、すべて「シャープ＋品番」の検索リンク）。確認したら asin / search / {} に置き換える",
  "1429320034": {
   "unchecked": true
  },
+ "1429320042": {
+  "unchecked": true
+ },
+ "checkedAt": "2026-12-16",
+ "rule": "scripts/amazon-check.mjs の判定ルール（Creators API searchItems、メーカー名＋部品番号、上位10件）。ASINはAmazonのブランド欄がメーカーのものに限る。判定後に確認用ファイルを見て、互換品・別番号の出品を除いた",
  "5959320051": {
   "unchecked": true
  },
@@ -26,7 +29,7 @@
   "unchecked": true
  },
  "JD-KS700": {
-  "unchecked": true
+  "asin": "B00TQYSB7U"
  },
  "CJ-KS80": {
   "unchecked": true
@@ -58,23 +61,20 @@
  "5959320069": {
   "unchecked": true
  },
- "1429320042": {
-  "unchecked": true
- },
  "ST33B4M": {
-  "unchecked": true
+  "asin": "B009ELFF6K"
  },
  "ST1B42": {
-  "unchecked": true
+  "asin": "B0001CQEHA"
  },
  "ST33A4M": {
-  "unchecked": true
+  "asin": "B009ELFEMA"
  },
  "ST1A42": {
-  "unchecked": true
+  "asin": "B0001CQEHK"
  },
  "UXIK4": {
-  "unchecked": true
+  "asin": "B000FHUVO8"
  },
  "PPC-A4M": {
   "unchecked": true
@@ -89,13 +89,13 @@
   "unchecked": true
  },
  "UXIK30B": {
-  "unchecked": true
+  "asin": "B000BL6YBM"
  },
  "UXIK30C": {
-  "unchecked": true
+  "asin": "B07KNQSBR2"
  },
  "WP4AS6": {
-  "unchecked": true
+  "asin": "B0002JZQY4"
  },
  "WP4AS7": {
   "unchecked": true
@@ -113,7 +113,7 @@
   "unchecked": true
  },
  "ST-149FAX": {
-  "unchecked": true
+  "asin": "B0001KA8NI"
  },
  "5952810734": {
   "unchecked": true
@@ -122,10 +122,10 @@
   "unchecked": true
  },
  "UXNR3A4W": {
-  "unchecked": true
+  "search": true
  },
  "UXNR3A4": {
-  "unchecked": true
+  "asin": "B000BLAMY2"
  },
  "JD-KS28": {
   "unchecked": true
@@ -167,30 +167,30 @@
   "unchecked": true
  },
  "UXNR4A4W": {
-  "unchecked": true
+  "asin": "B004C4S3BI"
  },
  "UXNR4A4": {
-  "unchecked": true
+  "asin": "B000BL8TJ2"
  },
  "UXNR9GW": {
-  "unchecked": true
+  "search": true
  },
  "UXNR9G": {
-  "unchecked": true
+  "search": true
  },
  "UXNR5A4W": {
-  "unchecked": true
+  "search": true
  },
  "UXNR5A4": {
-  "unchecked": true
+  "asin": "B000BHLT7A"
  },
  "5952810752": {
   "unchecked": true
  },
  "UXNR2A4T": {
-  "unchecked": true
+  "asin": "B000BL6YB2"
  },
  "UXNR2A4": {
-  "unchecked": true
+  "asin": "B000BL6Y9O"
  }
 }

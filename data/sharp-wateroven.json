@@ -154,6 +154,7 @@
    "name": "パンクズトレー",
    "kind": "tray",
    "pack": 1,
+   "amazonQuery": "3504160193",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -167,6 +168,7 @@
    "pack": 1,
    "typeLabel": "レッド系",
    "price": 2640,
+   "amazonQuery": "3504210084",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -182,6 +184,7 @@
    "pack": 1,
    "typeLabel": "ホワイト系",
    "price": 2640,
+   "asin": "B07F6Y1CLV",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -197,6 +200,7 @@
    "pack": 1,
    "typeLabel": "ブラック系",
    "price": 2640,
+   "amazonQuery": "3504210087",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -249,6 +253,7 @@
    "kind": "wtank",
    "pack": 1,
    "typeLabel": "ブラック系",
+   "amazonQuery": "3504210146",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -261,6 +266,7 @@
    "kind": "wtank",
    "pack": 1,
    "typeLabel": "ホワイト系",
+   "amazonQuery": "3504210147",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
@@ -322,6 +328,7 @@
    "kind": "tray",
    "pack": 1,
    "price": 2200,
+   "asin": "B071DHLJ54",
    "life": null,
    "lifeNote": "シャープ公式の別売品ページの注記に交換の目安がある部品は、部品の説明に載せています。",
    "models": [
