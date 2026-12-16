@@ -1,7 +1,7 @@
 {
  "_説明": "楽天市場の純正品確認（APIなし：楽天市場の検索結果を部品番号で確認）。楽天の商品名・価格は保存しない。shopsは送料込み総額の安い順（確認時点）。affは楽天アフィリエイトの公式リンク作成ツールで部品ごとに作ったURL（未作成はnull）。",
  "checkedAt": "2026-12-16",
- "rule": "部品番号が商品名に完全一致（前後に英数字なし）／互換・汎用・〇〇用・〇〇対応・中古・後継・同等・代替を含まない／メーカー名または純正を含む／ショップは量販店・家電部品専門店（shopTypeの一覧）のみ／商品ページのURL末尾が別の部品番号のものは除外／商品ページに代替商品のお届けの注記がある出品・入数を文字で確認できない出品（2個以上入りの部品）は除外（2026-12-16 Muse確認）",
+ "rule": "部品番号が商品名に完全一致（前後に英数字なし）／互換・汎用・〇〇用・〇〇対応・中古・後継・同等・代替を含まない／メーカー名または純正を含む／ショップは量販店・家電部品専門店（shopTypeの一覧）のみ／商品ページのURL末尾が別の部品番号のものは除外／商品ページに代替商品のお届けの注記がある出品・入数を文字で確認できない出品（2個以上入りの部品）は除外（2026-12-16 Muse確認）／「仕様・外観が異なる品のお届け」「代替え品に変更」「後継品で発送」など、型番どおりの品が届くとは限らない注記がある出品も除外。1部品につき同じショップは1件（2026-12-16 Muse確認）",
  "shopTypes": {
   "r-kojima": "量販店",
   "biccamera": "量販店",
@@ -1593,13 +1593,13 @@
   },
   "sharp|FZ-M85PF": {
    "maker": "sharp",
-   "status": "match",
-   "shops": [
+   "status": "excluded",
+   "shops": [],
+   "excluded": [
     {
      "url": "https://item.rakuten.co.jp/peacedenki/fz-m85pf/",
      "shop": "ピース電器",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b0116ab.aa303aa5.5b0116ac.e0bc5a4b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpeacedenki%2Ffz-m85pf%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "後継品での発送の注記あり"
     }
    ]
   },
@@ -2145,12 +2145,13 @@
      "shop": "パーツコムストア",
      "shopType": "家電部品専門店",
      "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00dc23.d3df904e.5b00dc24.10ba4c11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpartscomstore%2F0045000096%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-    },
+    }
+   ],
+   "excluded": [
     {
      "url": "https://item.rakuten.co.jp/denkiti/0045000096/",
      "shop": "でん吉",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00dba2.a41fba69.5b00dba4.4abc8366/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkiti%2F0045000096%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "代替え品に変更の注記あり"
     }
    ]
   },
@@ -2164,19 +2165,18 @@
   },
   "sharp-bd|0046380233": {
    "maker": "sharp-bd",
-   "status": "match",
-   "shops": [
+   "status": "excluded",
+   "shops": [],
+   "excluded": [
     {
      "url": "https://item.rakuten.co.jp/r-kojima/2033242763011/",
      "shop": "コジマ楽天市場店",
-     "shopType": "量販店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00c129.791a028c.5b00c12a.15e2101c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F2033242763011%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "仕様・外観が異なる品のお届けの注記あり"
     },
     {
      "url": "https://item.rakuten.co.jp/biccamera/2033242763011/",
      "shop": "楽天ビック(ビックカメラ×楽天)",
-     "shopType": "量販店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00db21.539fc4cf.5b00db22.25a46888/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F2033242763011%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "仕様・外観が異なる品のお届けの注記あり"
     }
    ]
   },
@@ -2261,16 +2261,17 @@
    "status": "match",
    "shops": [
     {
-     "url": "https://item.rakuten.co.jp/denkiti/0045000113/",
-     "shop": "でん吉",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00dba2.a41fba69.5b00dba4.4abc8366/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkiti%2F0045000113%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-    },
-    {
      "url": "https://item.rakuten.co.jp/partscomstore/0045000113/",
      "shop": "パーツコムストア",
      "shopType": "家電部品専門店",
      "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00dc23.d3df904e.5b00dc24.10ba4c11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpartscomstore%2F0045000113%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+    }
+   ],
+   "excluded": [
+    {
+     "url": "https://item.rakuten.co.jp/denkiti/0045000113/",
+     "shop": "でん吉",
+     "reason": "代替え品に変更の注記あり"
     }
    ]
   },
@@ -2297,16 +2298,17 @@
    "status": "match",
    "shops": [
     {
-     "url": "https://item.rakuten.co.jp/denkiti/0045000114/",
-     "shop": "でん吉",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00dba2.a41fba69.5b00dba4.4abc8366/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkiti%2F0045000114%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-    },
-    {
      "url": "https://item.rakuten.co.jp/partscomstore/0045000114/",
      "shop": "パーツコムストア",
      "shopType": "家電部品専門店",
      "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00dc23.d3df904e.5b00dc24.10ba4c11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpartscomstore%2F0045000114%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+    }
+   ],
+   "excluded": [
+    {
+     "url": "https://item.rakuten.co.jp/denkiti/0045000114/",
+     "shop": "でん吉",
+     "reason": "代替え品に変更の注記あり"
     }
    ]
   },
@@ -3221,12 +3223,13 @@
      "shop": "家電と住宅設備の部品くん",
      "shopType": "家電部品専門店",
      "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00f913.712adf21.5b00f914.1f0503d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuhinkun%2F2183100007-yup%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-    },
+    }
+   ],
+   "excluded": [
     {
      "url": "https://item.rakuten.co.jp/buhinkun/2183100007/",
      "shop": "家電と住宅設備の部品くん",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00f913.712adf21.5b00f914.1f0503d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuhinkun%2F2183100007%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "同じショップの別出品（安い方を採用）"
     }
    ]
   },
@@ -4111,13 +4114,13 @@
   },
   "sharp-oven|3504280067": {
    "maker": "sharp-oven",
-   "status": "match",
-   "shops": [
+   "status": "excluded",
+   "shops": [],
+   "excluded": [
     {
      "url": "https://item.rakuten.co.jp/peacedenki/3504280067/",
      "shop": "ピース電器",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b0116ab.aa303aa5.5b0116ac.e0bc5a4b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpeacedenki%2F3504280067%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "代用品・後継品の記載があり届く品が特定できない"
     }
    ]
   },
@@ -4285,20 +4288,18 @@
   },
   "sharp-tv|AN-52RC2": {
    "maker": "sharp-tv",
-   "status": "match",
-   "shops": [
-    {
-     "url": "https://item.rakuten.co.jp/r-kojima/4974019925394/",
-     "shop": "コジマ楽天市場店",
-     "shopType": "量販店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00c129.791a028c.5b00c12a.15e2101c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4974019925394%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-    }
-   ],
+   "status": "excluded",
+   "shops": [],
    "excluded": [
     {
      "url": "https://item.rakuten.co.jp/biccamera/4974019925394/",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "reason": "代替商品のお届けの注記あり"
+    },
+    {
+     "url": "https://item.rakuten.co.jp/r-kojima/4974019925394/",
+     "shop": "コジマ楽天市場店",
+     "reason": "仕様・外観が異なる品のお届けの注記あり"
     }
    ]
   },
@@ -5191,12 +5192,13 @@
      "shop": "家電と住宅設備の部品くん",
      "shopType": "家電部品専門店",
      "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00f913.712adf21.5b00f914.1f0503d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuhinkun%2F3503230842-yup%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-    },
+    }
+   ],
+   "excluded": [
     {
      "url": "https://item.rakuten.co.jp/buhinkun/3503230842/",
      "shop": "家電と住宅設備の部品くん",
-     "shopType": "家電部品専門店",
-     "aff": "https://hb.afl.rakuten.co.jp/ichiba/5b00f913.712adf21.5b00f914.1f0503d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuhinkun%2F3503230842%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+     "reason": "同じショップの別出品（安い方を採用）"
     }
    ]
   },
