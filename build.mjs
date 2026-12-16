@@ -130,7 +130,8 @@ const rakutenShops = (makerId, p) => {
 const rakutenHtml = (makerId, p) => {
   const shops = rakutenShops(makerId, p);
   if (!shops.length) return '';
-  return `<p class="rk-links">楽天市場で見る：${shops.map(s => `<a class="rk-link" href="${esc(s.aff)}" rel="nofollow sponsored noopener" target="_blank" data-network="rakuten" data-item="${esc(p.id)}">${esc(s.shop)}</a>`).join('<span class="sep">・</span>')}</p>`;
+  // Amazonで部品番号を検索して出品が1件も出なかった部品（rakuten.json の amazonNone）だけ、楽天リンクの横に小さく注記を出す（2026-12-17 一慶指定）
+  return `<p class="rk-links">楽天市場で見る：${shops.map(s => `<a class="rk-link" href="${esc(s.aff)}" rel="nofollow sponsored noopener" target="_blank" data-network="rakuten" data-item="${esc(p.id)}">${esc(s.shop)}</a>`).join('<span class="sep">・</span>')}${RAKUTEN.items[makerId + '|' + p.id].amazonNone ? '<span class="rk-note">※Amazonには存在しませんでした</span>' : ''}</p>`;
 };
 // 取扱説明書に書かれていること（data-src/part-notes.json）
 const PART_NOTES = JSON.parse(fs.readFileSync(new URL('./data-src/part-notes.json', import.meta.url), 'utf8'));
@@ -489,7 +490,7 @@ ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 <tr><th>適用機種数</th><td>${p.models.length}機種</td></tr>
 </tbody></table>
 ${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
-  ${p.noAmazon ? `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>` : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
+  ${p.noAmazon ? (rakutenShops(maker.id, p).length ? '' : RAKUTEN.items[maker.id + '|' + p.id] && RAKUTEN.items[maker.id + '|' + p.id].amazonNone ? `<p class="sub stock-note">※Amazonと楽天には現在存在しておりません（Amazon ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].amazonCheckedAt || ds.checkedAt)}・楽天 ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].checkedAt || RAKUTEN.checkedAt)}確認）。購入先は、出典のメーカー公式ページで確認してください。</p>` : `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>`) : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
   ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
   ${(p.asin || ASINS[p.id]) && !p.noAmazon ? '' : rakutenHtml(maker.id, p)}
