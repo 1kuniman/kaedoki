@@ -41,6 +41,10 @@ ErrorDocument 404 /404.html
   <Files "search-index.json">
     Header set Cache-Control "no-cache"
   </Files>
+  # Amazonの商品画像URL（保存は24時間まで。12時間ごとに作り直すので、ブラウザには残させない）
+  <Files "amz-img.json">
+    Header set Cache-Control "no-store"
+  </Files>
   <FilesMatch "\.(?:xml|txt)$">
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>

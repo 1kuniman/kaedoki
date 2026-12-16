@@ -167,6 +167,22 @@ const makerUrl = ds => `/${ds.maker.id}/`;
 const fmtDate = d => d.replace(/-/g, '/');
 // 部品に asin（data-src/asins.json）があれば商品ページへ、なければ部品番号で検索
 const ASINS = fs.existsSync(path.join(ROOT, 'data-src/asins.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data-src/asins.json'), 'utf8')) : {};
+// Amazonの商品画像（scripts/amazon-images.mjs が作る .cache/amz-img.json）。取得から20時間を過ぎたものは使わない。
+// 画像URLはHTMLに書かず、dist/amz-img.json に出す。ページ側は画面幅768px以上のときだけ読み込む（src/amz-img.js）。
+const IMG_MAX_AGE = 20 * 3600e3;
+const AMZ_IMG = (() => {
+  try {
+    const j = JSON.parse(fs.readFileSync(path.join(ROOT, '.cache/amz-img.json'), 'utf8'));
+    const t = Date.parse(j.fetchedAt);
+    if (!(t > 0) || Date.now() - t > IMG_MAX_AGE || Date.now() < t - 600e3) return null;
+    return { exp: t + IMG_MAX_AGE, items: j.items || {} };
+  } catch { return null; }
+})();
+const amzThumb = (makerName, p) => {
+  const asin = p.asin || ASINS[p.id];
+  if (!AMZ_IMG || p.noAmazon || !asin || !AMZ_IMG.items[asin]) return '';
+  return `<a class="amz-thumb" data-asin="${asin}" data-exp="${AMZ_IMG.exp}" href="${esc(partAmazonUrl(makerName, p))}" rel="sponsored nofollow noopener" target="_blank" aria-label="Amazonで ${esc(p.id)} の商品ページを見る"></a>`;
+};
 const partAmazonUrl = (makerName, p) => {
   const tag = tagFor(p.maker && p.maker.id);
   const asin = p.asin || ASINS[p.id];
@@ -190,8 +206,9 @@ const lifeMonths = l => !l ? 9999 : l.unit === 'month' ? l.value : l.unit === 's
 const LINKS = { pages: 0, links: 0, untagged: [] };
 function countLinks(rel, html) {
   const hrefs = html.match(/href="https:\/\/www\.amazon\.co\.jp\/[^"]*"/g) || [];
-  if (hrefs.length) LINKS.pages++;
-  LINKS.links += hrefs.length;
+  const n = hrefs.length - (html.match(/class="amz-thumb"[^>]*href="https:\/\/www\.amazon\.co\.jp\//g) || []).length; // 商品画像のリンクは日によって有無が変わるので数えない
+  if (n) LINKS.pages++;
+  LINKS.links += n;
   for (const h of hrefs) if (!/[?&]tag=[a-z0-9-]+-22(&|")/.test(h.replace(/&amp;/g, '&'))) LINKS.untagged.push(rel);
 }
 function write(rel, html) {
@@ -459,11 +476,11 @@ ${ds.hideLife ? '' : `<tr><th>交換のめやす</th><td>${esc(lifeLabel(p))}<br
 ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 <tr><th>適用機種数</th><td>${p.models.length}機種</td></tr>
 </tbody></table>
-<div class="buy">
+${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
   ${p.noAmazon ? `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>` : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
   ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
-</div>
+</div>${amzThumb(maker.name, p) ? '</div><script src="/assets/amz-img.js" defer></script>' : ''}
 
 ${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]) => `<a href="${compareUrl(a, b)}">${a} と ${b} の違い</a>`).join('、')}</p>` : ''}
 ${pair ? `<h2 class="h2">${pair.id}（${esc(pair.typeLabel)}）との違い</h2>
@@ -1149,6 +1166,9 @@ function oldPartMap() {
 function assets() {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   for (const f of fs.readdirSync(path.join(ROOT, 'src'))) fs.copyFileSync(path.join(ROOT, 'src', f), path.join(OUT, 'assets', f));
+  // 商品画像のURL（20時間以内に取得したものがあるときだけ。無い日は作らない＝前日の分は配置時に消える）
+  if (AMZ_IMG) fs.writeFileSync(path.join(OUT, 'amz-img.json'), JSON.stringify({ exp: AMZ_IMG.exp, items: AMZ_IMG.items }));
+  console.log(AMZ_IMG ? `商品画像: ${Object.keys(AMZ_IMG.items).length}件（${new Date(AMZ_IMG.exp).toISOString()} まで表示）` : '商品画像: なし（取得していないか、20時間を過ぎた）');
   // src-root/ のファイル（favicon.svg・.htaccess・.kaedoki-site 等）は dist/ のルートへコピーする
   for (const f of fs.readdirSync(path.join(ROOT, 'src-root'))) { const src = path.join(ROOT, 'src-root', f); if (fs.statSync(src).isFile()) fs.copyFileSync(src, path.join(OUT, f)); }
   const index = [

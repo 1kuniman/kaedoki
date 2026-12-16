@@ -179,3 +179,12 @@ main{min-width:0}
   .tbl.parts td.act{flex-direction:column}
 }
 .h1-sub{display:block;font-size:14px;font-weight:400;color:var(--sub,#555);margin-top:4px}
+
+/* Amazonの商品画像（部品ページの購入エリア）。画面幅768px以上だけ。枠の大きさは固定（読み込み前後でずれない） */
+.amz-thumb{display:none}
+@media (min-width:768px){
+  .buy-wrap{display:flex;align-items:flex-start;gap:16px;margin:14px 0 6px}
+  .buy-wrap .buy{margin:0;flex:1;min-width:0}
+  .amz-thumb{display:flex;align-items:center;justify-content:center;flex:none;width:160px;height:160px;box-sizing:border-box;border:1px solid var(--line);background:#fff;overflow:hidden}
+  .amz-thumb img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+}

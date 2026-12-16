@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Amazonの商品画像URLは保存が24時間までのため、12時間ごとに取り直して作り直す（日本時間 0:17・12:17）
+  schedule:
+    - cron: '17 3,15 * * *'
 
 permissions:
   contents: read
@@ -39,10 +42,21 @@ jobs:
         with:
           node-version: '22'
 
+      # 失敗しても止めない（画像なしでビルド・公開する）。結果は実行ページの Summary に出る
+      - name: Amazonの商品画像URLを取得
+        if: steps.secrets.outputs.enabled == 'true'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          CREATORS_API_CLIENT_ID: ${{ secrets.CREATORS_API_CREDENTIAL_ID }}
+          CREATORS_API_CLIENT_SECRET: ${{ secrets.CREATORS_API_CREDENTIAL_SECRET }}
+        run: node scripts/amazon-images.mjs
+
       - name: Build site
         if: steps.secrets.outputs.enabled == 'true'
         run: |
-          node build.mjs
+          node build.mjs | tee build.log
+          grep '^商品画像' build.log >> "$GITHUB_STEP_SUMMARY" || true
           test -f dist/index.html
           test -f dist/.htaccess
           test -f dist/.kaedoki-site
@@ -79,3 +93,4 @@ jobs:
             --exclude 'cgi-bin/' \
             -e "$SSH" \
             dist/ "$SSH_USER@$SSH_HOST:$REMOTE_DIR/"
+          echo "配置：完了（$(date -u +%Y-%m-%dT%H:%MZ)、起動：${{ github.event_name }}）" >> "$GITHUB_STEP_SUMMARY"
