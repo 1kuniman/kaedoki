@@ -19,8 +19,8 @@
    "sharp-washer": 21
   }
  },
- "reflectedAt": null,
- "reflectedNote": "マージ後に記入",
+ "reflectedAt": "2026-12-19T19:14+09:00",
+ "reflectedNote": "PR #49 マージ（4fcca3f）→ Deploy to mixhost #32 成功（2026-12-19 19:11〜19:14 JST）。本番確認・GSCライブテストは未実施（このセッションから本番に届かない）",
  "treatmentUrls": [
   "/parts/2011170517/",
   "/parts/2011170530/",
