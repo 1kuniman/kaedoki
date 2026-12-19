@@ -146,6 +146,36 @@ function partNotesHtml(p) {
 <ul class="notes">${li}</ul>
 <p class="src">出典：${links}（${fmtDate(m.checked)}確認）</p>`;
 }
+// この部品について（固有情報。data-src/part-about.json、作り方は data-src/part-about-build.mjs）
+const PART_ABOUT = JSON.parse(fs.readFileSync(new URL('./data-src/part-about.json', import.meta.url), 'utf8')).items;
+const ABOUT_UPDATED = '2026-12-19';
+const aboutOf = (ds, p) => PART_ABOUT[ds.maker.id + '|' + p.id] || null;
+function aboutHtml(ds, p) {
+  const a = aboutOf(ds, p);
+  if (!a || !a.about.length) return '';
+  const li = a.about.map(x => `<li><strong>${esc(x.h)}</strong><br>${esc(x.t)}</li>`).join('');
+  return `<h2 class="h2">この部品について（メーカー公式の別売品情報から）</h2>
+<p class="sub">シャープ公式の別売オプション品に載っている内容から、この部品に関係することをまとめました。</p>
+<ul class="notes">${li}</ul>
+<p class="src">出典：${a.about_source.map(s => `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.name)}</a>（${fmtDate(s.checked)}確認）`).join('・')}</p>`;
+}
+// 同じシリーズの部品・同じ機種の他の部品（最大8件。固有情報を載せた部品だけ）
+function relatedHtml(ds, p) {
+  if (!aboutOf(ds, p)) return '';
+  const seriesOf = m => (ds.series || []).find(s => new RegExp(s.re).test(m));
+  const mySeries = new Set(p.models.map(m => (seriesOf(m) || {}).key));
+  const others = ds.parts.filter(q => q.id !== p.id && partIndex[q.id]);
+  const sameSeries = others.filter(q => q.kind === p.kind && q.models.some(m => mySeries.has((seriesOf(m) || {}).key)))
+    .map(q => ({ q, c: q.models.filter(m => p.models.includes(m)).length, n: q.models.filter(m => mySeries.has((seriesOf(m) || {}).key)).length })).sort((a, b) => b.c - a.c || b.n - a.n || a.q.id.localeCompare(b.q.id)).slice(0, 4).map(x => x.q);
+  const used = new Set(sameSeries.map(q => q.id));
+  const sameModel = others.filter(q => !used.has(q.id)).map(q => ({ q, n: q.models.filter(m => p.models.includes(m)).length })).filter(x => x.n)
+    .sort((a, b) => b.n - a.n || a.q.id.localeCompare(b.q.id)).slice(0, 8 - sameSeries.length).map(x => x.q);
+  if (!sameSeries.length && !sameModel.length) return '';
+  const li = q => `<li><a href="${partUrl(q.id)}">${q.id}</a> ${esc(q.name)}${q.typeLabel ? `<span class="sub">（${esc(q.typeLabel.split('、')[0].replace(/。$/, ''))}）</span>` : ''}</li>`;
+  return `<h2 class="h2">関連する部品</h2>
+${sameSeries.length ? `<h3 class="h3">同じシリーズの同じ種類の部品</h3><ul class="notes">${sameSeries.map(li).join('')}</ul>` : ''}
+${sameModel.length ? `<h3 class="h3">同じ機種で使う他の部品</h3><ul class="notes">${sameModel.map(li).join('')}</ul>` : ''}`;
+}
 const partIndex = Object.fromEntries(allParts.map(p => [p.id, p]));
 const sharedUse = {};
 for (const d of datasets) for (const p of d.parts.filter(p => p.shared)) {
@@ -490,7 +520,7 @@ ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 <tr><th>適用機種数</th><td>${p.models.length}機種</td></tr>
 </tbody></table>
 ${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
-  ${p.noAmazon ? (rakutenShops(maker.id, p).length ? '' : RAKUTEN.items[maker.id + '|' + p.id] && RAKUTEN.items[maker.id + '|' + p.id].amazonNone ? `<p class="sub stock-note">※Amazonと楽天には現在存在しておりません（Amazon ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].amazonCheckedAt || ds.checkedAt)}・楽天 ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].checkedAt || RAKUTEN.checkedAt)}確認）。購入先は、出典のメーカー公式ページで確認してください。</p>` : `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>`) : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>`}
+  ${p.noAmazon ? (rakutenShops(maker.id, p).length ? '' : RAKUTEN.items[maker.id + '|' + p.id] && RAKUTEN.items[maker.id + '|' + p.id].amazonNone ? `<p class="sub stock-note">※Amazonと楽天には現在存在しておりません（Amazon ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].amazonCheckedAt || ds.checkedAt)}・楽天 ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].checkedAt || RAKUTEN.checkedAt)}確認）。購入先は、出典のメーカー公式ページで確認してください。</p>` : `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>`) : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>${p.asin || ASINS[p.id] ? '' : '<p class="sub search-note">検索結果には互換品や別の商品が出る場合があります。品番と純正品の表記を確認してください。</p>'}`}
   ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
   ${(p.asin || ASINS[p.id]) && !p.noAmazon ? '' : rakutenHtml(maker.id, p)}
@@ -501,11 +531,11 @@ ${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]
 ${pair ? `<h2 class="h2">${pair.id}（${esc(pair.typeLabel)}）との違い</h2>
 <p>同じ機種で使える気化フィルターに、${p.type === 'care' ? '洗わずに捨てられる使い捨てタイプ' : '洗って長く使うお手入れタイプ'}の <a href="${partUrl(pair.id)}">${pair.id}</a>（${yen(pair.price)}・${esc(pair.life.label)}）があります。${p.noCost ? '' : '5シーズン使った場合の費用比較は<a href="/guide/dainichi-filter-cost/">こちら</a>。'}</p>` : ''}
 
-${partNotesHtml(p)}
+${partNotesHtml(p)}${aboutHtml(ds, p)}
 <h2 class="h2">適用機種一覧（${p.models.length}機種）</h2>
 <p class="sub">${p.listNote ? esc(p.listNote) : p.source ? 'メーカー直販サイトの適用機種表' : ds.sourceUrl ? `${esc(ds.sourceKind || 'メーカー総合カタログ')}の適用機種表` : '各機種の取扱説明書の記載'}を、シリーズ別に並べたものです。</p>
 ${grouped.map(g => `<h3 class="h3">${esc(g.name)}</h3><ul class="model-grid">${g.models.map(x => `<li><a href="${modelUrl(ds, x.id)}">${x.id}</a></li>`).join('')}</ul>`).join('')}
-${noPage.length ? `<h3 class="h3">その他の適用機種</h3><ul class="model-grid">${noPage.map(x => `<li><span>${x}</span></li>`).join('')}</ul>` : ''}
+${noPage.length ? `<h3 class="h3">その他の適用機種</h3><ul class="model-grid">${noPage.map(x => `<li><span>${x}</span></li>`).join('')}</ul>` : ''}${relatedHtml(ds, p)}
 
 ${(sharedUse[p.id] || []).map(u => `<h2 class="h2">${esc(u.ds.maker.name)} ${esc(u.ds.maker.category)}での適用機種（${u.p.models.length}機種）</h2>
 <p class="sub">${esc(u.ds.sourceName)}に、${p.id} が使える機種として載っているものです（${fmtDate(u.ds.checkedAt)}確認）。</p>
@@ -1211,7 +1241,7 @@ function seo(urls) {
     const d = datasets.find(d => u.startsWith(makerUrl(d)));
     return d ? d.maker.id : 'core';
   };
-  const dateOf = u => { const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
+  const dateOf = u => { const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   for (const u of urls) (groups[groupOf(u)] ||= []).push(u);
   fs.mkdirSync(path.join(OUT, 'sitemaps'), { recursive: true });

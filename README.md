@@ -169,3 +169,10 @@ Amazonで直リンクになっていない部品（検索リンク133件・出�
 - 計測：`src/track.js` が `affiliate_click`（network=rakuten、item=部品番号）も送る（既存の `outbound_shop_click` はそのまま）。
 - 開示：購入エリアに「当サイトはAmazonアソシエイト・楽天アフィリエイトに参加しています。」。フッター・プライバシーポリシーにも楽天を追記。
 
+
+## この部品について（固有情報・第1波）
+- `data-src/part-about.json`（`node data-src/part-about-build.mjs` で作る）：部品ごとの `about`（項目）・`about_source`（出典名・URL・確認日）・`about_category`（A＝公式の備考あり／B＝なし）
+- 書くのはメーカー公式の別売品データとサイトの部品データベースにある事実だけ。交換の目安は取扱説明書で確認したもの、販売終了は取得元の生産終了欄が立っているものだけ
+- 部品ページでは購入エリアの下（取扱説明書の記載の下）に「この部品について」、適用機種一覧の後に「関連する部品」（最大8件）
+- 品質ゲート：`node scripts/check-part-about.mjs`（ビルド後）。本文の完全一致・実データ3要素・出典・「最安」・価格・旧文言・120字
+- 効果判定の記録：`company/experiments/wave1-pr1.json`（処置群・対照群のURL、GA4基準値）
