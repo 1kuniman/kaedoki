@@ -17,8 +17,8 @@
    "sharp-washer": 21
   }
  },
- "reflectedAt": null,
- "reflectedNote": "本番反映日はマージ後に記入（Muse）",
+ "reflectedAt": "2026-12-19T10:45+09:00",
+ "reflectedNote": "PR #45 マージ（dc27b97）→ Deploy to mixhost #27 成功（2026-12-19 10:42〜10:45 JST）",
  "ga4Baseline": {
   "property": "566421654",
   "fetchedAt": "2026-12-19T10:32+09:00",
