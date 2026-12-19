@@ -3803,5 +3803,79 @@
    "ds": "sharp-washer",
    "url": "/parts/2103370562/"
   }
- ]
+ ],
+ "countDefinitions": {
+  "measured": "部品ページ（2,695ページ）の購入エリアの主ボタンで分類：Amazon直リンク914（/dp/）・Amazon検索リンク757（/s?k=）・ボタンなし1,026（noAmazon）。PR #45 の前後で同じ",
+  "brief": "指示書の 911・497・1,028 は別の数え方。497＝楽天照合（PR #42）の対象で、Creators API で確かめて純正の直リンクにできなかった部品（検索結果に部品番号の一致はあるが純正と確認できない133＋検索しても出品が出ない364）。1,028＝12/16 時点の出品なし（その後 AZ-G50F・AZ-G55F の2件が直リンクになり1,026）",
+  "difference": "757は「検索リンクを出している部品ページ」すべて。497 はそのうち楽天照合の対象にした部品で、757には amazonQuery で検索語を指定している部品や、楽天照合の対象外のデータセットの検索リンクも含む。注意書きは757ページすべてに付けた"
+ },
+ "production_verification": {
+  "by": "Muse（ブラウザ）",
+  "recordedAt": "2026-12-19",
+  "pages": [
+   {
+    "url": "https://kaedoki-navi.com/parts/3501101063/",
+    "models": 2,
+    "checkedAt": "2026-12-19T10:49〜10:50+09:00",
+    "result": "合格",
+    "detail": "この部品について・関連部品あり、旧文言なし、「※amazonと楽天には現在存在しておりません」の注記維持"
+   },
+   {
+    "url": "https://kaedoki-navi.com/parts/3501101064/",
+    "models": 2,
+    "checkedAt": "2026-12-19T10:49〜10:50+09:00",
+    "result": "合格",
+    "detail": "同上"
+   },
+   {
+    "url": "https://kaedoki-navi.com/parts/3501110001/",
+    "models": 1,
+    "checkedAt": "2026-12-19T10:49〜10:50+09:00",
+    "result": "合格",
+    "detail": "同上"
+   },
+   {
+    "url": "https://kaedoki-navi.com/parts/3501101005/",
+    "models": 9,
+    "checkedAt": "2026-12-19T10:49〜10:50+09:00",
+    "result": "合格",
+    "detail": "同上"
+   },
+   {
+    "url": "https://kaedoki-navi.com/parts/3501110026/",
+    "models": 9,
+    "checkedAt": "2026-12-19T10:49〜10:50+09:00",
+    "result": "合格",
+    "detail": "この部品について・関連部品あり、検索リンクの横に注意書きあり"
+   }
+  ],
+  "notFound": {
+   "url": "https://kaedoki-navi.com/parts/9999999999/",
+   "result": "404（「ページが見つかりません」ページ）",
+   "verdict": "合格"
+  },
+  "gscLiveTest": [
+   {
+    "url": "https://kaedoki-navi.com/parts/3501101063/",
+    "result": "URLはGoogleに登録できます・ページの可用性は問題なし・ページの取得 成功・インデックス登録を許可 はい・ユーザー指定の正規URL＝検査対象URL",
+    "soft404": false
+   },
+   {
+    "url": "https://kaedoki-navi.com/parts/3501110026/",
+    "result": "登録済み・ページの可用性は問題なし",
+    "soft404": false
+   },
+   {
+    "url": "https://kaedoki-navi.com/parts/3501110001/",
+    "result": "URLはGoogleに登録できます・ページの可用性は問題なし",
+    "soft404": false
+   }
+  ],
+  "verdict": "本番確認5件・404・GSCライブテスト3件すべて合格。ソフト404表示なし",
+  "notes": [
+   "3509350110・3509350134・3509350113 は本番で404。リポジトリのデータ・ビルド成果物・git履歴のどこにも出てこない番号で、部品ページを作ったことがない（回帰ではない）。サイト内からのリンクもない",
+   "処置群114件はすべて部品ページがあり、parts-sharp-healsio.xml に含まれ、lastmod 2026-12-19（ローカルのビルドで確認）",
+   "関連部品ブロックは処置群114件だけ。対照群909件のHTMLは PR #45 の前後で完全に同じ（対照群は出品なしの部品なので検索リンクの注意書きもない）。直リンク部品 3504160189・3509450049 に関連部品がないのは仕様どおり"
+  ]
+ }
 }
