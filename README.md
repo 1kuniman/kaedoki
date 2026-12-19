@@ -174,5 +174,6 @@ Amazonで直リンクになっていない部品（検索リンク133件・出�
 - `data-src/part-about.json`（`node data-src/part-about-build.mjs` で作る）：部品ごとの `about`（項目）・`about_source`（出典名・URL・確認日）・`about_category`（A＝公式の備考あり／B＝なし）
 - 書くのはメーカー公式の別売品データとサイトの部品データベースにある事実だけ。交換の目安は取扱説明書で確認したもの、販売終了は取得元の生産終了欄が立っているものだけ
 - 部品ページでは購入エリアの下（取扱説明書の記載の下）に「この部品について」、適用機種一覧の後に「関連する部品」（最大8件）
-- 品質ゲート：`node scripts/check-part-about.mjs`（ビルド後）。本文の完全一致・実データ3要素・出典・「最安」・価格・旧文言・120字
-- 効果判定の記録：`company/experiments/wave1-pr1.json`（処置群・対照群のURL、GA4基準値）
+- 品質ゲート：`node scripts/check-part-about.mjs`（ビルド後）。本文の完全一致・実データ3要素・出典・禁止表現（最安・No.1など）・価格・旧文言・120字
+- 対象：PR-1 ヘルシオ（出品なし全件）、PR-2 冷蔵庫（出品なしのうち適用機種5以下）。対象は `data-src/part-about-build.mjs` の CFG
+- 効果判定の記録：`company/experiments/wave1-pr1.json`（処置群・対照群のURL、GA4基準値）、`company/experiments/wave2-pr2.json`

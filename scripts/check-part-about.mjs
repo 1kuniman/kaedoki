@@ -26,7 +26,7 @@ for (const [k, v] of Object.entries(A)) {
   if (v.facts.length < 3) errs.push(`${k}: 部品固有の実データが${v.facts.length}要素`);
   if (!v.about_source.length || v.about_source.some(s => !s.name || !s.url || !/^\d{4}-\d{2}-\d{2}$/.test(s.checked || ''))) errs.push(`${k}: 出典（名前・URL・確認日）が欠けている`);
   for (const i of v.about) if (!['official', 'models', 'manual'].includes(i.src)) errs.push(`${k}: 出典のない文「${i.h}」`);
-  if (/最安/.test(body)) errs.push(`${k}: 「最安」`);
+  if (/最安|No\.?\s?1|ナンバーワン|一番|最高|業界初|必ず/.test(body)) errs.push(`${k}: 禁止表現`);
   if (/[¥￥]|\d円/.test(body)) errs.push(`${k}: 価格の記載`);
   if (body.includes(OLD)) errs.push(`${k}: 旧文言`);
   if (body.length < 120) errs.push(`${k}: ${body.length}字（120字未満）`);
@@ -51,7 +51,7 @@ const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDi
 for (const f of walk(DIST)) {
   const h = fs.readFileSync(f, 'utf8');
   if (h.includes(OLD)) { oldHits++; errs.push(`旧文言: ${path.relative(DIST, f)}`); }
-  if (f.endsWith('.html') && /最安/.test(h)) { cheapest++; errs.push(`「最安」: ${path.relative(DIST, f)}`); }
+  if (f.endsWith('.html') && /最安|No\.1|ナンバーワン/.test(h)) { cheapest++; errs.push(`禁止表現（最安・No.1）: ${path.relative(DIST, f)}`); }
 }
 for (const k of Object.keys(A)) {
   const id = k.split('|')[1];
