@@ -10,6 +10,11 @@
    "pr": "PR-2",
    "target": "sharp-fridge noAmazon のうち適用機種5以下（part-notes 済みを除く）",
    "generated": "2026-12-19"
+  },
+  {
+   "pr": "PR-3",
+   "target": "sharp-fridge noAmazon のうち適用機種6以上（part-notes 済みを除く）",
+   "generated": "2026-12-20"
   }
  ],
  "items": {
@@ -20586,6 +20591,4696 @@
     "同じ機種の部品"
    ],
    "len": 300
+  },
+  "sharp-fridge|2011170525": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011170525 は、シャープ公式の別売オプション品に「野菜ケースフタ」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-E〜Gの6機種（SJ-F501E・SJ-F502E・SJ-GT47D ほか3機種）、SJ-W〜Zの2機種（SJ-WX50D・SJ-WX50E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011170530 も同じ「野菜ケースフタ」ですが、使える機種は SJ-GA55E・SJ-WA55E で、2011170525 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011170530"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 229,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370167": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370167 は、シャープ公式の別売オプション品に「チルドケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-E〜Gの5機種（SJ-GA50E・SJ-GT47D・SJ-GT50D ほか2機種）、SJ-W〜Zの3機種（SJ-WA50E・SJ-WX50D・SJ-WX50E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011370170 も同じ「チルドケース」ですが、使える機種は SJ-GA55E・SJ-GX55D・SJ-GX55E ほか3機種 で、2011370167 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011370170"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 251,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370168": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370168 は、シャープ公式の別売オプション品に「冷凍ケース(上)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-E〜Gの5機種（SJ-GA50E・SJ-GT47D・SJ-GT50D ほか2機種）、SJ-W〜Zの3機種（SJ-WA50E・SJ-WX50D・SJ-WX50E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011370169 も同じ「冷凍ケース(上)」ですが、使える機種は SJ-GA55E・SJ-GX55D・SJ-GX55E ほか3機種 で、2011370168 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011370169"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 255,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370169": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370169 は、シャープ公式の別売オプション品に「冷凍ケース(上)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの3機種（SJ-GA55E・SJ-GX55D・SJ-GX55E）、SJ-W〜Zの3機種（SJ-WA55E・SJ-WX55D・SJ-WX55E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011370168 も同じ「冷凍ケース(上)」ですが、使える機種は SJ-GA50E・SJ-GT47D・SJ-GT50D ほか5機種 で、2011370169 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011370168"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 249,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370170": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370170 は、シャープ公式の別売オプション品に「チルドケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの3機種（SJ-GA55E・SJ-GX55D・SJ-GX55E）、SJ-W〜Zの3機種（SJ-WA55E・SJ-WX55D・SJ-WX55E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011370171 も同じ「チルドケース」ですが、使える機種は SJ-F501E・SJ-F502E で、2011370170 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011370171"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 230,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370172": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370172 は、シャープ公式の別売オプション品に「冷凍ケース(中)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は15機種で、SJ-A〜Dの2機種（SJ-AK31F・SJ-AK31G）、SJ-Pの13機種（SJ-PD28E・SJ-PD28F・SJ-PD28G ほか10機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281828 も同じ「冷凍ケース(中)」ですが、使える機種は SJ-C27E・SJ-PD27A・SJ-PD27B ほか4機種 で、2011370172 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281828"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 275,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370176": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370176 は、シャープ公式の別売オプション品に「チルドケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011370178 も同じ「チルドケース」ですが、使える機種は SJ-F501F・SJ-F502F・SJ-F503G ほか10機種 で、2011370176 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011370178"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 213,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2011370185": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2011370185 は、シャープ公式の別売オプション品に「冷凍ケース(上)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「縦・横仕切り付き」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は11機種で、SJ-E〜Gの2機種（SJ-GK46J・SJ-GK46K）、SJ-H〜Mの9機種（SJ-MF43M・SJ-MF43P・SJ-MF43R ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2011370184 も同じ「冷凍ケース(上)」ですが、使える機種は SJ-GK50J・SJ-GK50K で、2011370185 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2011370184"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 265,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2012160073": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2012160073 は、シャープ公式の別売オプション品に「調節あし」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は18機種で、SJ-14E・17E・23A・61SSRほかの4機種（SJ-15E8・SJ-15E9・SJ-18E8 ほか1機種）、SJ-A〜Dの8機種（SJ-D15G・SJ-D15GJ・SJ-D15H ほか5機種）、SJ-E〜Gの4機種（SJ-GD15G・SJ-GD15H・SJ-GD15P ほか1機種）、SJ-Pの2機種（SJ-PT32P・SJ-PT32R）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013010030 も同じ「調節あし」ですが、使える機種は SJ-AK31F・SJ-AK31G・SJ-PD28E ほか12機種 で、2012160073 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013010030"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 339,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013010030": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013010030 は、シャープ公式の別売オプション品に「調節あし」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「左右共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は15機種で、SJ-A〜Dの2機種（SJ-AK31F・SJ-AK31G）、SJ-Pの13機種（SJ-PD28E・SJ-PD28F・SJ-PD28G ほか10機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013010056 も同じ「調節あし」ですが、使える機種は SJ-F461E・SJ-F462D・SJ-F462E ほか18機種 で、2013010030 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013010056"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 269,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013010059": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013010059 は、シャープ公式の別売オプション品に「調節あし」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は36機種で、SJ-14E・17E・23A・61SSRほかの8機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか5機種）、SJ-A〜Dの16機種（SJ-C14D・SJ-C14E・SJ-C17D ほか13機種）、SJ-E〜Gの2機種（SJ-GD14D・SJ-GD14E）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013010056 も同じ「調節あし」ですが、使える機種は SJ-F461E・SJ-F462D・SJ-F462E ほか18機種 で、2013010059 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013010056"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 360,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013010066": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013010066 は、シャープ公式の別売オプション品に「調節あし」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「左右共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013010059 も同じ「調節あし」ですが、使える機種は SJ-14E2・SJ-14E3・SJ-14E5 ほか33機種 で、2013010066 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013010059"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 253,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013010075": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013010075 は、シャープ公式の別売オプション品に「調節あし」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は66機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）、SJ-E〜Gの21機種（SJ-F501E・SJ-F501F・SJ-F502E ほか18機種）、SJ-H〜Mの25機種（SJ-KB50M・SJ-MF43K・SJ-MF43M ほか22機種）、SJ-S〜Vの2機種（SJ-SF50M・SJ-SF50P）、SJ-W〜Zの12機種（SJ-WA50E・SJ-WA55E・SJ-WX50D ほか9機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013010082 も同じ「調節あし」ですが、使える機種は SJ-G35E2・SJ-G413G・SJ-G415H ほか46機種 で、2013010075 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013010082"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 380,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013010083": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013010083 は、シャープ公式の別売オプション品に「調節あし」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-14E・17E・23A・61SSRほかの2機種（SJ-14E7・SJ-17E7）、SJ-A〜Dの4機種（SJ-D14F・SJ-D14FJ・SJ-D17F ほか1機種）、SJ-E〜Gの1機種（SJ-GD14F）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013010082 も同じ「調節あし」ですが、使える機種は SJ-G35E2・SJ-G413G・SJ-G415H ほか46機種 で、2013010083 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013010082"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 272,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013370037": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013370037 は、シャープ公式の別売オプション品に「浄水フィルター」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-Pの3機種（SJ-PV40G・SJ-PV43G・SJ-PV43H）、SJ-S〜Vの3機種（SJ-SV40G・SJ-SV43G・SJ-SV50F）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013370070 も同じ「浄水フィルター」ですが、使える機種は SJ-HL37M・SJ-HL40M・SJ-HV42K ほか10機種 で、2013370037 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013370070"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2013370037 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 295,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013370070": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013370070 は、シャープ公式の別売オプション品に「浄水フィルター」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は13機種で、SJ-H〜Mの8機種（SJ-HL37M・SJ-HL40M・SJ-HV42K ほか5機種）、SJ-Pの3機種（SJ-PV37H・SJ-PV40H・SJ-PV43J）、SJ-S〜Vの2機種（SJ-SV37H・SJ-SV40H）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013370080 も同じ「浄水フィルター」ですが、使える機種は SJ-F450R・SJ-FS45R・SJ-PF45S ほか4機種 で、2013370070 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013370080"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2013370070 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 331,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2013370080": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2013370080 は、シャープ公式の別売オプション品に「浄水フィルター」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「代用品の給水タンク(2014210131)をご使用の場合は浄水フィルター(2013370093)をお買い求めください」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの2機種（SJ-F450R・SJ-FS45R）、SJ-Pの5機種（SJ-PF45S・SJ-PW31W・SJ-PW31X ほか2機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2013370086 も同じ「浄水フィルター」ですが、使える機種は SJ-ES41S・SJ-ES41T・SJ-ES41W ほか52機種 で、2013370080 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2013370086"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2013370080 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 375,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014030215": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014030215 は、シャープ公式の別売オプション品に「防音シート」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-Pの4機種（SJ-PV40G・SJ-PV43G・SJ-PV43H ほか1機種）、SJ-S〜Vの2機種（SJ-SV40G・SJ-SV43G）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014030213 も同じ「防音シート」ですが、使える機種は SJ-SV50F で、2014030215 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014030213"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 214,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014030254": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014030254 は、シャープ公式の別売オプション品に「防音シート」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は34機種で、SJ-E〜Gの3機種（SJ-F450R・SJ-F500R・SJ-FS45R）、SJ-H〜Mの11機種（SJ-HD46P・SJ-HD50P・SJ-HV42K ほか8機種）、SJ-Pの4機種（SJ-PF45S・SJ-PF50S・SJ-PV37H ほか1機種）、SJ-S〜Vの2機種（SJ-SV37H・SJ-SV40H）、SJ-W〜Zの14機種（SJ-XF44S・SJ-XF44T・SJ-XF47S ほか11機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014030215 も同じ「防音シート」ですが、使える機種は SJ-PV40G・SJ-PV43G・SJ-PV43H ほか3機種 で、2014030254 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014030215"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 371,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014030323": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014030323 は、シャープ公式の別売オプション品に「防音シート」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は14機種で、SJ-E〜Gの2機種（SJ-ES41S・SJ-ES41T）、SJ-H〜Mの9機種（SJ-HL37M・SJ-HL38P・SJ-HL40M ほか6機種）、SJ-Pの3機種（SJ-PW38T・SJ-PW42S・SJ-PW42T）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014030254 も同じ「防音シート」ですが、使える機種は SJ-F450R・SJ-F500R・SJ-FS45R ほか31機種 で、2014030323 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014030254"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 279,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014161513": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014161513 は、シャープ公式の別売オプション品に「製氷皿」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は61機種で、SJ-14E・17E・23A・61SSRほかの18機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか15機種）、SJ-A〜Dの22機種（SJ-C14D・SJ-C14E・SJ-C17D ほか19機種）、SJ-E〜Gの5機種（SJ-ES26Y・SJ-GD14C・SJ-GD14D ほか2機種）、SJ-Pの15機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか12機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014161508 も同じ「製氷皿」ですが、使える機種は SJ-55W・SJ-56S で、2014161513 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014161508"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 357,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014161529": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014161529 は、シャープ公式の別売オプション品に「製氷皿」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-14E・17E・23A・61SSRほかの6機種（SJ-23R・SJ-23S・SJ-23T ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014161513 も同じ「製氷皿」ですが、使える機種は SJ-14E2・SJ-14E3・SJ-14E5 ほか58機種 で、2014161529 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014161513"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 214,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014161549": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014161549 は、シャープ公式の別売オプション品に「フレッシュトレイ」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は16機種で、SJ-14E・17E・23A・61SSRほかの3機種（SJ-17E5・SJ-17E6・SJ-17E7）、SJ-A〜Dの7機種（SJ-C17D・SJ-C17E・SJ-D17D ほか4機種）、SJ-Pの6機種（SJ-PD14T・SJ-PD14W・SJ-PD14X ほか3機種）です。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種"
+   ],
+   "len": 209,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014161608": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014161608 は、シャープ公式の別売オプション品に「蒸発皿」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は43機種で、SJ-14E・17E・23A・61SSRほかの10機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか7機種）、SJ-A〜Dの20機種（SJ-C14D・SJ-C14E・SJ-C17D ほか17機種）、SJ-E〜Gの3機種（SJ-GD14D・SJ-GD14E・SJ-GD14F）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014161569 も同じ「蒸発皿」ですが、使える機種は SJ-H12B・SJ-H12D・SJ-H12W ほか2機種 で、2014161608 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014161569"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 364,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014161631": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014161631 は、シャープ公式の別売オプション品に「製氷皿」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は15機種で、SJ-W〜Zの15機種（SJ-W352E・SJ-W352F・SJ-W353G ほか12機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014161642 も同じ「製氷皿」ですが、使える機種は SJ-15E2・SJ-15E3・SJ-15E4 ほか43機種 で、2014161631 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014161642"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 207,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014210067": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014210067 は、シャープ公式の別売オプション品に「給水タンク」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-H〜Mの8機種（SJ-HL37M・SJ-HL40M・SJ-HV42K ほか5機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014210070 も同じ「給水タンク」ですが、使える機種は SJ-HL38P・SJ-HL42P・SJ-WS41P で、2014210067 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014210070"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2014210067 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 253,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014210096": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014210096 は、シャープ公式の別売オプション品に「給水タンク」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「代用品：給水タンク(2014210125)、※代用品は給水タンクの構成部品、浄水フィルターなどの形状が旧部品と異なりますが、そのままご使用いただけます」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は15機種で、SJ-E〜Gの1機種（SJ-GF50X）、SJ-Pの5機種（SJ-PF42W・SJ-PW38W・SJ-PW38X ほか2機種）、SJ-W〜Zの9機種（SJ-XF44W・SJ-XF44X・SJ-XF47W ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014210097 も同じ「給水タンク」ですが、使える機種は SJ-ES41W で、2014210096 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014210097"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2014210096 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 400,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014210147": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014210147 は、シャープ公式の別売オプション品に「給水タンク」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「浄水フィルター付き」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの1機種（SJ-FA46R）、SJ-H〜Mの5機種（SJ-MF43R・SJ-MF46R・SJ-MF51R ほか2機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014210144 も同じ「給水タンク」ですが、使える機種は SJ-PW46S・SJ-XW46P・SJ-XW46R で、2014210147 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014210144"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 259,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281615": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281615 は、シャープ公式の別売オプション品に「貯氷ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「防音シートは別売です」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-E〜Gの2機種（SJ-ES41S・SJ-ES41T）、SJ-H〜Mの5機種（SJ-KE38R・SJ-KE42R・SJ-KW38R ほか2機種）、SJ-Pの3機種（SJ-PW38T・SJ-PW42S・SJ-PW42T）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281606 も同じ「貯氷ケース」ですが、使える機種は SJ-F500R・SJ-KF46R・SJ-KF50R ほか1機種 で、2014281615 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281606"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 313,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281672": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281672 は、シャープ公式の別売オプション品に「冷凍ステンレストレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は14機種で、SJ-E〜Gの8機種（SJ-GA50E・SJ-GA55E・SJ-GT47D ほか5機種）、SJ-W〜Zの6機種（SJ-WA50E・SJ-WA55E・SJ-WX50D ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281799 も同じ「冷凍ステンレストレー」ですが、使える機種は SJ-P411D・SJ-W412D で、2014281672 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281799"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 251,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281726": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281726 は、シャープ公式の別売オプション品に「フレッシュケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は21機種で、SJ-14E・17E・23A・61SSRほかの5機種（SJ-17E2・SJ-17E3・SJ-17E5 ほか2機種）、SJ-A〜Dの10機種（SJ-C17D・SJ-C17E・SJ-D17A ほか7機種）、SJ-Pの6機種（SJ-PD14T・SJ-PD14W・SJ-PD14X ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281826 も同じ「フレッシュケース」ですが、使える機種は SJ-C27E・SJ-PD27A・SJ-PD27B ほか4機種 で、2014281726 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281826"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 315,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281759": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281759 は、シャープ公式の別売オプション品に「野菜うるおいシールボックス」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-E〜Gの7機種（SJ-GE35C・SJ-GE36D・SJ-GE36E ほか4機種）、SJ-S〜Vの1機種（SJ-TF49C）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281980 も同じ「野菜うるおいシールボックス」ですが、使える機種は SJ-G35E2・SJ-GE35F・SJ-GE35G ほか6機種 で、2014281759 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281980"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 247,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281767": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281767 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は11機種で、SJ-E〜Gの7機種（SJ-GE35C・SJ-GE36D・SJ-GE36E ほか4機種）、SJ-W〜Zの4機種（SJ-W351D・SJ-W351E・SJ-W352C ほか1機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281757 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-XF56W で、2014281767 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281757"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 238,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281769": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281769 は、シャープ公式の別売オプション品に「野菜小物ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの7機種（SJ-GE35C・SJ-GE36D・SJ-GE36E ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281774 も同じ「野菜小物ケース」ですが、使える機種は SJ-W351D・SJ-W351E・SJ-W352C ほか1機種 で、2014281769 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281774"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 214,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281778": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281778 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの4機種（SJ-F461E・SJ-F462D・SJ-F462E ほか1機種）、SJ-Pの1機種（SJ-P461D）、SJ-W〜Zの1機種（SJ-XF47W）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281767 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-GE35C・SJ-GE36D・SJ-GE36E ほか8機種 で、2014281778 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281767"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 256,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281780": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281780 は、シャープ公式の別売オプション品に「貯氷ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は38機種で、SJ-E〜Gの10機種（SJ-F461E・SJ-F462D・SJ-F462E ほか7機種）、SJ-Pの5機種（SJ-P461D・SJ-PF46C・SJ-PF47A ほか2機種）、SJ-S〜Vの2機種（SJ-TF49C・SJ-TF50B）、SJ-W〜Zの21機種（SJ-XF44A・SJ-XF44B・SJ-XF44W ほか18機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281787 も同じ「貯氷ケース」ですが、使える機種は SJ-GF50A・SJ-GF56X・SJ-GF60A ほか5機種 で、2014281780 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281787"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 332,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281789": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281789 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は40機種で、SJ-14E・17E・23A・61SSRほかの10機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか7機種）、SJ-A〜Dの20機種（SJ-C14D・SJ-C14E・SJ-C17D ほか17機種）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281798 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-P411D・SJ-W411E・SJ-W412D で、2014281789 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281798"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 332,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281790": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281790 は、シャープ公式の別売オプション品に「冷凍ケース(大)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は43機種で、SJ-14E・17E・23A・61SSRほかの10機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか7機種）、SJ-A〜Dの20機種（SJ-C14D・SJ-C14E・SJ-C17D ほか17機種）、SJ-E〜Gの3機種（SJ-GD14D・SJ-GD14E・SJ-GD14F）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281766 も同じ「冷凍ケース(大)」ですが、使える機種は SJ-GE36D で、2014281790 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281766"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 353,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281826": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281826 は、シャープ公式の別売オプション品に「フレッシュケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281841 も同じ「フレッシュケース」ですが、使える機種は SJ-C23E・SJ-D23B・SJ-D23C で、2014281826 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281841"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 225,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281827": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281827 は、シャープ公式の別売オプション品に「野菜ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281840 も同じ「野菜ケース」ですが、使える機種は SJ-C23E で、2014281827 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281840"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 203,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281828": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281828 は、シャープ公式の別売オプション品に「冷凍ケース(中)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281867 も同じ「冷凍ケース(中)」ですが、使える機種は SJ-F501E・SJ-F502E・SJ-GA50E ほか7機種 で、2014281828 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281867"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 234,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281830": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281830 は、シャープ公式の別売オプション品に「冷凍ケース(上)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281792 も同じ「冷凍ケース(上)」ですが、使える機種は SJ-XF56W で、2014281830 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281792"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 210,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281858": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281858 は、シャープ公式の別売オプション品に「貯氷ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「防音シートは別売です」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-W〜Zの10機種（SJ-XF44S・SJ-XF44T・SJ-XF47S ほか7機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281860 も同じ「貯氷ケース」ですが、使える機種は SJ-XF56S・SJ-XF60S で、2014281858 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281860"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 232,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281867": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281867 は、シャープ公式の別売オプション品に「冷凍ケース(中)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-E〜Gの7機種（SJ-F501E・SJ-F502E・SJ-GA50E ほか4機種）、SJ-W〜Zの3機種（SJ-WA50E・SJ-WX50D・SJ-WX50E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281888 も同じ「冷凍ケース(中)」ですが、使える機種は SJ-GA55E・SJ-GX55D・SJ-GX55E ほか3機種 で、2014281867 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281888"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 256,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281888": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281888 は、シャープ公式の別売オプション品に「冷凍ケース(中)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの3機種（SJ-GA55E・SJ-GX55D・SJ-GX55E）、SJ-W〜Zの3機種（SJ-WA55E・SJ-WX55D・SJ-WX55E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281897 も同じ「冷凍ケース(中)」ですが、使える機種は SJ-GT42D・SJ-GT42E で、2014281888 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281897"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 234,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281889": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281889 は、シャープ公式の別売オプション品に「野菜小物ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの3機種（SJ-GA55E・SJ-GX55D・SJ-GX55E）、SJ-W〜Zの3機種（SJ-WA55E・SJ-WX55D・SJ-WX55E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281849 も同じ「野菜小物ケース」ですが、使える機種は SJ-F461E・SJ-F462D・SJ-F462E ほか2機種 で、2014281889 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281849"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 247,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281893": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281893 は、シャープ公式の別売オプション品に「フリーケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は23機種で、SJ-14E・17E・23A・61SSRほかの5機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか2機種）、SJ-A〜Dの10機種（SJ-C14D・SJ-C14E・SJ-D14A ほか7機種）、SJ-E〜Gの4機種（SJ-GD14C・SJ-GD14D・SJ-GD14E ほか1機種）、SJ-Pの3機種（SJ-PD14A・SJ-PD14B・SJ-PD14Y）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281935 も同じ「フリーケース」ですが、使える機種は SJ-GA50E・SJ-GA55E・SJ-GE36D ほか10機種 で、2014281893 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281935"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 372,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281931": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281931 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は13機種で、SJ-E〜Gの7機種（SJ-F501E・SJ-F502E・SJ-GA50E ほか4機種）、SJ-H〜Mの1機種（SJ-KB50M）、SJ-S〜Vの1機種（SJ-SF50M）、SJ-W〜Zの4機種（SJ-WA50E・SJ-WX50D・SJ-WX50E ほか1機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281939 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-GA55E・SJ-GX55D・SJ-GX55E ほか3機種 で、2014281931 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281939"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 304,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281933": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281933 は、シャープ公式の別売オプション品に「野菜小物ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-E〜Gの7機種（SJ-F501E・SJ-F502E・SJ-GA50E ほか4機種）、SJ-W〜Zの3機種（SJ-WA50E・SJ-WX50D・SJ-WX50E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281957 も同じ「野菜小物ケース」ですが、使える機種は SJ-G413G・SJ-G415H・SJ-G417J ほか10機種 で、2014281933 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281957"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 255,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281939": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281939 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの3機種（SJ-GA55E・SJ-GX55D・SJ-GX55E）、SJ-W〜Zの3機種（SJ-WA55E・SJ-WX55D・SJ-WX55E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281931 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-F501E・SJ-F502E・SJ-GA50E ほか10機種 で、2014281939 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281931"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 250,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281941": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281941 は、シャープ公式の別売オプション品に「チルドステンレストレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は14機種で、SJ-E〜Gの8機種（SJ-GA50E・SJ-GA55E・SJ-GT47D ほか5機種）、SJ-W〜Zの6機種（SJ-WA50E・SJ-WA55E・SJ-WX50D ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281971 も同じ「チルドステンレストレー」ですが、使える機種は SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種 で、2014281941 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281971"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 268,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281954": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281954 は、シャープ公式の別売オプション品に「野菜ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-A〜Dの2機種（SJ-AK31F・SJ-AK31G）、SJ-Pの7機種（SJ-PD28E・SJ-PD28F・SJ-PD28G ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282001 も同じ「野菜ケース」ですが、使える機種は SJ-PD31H・SJ-PD31J で、2014281954 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282001"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 223,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281968": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281968 は、シャープ公式の別売オプション品に「冷凍ステンレストレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281799 も同じ「冷凍ステンレストレー」ですが、使える機種は SJ-P411D・SJ-W412D で、2014281968 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281799"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 205,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281970": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281970 は、シャープ公式の別売オプション品に「フリーケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281986 も同じ「フリーケース」ですが、使える機種は SJ-15E8・SJ-D15G・SJ-D15GJ ほか4機種 で、2014281970 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281986"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 210,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281971": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281971 は、シャープ公式の別売オプション品に「チルドステンレストレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281941 も同じ「チルドステンレストレー」ですが、使える機種は SJ-GA50E・SJ-GA55E・SJ-GT47D ほか11機種 で、2014281971 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281941"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 223,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281973": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281973 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は12機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）、SJ-E〜Gの3機種（SJ-F501F・SJ-F502F・SJ-F503G）、SJ-W〜Zの3機種（SJ-X504H・SJ-X506J・SJ-X508K）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281966 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-G35E2・SJ-GE35F・SJ-GE35G ほか15機種 で、2014281973 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281966"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 296,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281975": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281975 は、シャープ公式の別売オプション品に「野菜小物ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は19機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）、SJ-E〜Gの4機種（SJ-F501F・SJ-F502F・SJ-F503G ほか1機種）、SJ-H〜Mの1機種（SJ-KB50M）、SJ-S〜Vの2機種（SJ-SF50M・SJ-SF50P）、SJ-W〜Zの6機種（SJ-X500M・SJ-X502P・SJ-X504H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281963 も同じ「野菜小物ケース」ですが、使える機種は SJ-G35E2・SJ-GE35F・SJ-GE35G ほか15機種 で、2014281975 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281963"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 357,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281978": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281978 は、シャープ公式の別売オプション品に「冷凍ケース(上)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は15機種で、SJ-A〜Dの2機種（SJ-AF50H・SJ-AW50H）、SJ-E〜Gの4機種（SJ-F501F・SJ-F502F・SJ-F503G ほか1機種）、SJ-H〜Mの1機種（SJ-KB50M）、SJ-S〜Vの2機種（SJ-SF50M・SJ-SF50P）、SJ-W〜Zの6機種（SJ-X500M・SJ-X502P・SJ-X504H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281989 も同じ「冷凍ケース(上)」ですが、使える機種は SJ-FA46H・SJ-FA46K・SJ-FA46R ほか7機種 で、2014281978 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281989"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 343,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281979": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281979 は、シャープ公式の別売オプション品に「冷凍ケース(下)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は19機種で、SJ-A〜Dの6機種（SJ-AF50F・SJ-AF50G・SJ-AF50H ほか3機種）、SJ-E〜Gの4機種（SJ-F501F・SJ-F502F・SJ-F503G ほか1機種）、SJ-H〜Mの1機種（SJ-KB50M）、SJ-S〜Vの2機種（SJ-SF50M・SJ-SF50P）、SJ-W〜Zの6機種（SJ-X500M・SJ-X502P・SJ-X504H ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281934 も同じ「冷凍ケース(下)」ですが、使える機種は SJ-F501E・SJ-F502E で、2014281979 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281934"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 343,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281981": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281981 は、シャープ公式の別売オプション品に「チルドケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-E〜Gの9機種（SJ-G35E2・SJ-GE35F・SJ-GE35G ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281967 も同じ「チルドケース」ですが、使える機種は SJ-W352E・SJ-W352F・SJ-W353G ほか6機種 で、2014281981 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281967"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 212,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281984": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281984 は、シャープ公式の別売オプション品に「冷凍ケース(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は43機種で、SJ-14E・17E・23A・61SSRほかの12機種（SJ-15E2・SJ-15E3・SJ-15E4 ほか9機種）、SJ-A〜Dの22機種（SJ-D15G・SJ-D15GJ・SJ-D15H ほか19機種）、SJ-E〜Gの7機種（SJ-FA15R・SJ-GD15G・SJ-GD15H ほか4機種）、SJ-S〜Vの2機種（SJ-TD15R・SJ-TD18R）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281992 も同じ「冷凍ケース(小)」ですが、使える機種は SJ-FA46H・SJ-FA46K・SJ-FA46R ほか18機種 で、2014281984 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281992"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 352,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281989": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281989 は、シャープ公式の別売オプション品に「冷凍ケース(上)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-E〜Gの3機種（SJ-FA46H・SJ-FA46K・SJ-FA46R）、SJ-H〜Mの7機種（SJ-MF43K・SJ-MF46H・SJ-MF46J ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014281978 も同じ「冷凍ケース(上)」ですが、使える機種は SJ-AF50H・SJ-AW50H・SJ-F501F ほか12機種 で、2014281989 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014281978"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 257,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281990": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281990 は、シャープ公式の別売オプション品に「フレキシブルトレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は16機種で、SJ-E〜Gの4機種（SJ-FA46H・SJ-FA46K・SJ-GK46J ほか1機種）、SJ-H〜Mの12機種（SJ-MF43K・SJ-MF43M・SJ-MF46H ほか9機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282007 も同じ「フレキシブルトレー」ですが、使える機種は SJ-GK50J・SJ-GK50K・SJ-MF50J ほか1機種 で、2014281990 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282007"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 265,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014281994": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014281994 は、シャープ公式の別売オプション品に「野菜小物ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は14機種で、SJ-E〜Gの4機種（SJ-FA46H・SJ-FA46K・SJ-GK46J ほか1機種）、SJ-H〜Mの10機種（SJ-MF43K・SJ-MF43M・SJ-MF46H ほか7機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282011 も同じ「野菜小物ケース」ですが、使える機種は SJ-GK50J・SJ-GK50K・SJ-MF50J ほか1機種 で、2014281994 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282011"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 261,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282003": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282003 は、シャープ公式の別売オプション品に「チルドケース(うるおいチルドケース)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの2機種（SJ-GK46J・SJ-GK46K）、SJ-H〜Mの5機種（SJ-MF43K・SJ-MF46J・SJ-MF46K ほか2機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282005 も同じ「チルドケース(うるおいチルドケース)」ですが、使える機種は SJ-GK50J・SJ-GK50K・SJ-MF50J ほか1機種 で、2014282003 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282005"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 266,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282004": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282004 は、シャープ公式の別売オプション品に「作りおきケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの2機種（SJ-GK46J・SJ-GK46K）、SJ-H〜Mの5機種（SJ-MF43K・SJ-MF46J・SJ-MF46K ほか2機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282006 も同じ「作りおきケース」ですが、使える機種は SJ-GK50J・SJ-GK50K・SJ-MF50J ほか1機種 で、2014282004 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282006"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 244,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282040": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282040 は、シャープ公式の別売オプション品に「冷凍ケース(中)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-W〜Zの6機種（SJ-X370M・SJ-X371M・SJ-X372P ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282077 も同じ「冷凍ケース(中)」ですが、使える機種は SJ-FF50R・SJ-SF50P・SJ-X502P ほか1機種 で、2014282040 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282077"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 216,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282048": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282048 は、シャープ公式の別売オプション品に「チルドケース(うるおいチルドルーム)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-E〜Gの1機種（SJ-FA46R）、SJ-H〜Mの9機種（SJ-MF43M・SJ-MF43P・SJ-MF43R ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282052 も同じ「チルドケース(うるおいチルドルーム)」ですが、使える機種は SJ-MF51M・SJ-MF51P・SJ-MF51R で、2014282048 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282052"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 252,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282049": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282049 は、シャープ公式の別売オプション品に「作りおきケース(作りおきルーム)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は10機種で、SJ-E〜Gの1機種（SJ-FA46R）、SJ-H〜Mの9機種（SJ-MF43M・SJ-MF43P・SJ-MF43R ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282053 も同じ「作りおきケース(作りおきルーム)」ですが、使える機種は SJ-MF51M・SJ-MF51P・SJ-MF51R で、2014282049 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282053"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 248,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282067": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282067 は、シャープ公式の別売オプション品に「野菜小物ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの1機種（SJ-FA46R）、SJ-H〜Mの6機種（SJ-MF43P・SJ-MF43R・SJ-MF46P ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282070 も同じ「野菜小物ケース」ですが、使える機種は SJ-PW46S・SJ-XW46P・SJ-XW46R で、2014282067 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282070"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 229,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282084": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282084 は、シャープ公式の別売オプション品に「フレキシブルトレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は12機種で、SJ-E〜Gの1機種（SJ-FA46R）、SJ-H〜Mの11機種（SJ-MF43P・SJ-MF43R・SJ-MF46P ほか8機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282007 も同じ「フレキシブルトレー」ですが、使える機種は SJ-GK50J・SJ-GK50K・SJ-MF50J ほか1機種 で、2014282084 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282007"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 241,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2014282094": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2014282094 は、シャープ公式の別売オプション品に「貯氷ケース」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの1機種（SJ-FA46R）、SJ-H〜Mの5機種（SJ-MF43R・SJ-MF46R・SJ-MF51R ほか2機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2014282095 も同じ「貯氷ケース」ですが、使える機種は SJ-61SSR で、2014282094 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2014282095"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 207,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019451890": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019451890 は、シャープ公式の別売オプション品に「冷蔵棚」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-Pの4機種（SJ-PV40G・SJ-PV43G・SJ-PV43H ほか1機種）、SJ-S〜Vの2機種（SJ-SV40G・SJ-SV43G）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019451917 も同じ「冷蔵棚」ですが、使える機種は SJ-PV37H・SJ-SV37H で、2019451890 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019451917"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019451890 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 297,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452137": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452137 は、シャープ公式の別売オプション品に「ガラストレイ」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は35機種で、SJ-14E・17E・23A・61SSRほかの15機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか12機種）、SJ-A〜Dの10機種（SJ-D14A・SJ-D14B・SJ-D14C ほか7機種）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452136 も同じ「ガラストレイ」ですが、使える機種は SJ-14RC で、2019452137 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452136"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019452137 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 387,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452171": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452171 は、シャープ公式の別売オプション品に「たまごしきり」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は19機種で、SJ-E〜Gの13機種（SJ-F461E・SJ-F462D・SJ-F462E ほか10機種）、SJ-Pの5機種（SJ-P461D・SJ-PF46C・SJ-PF47A ほか2機種）、SJ-S〜Vの1機種（SJ-TF49C）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "SJ-F461E・SJ-F462D・SJ-F462E ほか3機種では、同じ「たまごしきり」に 2014281755 もあります。2014281755 には備考がありません。備考に使う場所（上下・左右など）の違いが書かれているときは、取り付ける場所と照らし合わせてください。",
+     "src": "official",
+     "ref": "2014281755"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 317,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452263": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452263 は、シャープ公式の別売オプション品に「たまごしきり」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの7機種（SJ-GE35C・SJ-GH36D・SJ-GT41B ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452268 も同じ「たまごしきり」ですが、使える機種は SJ-29W・SJ-55W・SJ-AK31F ほか19機種 で、2019452263 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452268"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 209,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452264": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452264 は、シャープ公式の別売オプション品に「冷蔵棚」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの7機種（SJ-GE35C・SJ-GE36D・SJ-GE36E ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452275 も同じ「冷蔵棚」ですが、使える機種は SJ-W351D・SJ-W351E・SJ-W352C ほか1機種 で、2019452264 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452275"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019452264 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 284,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452294": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452294 は、シャープ公式の別売オプション品に「冷蔵ガラス棚(大)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「ガラス製」「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-H〜Mの6機種（SJ-H12B・SJ-H12D・SJ-H12W ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "SJ-H12B の他の部品",
+     "t": "SJ-H12B の別売オプション品には、ほかに蒸発皿（2014161569）・製氷皿（2014161570）・野菜ケース（2014281902）・転倒防止ベルト（2本セット）（2019399339）など9点が載っています。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "同じ機種の部品"
+   ],
+   "len": 260,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452296": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452296 は、シャープ公式の別売オプション品に「冷蔵ガラス棚(小)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-H〜Mの8機種（SJ-H12B・SJ-H12D・SJ-H12W ほか5機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "SJ-H12B の他の部品",
+     "t": "SJ-H12B の別売オプション品には、ほかに蒸発皿（2014161569）・製氷皿（2014161570）・野菜ケース（2014281902）・転倒防止ベルト（2本セット）（2019399339）など9点が載っています。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "同じ機種の部品"
+   ],
+   "len": 225,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452341": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452341 は、シャープ公式の別売オプション品に「冷蔵ガラストレー」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-E〜Gの1機種（SJ-ES26Y）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019452341 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "生産終了"
+   ],
+   "len": 233,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452342": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452342 は、シャープ公式の別売オプション品に「たまごしきり」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は17機種で、SJ-14E・17E・23A・61SSRほかの8機種（SJ-14E5・SJ-14E6・SJ-14E7 ほか5機種）、SJ-A〜Dの2機種（SJ-C23E・SJ-C27E）、SJ-E〜Gの1機種（SJ-ES26Y）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452312 も同じ「たまごしきり」ですが、使える機種は SJ-PF42W で、2019452342 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452312"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019452342 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 343,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452343": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452343 は、シャープ公式の別売オプション品に「冷蔵シキリ棚」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019452343 は「生産終了」と表示されています。",
+     "src": "official"
+    },
+    {
+     "h": "SJ-C27E の他の部品",
+     "t": "SJ-C27E の別売オプション品には、ほかに調節あし（2013010066）・製氷皿（2014161513）・フレッシュケース（2014281826）・野菜ケース（2014281827）など13点が載っています。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "生産終了",
+    "同じ機種の部品"
+   ],
+   "len": 288,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452344": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452344 は、シャープ公式の別売オプション品に「調湿カバー(野菜ケースカバー)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-Pの5機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか2機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019452344 は「生産終了」と表示されています。",
+     "src": "official"
+    },
+    {
+     "h": "SJ-C27E の他の部品",
+     "t": "SJ-C27E の別売オプション品には、ほかに調節あし（2013010066）・製氷皿（2014161513）・フレッシュケース（2014281826）・野菜ケース（2014281827）など13点が載っています。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "生産終了",
+    "同じ機種の部品"
+   ],
+   "len": 297,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452365": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452365 は、シャープ公式の別売オプション品に「冷蔵ガラス棚(ガラストレイ)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-14E・17E・23A・61SSRほかの3機種（SJ-23A・SJ-23X・SJ-23Y）、SJ-A〜Dの3機種（SJ-C23E・SJ-D23B・SJ-D23C）です。",
+     "src": "models"
+    },
+    {
+     "h": "SJ-23A の他の部品",
+     "t": "SJ-23A の別売オプション品には、ほかに製氷皿（2014161499）・転倒防止ベルト（2本セット）（2019399339）・ボトルポケット（2019561054）・冷蔵ドアポケット（2019569391）など5点が載っています。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "同じ機種の部品"
+   ],
+   "len": 308,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452420": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452420 は、シャープ公式の別売オプション品に「冷蔵棚」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「ガラス製」「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は11機種で、SJ-E〜Gの10機種（SJ-GT47A・SJ-GT47B・SJ-GT47D ほか7機種）、SJ-W〜Zの1機種（SJ-WX50D）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452470 も同じ「冷蔵棚」ですが、使える機種は SJ-GA55E・SJ-GT55B・SJ-GT55C ほか5機種 で、2019452420 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452470"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 264,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452470": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452470 は、シャープ公式の別売オプション品に「冷蔵棚」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「ガラス製」「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-E〜Gの5機種（SJ-GA55E・SJ-GT55B・SJ-GT55C ほか2機種）、SJ-W〜Zの3機種（SJ-WA55E・SJ-WX55D・SJ-WX55E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452479 も同じ「冷蔵棚」ですが、使える機種は SJ-GT41B・SJ-GT42C・SJ-GT42D ほか1機種 で、2019452470 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452479"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 280,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452557": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452557 は、シャープ公式の別売オプション品に「冷蔵ガラストレー(ガラス棚)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-A〜Dの2機種（SJ-AK31F・SJ-AK31G）、SJ-Pの7機種（SJ-PD28E・SJ-PD28F・SJ-PD28G ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452628 も同じ「冷蔵ガラストレー(ガラス棚)」ですが、使える機種は SJ-PD28J・SJ-PD31J で、2019452557 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452628"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 270,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019452563": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019452563 は、シャープ公式の別売オプション品に「冷蔵棚」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は11機種で、SJ-E〜Gの2機種（SJ-G413G・SJ-GW41F）、SJ-Pの2機種（SJ-P411D・SJ-PF42W）、SJ-W〜Zの7機種（SJ-W411E・SJ-W411F・SJ-W412D ほか4機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019452574 も同じ「冷蔵棚」ですが、使える機種は SJ-G35E2・SJ-GE35F・SJ-GE35G ほか15機種 で、2019452563 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019452574"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 295,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019560679": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019560679 は、シャープ公式の別売オプション品に「小物ポケット(大)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-E〜Gの2機種（SJ-ES41S・SJ-ES41T）、SJ-H〜Mの4機種（SJ-HV47M・SJ-HV51M・SJ-KE38R ほか1機種）、SJ-Pの1機種（SJ-PV40G）、SJ-S〜Vの2機種（SJ-SV40G・SJ-SV43G）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019560859 も同じ「小物ポケット(大)」ですが、使える機種は SJ-HL37M・SJ-HL38P・SJ-HL40M ほか1機種 で、2019560679 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019560859"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019560679 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 375,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019560805": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019560805 は、シャープ公式の別売オプション品に「ボトルポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの2機種（SJ-ES41S・SJ-ES41T）、SJ-H〜Mの3機種（SJ-HL42P・SJ-KE38R・SJ-KE42R）、SJ-Pの1機種（SJ-PW42T）、SJ-W〜Zの1機種（SJ-WA38C）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "SJ-HL42Pでは、同じ「ボトルポケット」に 2019560858 もあります。2019560858 には備考がありません。備考に使う場所（上下・左右など）の違いが書かれているときは、取り付ける場所と照らし合わせてください。",
+     "src": "official",
+     "ref": "2019560858"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019560805 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 341,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019560937": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019560937 は、シャープ公式の別売オプション品に「小物ポケット(左)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-14E・17E・23A・61SSRほかの6機種（SJ-23S・SJ-23T・SJ-23W ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019560929 も同じ「小物ポケット(左)」ですが、使える機種は SJ-XF44T で、2019560937 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019560929"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 204,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561004": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561004 は、シャープ公式の別売オプション品に「ボトルポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は23機種で、SJ-14E・17E・23A・61SSRほかの9機種（SJ-14E2・SJ-14E3・SJ-14T ほか6機種）、SJ-A〜Dの4機種（SJ-D14A・SJ-D14B・SJ-D17A ほか1機種）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561035 も同じ「ボトルポケット」ですが、使える機種は SJ-H12W・SJ-H12Y で、2019561004 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561035"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561004 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 364,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561005": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561005 は、シャープ公式の別売オプション品に「冷蔵小物ポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は49機種で、SJ-14E・17E・23A・61SSRほかの15機種（SJ-14E2・SJ-14E3・SJ-14E5 ほか12機種）、SJ-A〜Dの20機種（SJ-C14D・SJ-C14E・SJ-C17D ほか17機種）、SJ-E〜Gの4機種（SJ-GD14C・SJ-GD14D・SJ-GD14E ほか1機種）、SJ-Pの9機種（SJ-PD14A・SJ-PD14B・SJ-PD14T ほか6機種）、SJ-S〜Vの1機種（SJ-T14E）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561034 も同じ「冷蔵小物ポケット」ですが、使える機種は SJ-H12W・SJ-H12Y で、2019561005 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561034"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561005 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 416,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561023": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561023 は、シャープ公式の別売オプション品に「ボトルポケット(右)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は15機種で、SJ-E〜Gの6機種（SJ-F461E・SJ-F462D・SJ-F462E ほか3機種）、SJ-Pの5機種（SJ-P461D・SJ-PF46C・SJ-PF47A ほか2機種）、SJ-W〜Zの4機種（SJ-XF44A・SJ-XF44Y・SJ-XF47A ほか1機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561031 も同じ「ボトルポケット(右)」ですが、使える機種は SJ-PF42W で、2019561023 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561031"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 285,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561025": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561025 は、シャープ公式の別売オプション品に「小物ポケット(左)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は24機種で、SJ-E〜Gの15機種（SJ-F461E・SJ-F462D・SJ-F462E ほか12機種）、SJ-Pの6機種（SJ-P461D・SJ-PF42W・SJ-PF46C ほか3機種）、SJ-S〜Vの1機種（SJ-TF49C）、SJ-W〜Zの2機種（SJ-XF47W・SJ-XF47Y）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561012 も同じ「小物ポケット(左)」ですが、使える機種は SJ-GF60W で、2019561025 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561012"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 320,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561026": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561026 は、シャープ公式の別売オプション品に「ボトルポケット(左)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は25機種で、SJ-E〜Gの15機種（SJ-F461E・SJ-F462D・SJ-F462E ほか12機種）、SJ-Pの6機種（SJ-P461D・SJ-PF42W・SJ-PF46C ほか3機種）、SJ-S〜Vの1機種（SJ-TF49C）、SJ-W〜Zの3機種（SJ-XF44W・SJ-XF47A・SJ-XF50Y）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561015 も同じ「ボトルポケット(左)」ですが、使える機種は SJ-GF60W・SJ-XF56T で、2019561026 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561015"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 311,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561045": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561045 は、シャープ公式の別売オプション品に「ボトルポケット(右)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は7機種で、SJ-E〜Gの4機種（SJ-GF50A・SJ-GF50B・SJ-GF50X ほか1機種）、SJ-S〜Vの1機種（SJ-TF49C）、SJ-W〜Zの2機種（SJ-XF47X・SJ-XF50Y）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561043 も同じ「ボトルポケット(右)」ですが、使える機種は SJ-GF56X・SJ-GF60A・SJ-GF60B ほか2機種 で、2019561045 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561043"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561045 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 320,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561046": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561046 は、シャープ公式の別売オプション品に「小物ポケット(右)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの4機種（SJ-GF50A・SJ-GF50B・SJ-GF50X ほか1機種）、SJ-S〜Vの1機種（SJ-TF49C）、SJ-W〜Zの1機種（SJ-XF47X）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561044 も同じ「小物ポケット(右)」ですが、使える機種は SJ-GF56X・SJ-GF60A・SJ-GF60B ほか2機種 で、2019561046 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561044"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561046 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 338,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561054": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561054 は、シャープ公式の別売オプション品に「ボトルポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-14E・17E・23A・61SSRほかの3機種（SJ-23A・SJ-23X・SJ-23Y）、SJ-A〜Dの3機種（SJ-C23E・SJ-D23B・SJ-D23C）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561055 も同じ「ボトルポケット」ですが、使える機種は SJ-D23D・SJ-D23E・SJ-D23F ほか2機種 で、2019561054 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561055"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561054 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 329,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561071": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561071 は、シャープ公式の別売オプション品に「小物ポケット(左)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-E〜Gの6機種（SJ-GT47A・SJ-GT47B・SJ-GT50A ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561025 も同じ「小物ポケット(左)」ですが、使える機種は SJ-F461E・SJ-F462D・SJ-F462E ほか21機種 で、2019561071 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561025"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561071 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 297,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561072": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561072 は、シャープ公式の別売オプション品に「小物ポケット(右)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-E〜Gの9機種（SJ-GT47A・SJ-GT47B・SJ-GT48C ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561046 も同じ「小物ポケット(右)」ですが、使える機種は SJ-GF50A・SJ-GF50B・SJ-GF50X ほか3機種 で、2019561072 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561046"
+    },
+    {
+     "h": "販売終了",
+     "t": "シャープ公式の冷蔵庫 別売オプション品で、2019561072 は「生産終了」と表示されています。",
+     "src": "official"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番",
+    "生産終了"
+   ],
+   "len": 296,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561073": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561073 は、シャープ公式の別売オプション品に「ボトルポケット(左)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-E〜Gの9機種（SJ-GT47A・SJ-GT47B・SJ-GT48C ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561026 も同じ「ボトルポケット(左)」ですが、使える機種は SJ-F461E・SJ-F462D・SJ-F462E ほか22機種 で、2019561073 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561026"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 221,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561074": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561074 は、シャープ公式の別売オプション品に「ボトルポケット(右)」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は9機種で、SJ-E〜Gの9機種（SJ-GT47A・SJ-GT47B・SJ-GT48C ほか6機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561045 も同じ「ボトルポケット(右)」ですが、使える機種は SJ-GF50A・SJ-GF50B・SJ-GF50X ほか4機種 で、2019561074 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561045"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 220,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561103": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561103 は、シャープ公式の別売オプション品に「冷蔵ボトルポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は26機種で、SJ-14E・17E・23A・61SSRほかの6機種（SJ-14E5・SJ-14E6・SJ-14E7 ほか3機種）、SJ-A〜Dの16機種（SJ-C14D・SJ-C14E・SJ-C17D ほか13機種）、SJ-E〜Gの4機種（SJ-GD14C・SJ-GD14D・SJ-GD14E ほか1機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019560807 も同じ「冷蔵ボトルポケット」ですが、使える機種は SJ-14R・SJ-14RC・SJ-14S で、2019561103 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019560807"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 310,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019561126": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019561126 は、シャープ公式の別売オプション品に「スパイスポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は6機種で、SJ-W〜Zの6機種（SJ-WA50E・SJ-WA55E・SJ-WX50D ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019561142 も同じ「スパイスポケット」ですが、使える機種は SJ-AF50F・SJ-AF50G・SJ-AF50H ほか22機種 で、2019561126 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019561142"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 246,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019569386": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019569386 は、シャープ公式の別売オプション品に「冷蔵ボトルポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は30機種で、SJ-14E・17E・23A・61SSRほかの10機種（SJ-15E2・SJ-15E3・SJ-15E4 ほか7機種）、SJ-A〜Dの12機種（SJ-D15H・SJ-D15HJ・SJ-D15J ほか9機種）、SJ-E〜Gの6機種（SJ-FA15R・SJ-GD15H・SJ-GD15J ほか3機種）、SJ-S〜Vの2機種（SJ-TD15R・SJ-TD18R）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019569378 も同じ「冷蔵ボトルポケット」ですが、使える機種は SJ-15E8・SJ-18E8・SJ-D15G ほか10機種 で、2019569386 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019569378"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 350,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019569391": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019569391 は、シャープ公式の別売オプション品に「冷蔵ドアポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "公式の備考",
+     "t": "別売オプション品の備考欄には「上下共通」と書かれています。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は14機種で、SJ-14E・17E・23A・61SSRほかの3機種（SJ-23A・SJ-23X・SJ-23Y）、SJ-A〜Dの4機種（SJ-C23E・SJ-C27E・SJ-D23B ほか1機種）、SJ-E〜Gの1機種（SJ-ES26Y）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "A",
+   "facts": [
+    "部品番号",
+    "品名",
+    "公式の備考",
+    "対応機種"
+   ],
+   "len": 256,
+   "updated": "2026-12-20"
+  },
+  "sharp-fridge|2019569392": {
+   "about": [
+    {
+     "h": "公式の品名",
+     "t": "2019569392 は、シャープ公式の別売オプション品に「ボトルポケット」として載っている部品です（入数1個）。",
+     "src": "official"
+    },
+    {
+     "h": "使える機種",
+     "t": "使える機種は8機種で、SJ-A〜Dの1機種（SJ-C27E）、SJ-E〜Gの1機種（SJ-ES26Y）、SJ-Pの6機種（SJ-PD27A・SJ-PD27B・SJ-PD27C ほか3機種）です。",
+     "src": "models"
+    },
+    {
+     "h": "似た品番との違い",
+     "t": "品番が近い 2019569390 も同じ「ボトルポケット」ですが、使える機種は SJ-AK31F・SJ-AK31G・SJ-PD28E ほか12機種 で、2019569392 と共通の機種はありません。",
+     "src": "official",
+     "ref": "2019569390"
+    }
+   ],
+   "about_source": [
+    {
+     "name": "シャープ 冷蔵庫 別売オプション品",
+     "url": "https://jp.sharp/support/refrigerator/option.html",
+     "checked": "2026-12-05"
+    },
+    {
+     "name": "シャープ 各機種の別売オプション品（機種別の検索結果）",
+     "url": "https://jp.sharp/support/refrigerator/option_result.html",
+     "checked": "2026-12-05"
+    }
+   ],
+   "about_category": "B",
+   "facts": [
+    "部品番号",
+    "品名",
+    "対応機種",
+    "似た品番"
+   ],
+   "len": 254,
+   "updated": "2026-12-20"
   }
  }
 }

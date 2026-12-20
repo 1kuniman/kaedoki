@@ -15,11 +15,14 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rd = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
 const NOTES = rd('data-src/part-notes.json');
 const out = {};
-// 対象のデータセット。PR-1：ヘルシオ（出品なし全件）、PR-2：冷蔵庫（出品なしのうち適用機種5以下）
+// 対象のデータセット。PR-1：ヘルシオ（出品なし全件）、PR-2：冷蔵庫（出品なしのうち適用機種5以下）、PR-3：冷蔵庫（出品なしのうち適用機種6以上）
 const CFG = [
   { id: 'sharp-healsio', tsv: 'data-src/sharp-healsio-options.tsv', modelUrl: 'https://jp.sharp/support/healsio/option_result.html', filter: () => true, pr: 'PR-1',
     similarTail: '本体色によって部品番号が違うことがあるので、形名の末尾の色記号と備考を照らし合わせてください。' },
   { id: 'sharp-fridge', tsv: 'data-src/sharp-fridge-options.tsv', modelUrl: 'https://jp.sharp/support/refrigerator/option_result.html', filter: p => p.models.length <= 5, pr: 'PR-2',
+    similarTail: '備考に使う場所（上下・左右など）の違いが書かれているときは、取り付ける場所と照らし合わせてください。' },
+  // PR-3（2026-12-20）：冷蔵庫の残り（出品なしのうち適用機種6以上）。サイトマップの lastmod は updated の日付
+  { id: 'sharp-fridge', tsv: 'data-src/sharp-fridge-options.tsv', modelUrl: 'https://jp.sharp/support/refrigerator/option_result.html', filter: p => p.models.length > 5, pr: 'PR-3', updated: '2026-12-20',
     similarTail: '備考に使う場所（上下・左右など）の違いが書かれているときは、取り付ける場所と照らし合わせてください。' },
 ];
 for (const cfg of CFG) {
@@ -85,8 +88,9 @@ for (const p of targets) {
   }
   // 5. 販売終了（取得元の生産終了欄が立っているときだけ）
   if (eol[p.id]) { items.push({ h: '販売終了', t: `シャープ公式の${ds.sourceName.replace(/^シャープ /, '')}で、${p.id} は「生産終了」と表示されています。`, src: 'official' }); facts.add('生産終了'); }
-  // 6. 同じ機種で使う他の部品（使える機種が5機種以下のとき、最初の機種について）
-  if (ms.length <= 5) {
+  // 6. 同じ機種で使う他の部品（使える機種が5機種以下のとき、最初の機種について）。
+  //    PR-3（適用機種6以上）では、ここまでの本文が200字に届かないときだけ同じ形で足す
+  if (ms.length <= 5 || (cfg.pr === 'PR-3' && items.map(i => i.t).join('').length < 200)) {
     const others = parts.filter(q => q.id !== p.id && q.models.includes(ms[0]));
     if (others.length) { items.push({ h: `${ms[0]} の他の部品`, t: `${ms[0]} の別売オプション品には、ほかに${others.map(q => `${q.name}（${q.id}）`).slice(0, 4).join('・')}${others.length > 4 ? `など${others.length}点` : ''}が載っています。`, src: 'models' }); facts.add('同じ機種の部品'); }
   }
@@ -97,13 +101,14 @@ for (const p of targets) {
     about_category: np.length ? 'A' : 'B',
     facts: [...facts],
     len: t.length,
+    ...(cfg.updated ? { updated: cfg.updated } : {}),
   };
 }
 
 }
 fs.writeFileSync(path.join(ROOT, 'data-src/part-about.json'), JSON.stringify({
   _説明: '部品ページの「この部品について」。メーカー公式の別売オプション品データとサイトの部品データベースにある事実だけ（作り方は data-src/part-about-build.mjs）。about_category：A＝公式の備考（色・組み合わせ）あり、B＝備考なし。',
-  wave: [{ pr: 'PR-1', target: 'sharp-healsio noAmazon（part-notes 済みを除く）', generated: '2026-12-19' }, { pr: 'PR-2', target: 'sharp-fridge noAmazon のうち適用機種5以下（part-notes 済みを除く）', generated: '2026-12-19' }],
+  wave: [{ pr: 'PR-1', target: 'sharp-healsio noAmazon（part-notes 済みを除く）', generated: '2026-12-19' }, { pr: 'PR-2', target: 'sharp-fridge noAmazon のうち適用機種5以下（part-notes 済みを除く）', generated: '2026-12-19' }, { pr: 'PR-3', target: 'sharp-fridge noAmazon のうち適用機種6以上（part-notes 済みを除く）', generated: '2026-12-20' }],
   items: out,
 }, null, 1) + '\n');
 const lens = Object.values(out).map(v => v.len).sort((a, b) => a - b);
