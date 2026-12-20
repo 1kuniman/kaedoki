@@ -473,7 +473,7 @@ ${partRows}
 <p class="sub">${hasPrice ? (ds.priceLabel ? `${priceLabel}は${esc(ds.sourceKind || 'メーカーカタログ')}記載の税込価格です。` : '直販価格はメーカー直販サイトの税込価格です。') : ''}Amazonの価格は出品者によって変わります。</p>
 
 ${(MODEL_DS[m.id] || []).filter(d => d !== ds).map(d => `<p>${m.id} は「${esc(d.maker.name)} ${esc(d.maker.category)}」の資料にも載っています。そちらに載っている部品は → <a href="${modelUrl(d, m.id)}">${esc(d.maker.category)}としての ${m.id} のページ</a></p>`).join('')}
-${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}
+${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}${extraGuideLink(ds, ps)}
 
 <h2 class="h2">買う前に確認すること</h2>
 <ul class="notes">
@@ -556,7 +556,7 @@ function makerPage(ds) {
 <h1 class="h1">${ds.makerH1 ? esc(ds.makerH1) : `${esc(maker.name)} ${esc(maker.category)}の交換${pw} 機種別一覧`}</h1>
 <p class="lead">${ds.modelList.length}機種を収録。形名を選ぶと、その機種に合う交換部品の部品番号${ds.hideLife ? 'と価格' : 'と交換のめやす'}が表示されます。</p>
 ${datasets.filter(d => d !== ds && d.maker.name === maker.name).map(d => `<p class="sub">${esc(maker.name)}の${esc(d.maker.category)}（${d.modelList.length}機種）は → <a href="${makerUrl(d)}">${esc(maker.name)} ${esc(d.maker.category)}の交換${(d.partWord || 'フィルター').replace(/^交換/, '')}一覧</a></p>`).join('')}
-${guideLink(ds)}${pickGuideLink(ds)}
+${guideLink(ds)}${pickGuideLink(ds)}${extraGuideLink(ds, null)}
 ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多い順）`, `${esc(maker.name)}の${esc(maker.category)}で、適用機種の多い純正部品です。自分の機種に合うかは、下の一覧から型番を選んで確認してください。`)}
 <div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
@@ -920,6 +920,12 @@ Object.assign(LIFE_GUIDES, {
     lead: 'ダイソンは、空気清浄機のフィルターは本体やアプリが交換時期を知らせ、掃除機のフィルターは洗って使うとしています。バッテリーは運転時間が短くなったときが交換の目安です。ダイソン公式の情報から、交換の目安と品番を一覧にしました。',
   },
 });
+// 取扱説明書から作ったガイド（2026-12-21）への入口。機種ページは該当する部品がある機種だけ、メーカー一覧ページは常に出す
+const extraGuideLink = (ds, ps) => {
+  if (ds.maker.id === 'sharp-fridge' && (!ps || ps.some(p => p.name === '調節あし'))) return '<p>ドアが下がった・本体が傾くときの調節あしの調整は → <a href="/guide/sharp-fridge-door-adjust/">冷蔵庫のドアの調整と調節あしの部品番号</a></p>';
+  if (ds.maker.id === 'sharp-healsio' && (!ps || ps.some(p => p.kind === 'wtank'))) return '<p>水タンクは本体色で部品番号が違うことがあります。→ <a href="/guide/healsio-water-tank/">ヘルシオの水タンクの選び方とお手入れ</a></p>';
+  return '';
+};
 const guideLink = ds => { const g = LIFE_GUIDES[ds.maker.id]; return g ? `<p>${esc(ds.maker.name)}の${esc(ds.maker.category)}の交換時期をまとめて見るなら → <a href="${g.url}">${esc(g.h1)}</a></p>` : ''; };
 
 function lifeGuide(ds) {
@@ -1070,6 +1076,60 @@ ${buyBox(ds, topPartsOf(ds, 6), 'よく使われる交換フィルター（使�
   });
 }
 
+// ── 取扱説明書の記載から作るガイド（2026-12-21）。書くのは data-src/part-notes.json に載せ済みの取扱説明書の記載（ページ番号つき）と、部品データベースの事実だけ
+const noteLi = (it, model) => `<li><strong>${esc(it.h)}</strong><br>${esc(it.t)}${it.p ? `<span class="sub">（${esc(model)} 取扱説明書 ${esc(it.p)}ページ）</span>` : '<span class="sub">（シャープ公式の別売品ページ）</span>'}</li>`;
+const partRow = (ds, p) => `<tr><td><a class="pn" href="${partUrl(p.id)}">${p.id}</a></td><td>${esc(p.typeLabel || '—')}</td><td>${p.models.length}機種<br><span class="sub">${esc(p.models.slice(0, 3).join('・'))}${p.models.length > 3 ? ' ほか' : ''}</span></td></tr>`;
+function fridgeDoorGuide(ds) {
+  const U = '/guide/sharp-fridge-door-adjust/';
+  const A = PART_NOTES['2013010056'], B = PART_NOTES['2013010082'];
+  const legs = ds.parts.filter(p => p.name === '調節あし').sort((a, b) => b.models.length - a.models.length);
+  const body = `
+<h1 class="h1">シャープ冷蔵庫のドアが下がる・傾くとき：調節あしの調整と部品番号</h1>
+<p class="lead">シャープ冷蔵庫の取扱説明書（${esc(A.manual.model)}・${esc(B.manual.model)}）に書かれている「調節あし（調節脚）」の使い方と、交換用の調節あしの部品番号をまとめました。機種によって手順の細部が違うことがあるので、お使いの機種の取扱説明書もあわせて確認してください。</p>
+<h2 class="h2">ドアが下がったとき（${esc(A.manual.model)} の取扱説明書）</h2>
+<ul class="notes">${A.items.filter(i => i.p).map(i => noteLi(i, A.manual.model)).join('')}</ul>
+<h2 class="h2">設置・ドアの調整・移動（${esc(B.manual.model)} の取扱説明書）</h2>
+<ul class="notes">${B.items.filter(i => i.p).map(i => noteLi(i, B.manual.model)).join('')}</ul>
+<h2 class="h2">交換用の調節あしの部品番号（${legs.length}点）</h2>
+<p>シャープ公式の別売オプション品に「調節あし」として載っている部品です。備考に「左右共通」とあるものは、左右どちらの脚にも同じ部品番号を使います。本体色や左右で部品番号が分かれているものもあります。</p>
+<div class="tbl-wrap"><table class="tbl parts"><thead><tr><th>部品番号</th><th>公式の備考</th><th>使える機種</th></tr></thead><tbody>${legs.map(p => partRow(ds, p)).join('')}</tbody></table></div>
+<p>自分の機種の部品番号は、<a href="${makerUrl(ds)}">冷蔵庫の機種一覧</a>から形名のページを開くと確認できます。形名は${esc(ds.maker.modelLabelHint.replace(/^形名は/, ''))}</p>
+<p class="src">出典：<a href="${esc(A.manual.url)}" rel="noopener" target="_blank">${esc(A.manual.model)} 取扱説明書</a>（${fmtDate(A.manual.checked)}確認）・<a href="${esc(B.manual.url)}" rel="noopener" target="_blank">${esc(B.manual.model)} 取扱説明書</a>（${fmtDate(B.manual.checked)}確認）・<a href="${esc(ds.sourceUrl)}" rel="noopener" target="_blank">${esc(ds.sourceName)}</a>（${fmtDate(ds.checkedAt)}確認）</p>`;
+  return layout({
+    title: 'シャープ冷蔵庫のドアが下がる・傾くとき｜調節あしの調整方法と部品番号',
+    desc: `シャープ冷蔵庫のドアが下がったときの調節あし（調節脚）の調整を、取扱説明書（${A.manual.model}・${B.manual.model}）の記載から。交換用の調節あし${legs.length}点の部品番号と使える機種も。`,
+    canonical: U, ds, crumbs: [{ name: 'ドアの調整と調節あし' }], body,
+  });
+}
+function healsioTankGuide(ds) {
+  const U = '/guide/healsio-water-tank/';
+  const N = PART_NOTES['3504210016'];
+  const tanks = ds.parts.filter(p => p.kind === 'wtank');
+  const seriesOf = m => (ds.series || []).find(s => new RegExp(s.re).test(m));
+  const groups = (ds.series || []).map(s => [s, tanks.filter(p => p.models.some(m => (seriesOf(m) || {}).key === s.key)).sort((a, b) => b.models.length - a.models.length)]).filter(g => g[1].length);
+  const colored = tanks.filter(p => /系/.test(p.typeLabel || '')).length;
+  const body = `
+<h1 class="h1">ヘルシオの水タンク：部品番号の選び方と取扱説明書のお手入れ</h1>
+<p class="lead">シャープ ヘルシオ（ウォーターオーブン）の水タンク・給水タンクは、シャープ公式の別売オプション品に${tanks.length}点載っています。そのうち${colored}点は備考に本体色（ホワイト系・レッド系など）が書かれていて、同じ機種でも本体色で部品番号が違います。</p>
+<h2 class="h2">部品番号の選び方</h2>
+<ol class="steps">
+<li>本体の形名を確かめます。${esc(ds.maker.modelLabelHint)}</li>
+<li>形名の末尾の色記号（-W・-R など）を確かめます。${esc(ds.maker.modelNote || '')}</li>
+<li><a href="${makerUrl(ds)}">ヘルシオの機種一覧</a>から形名のページを開き、水タンクの部品番号と備考の色を照らし合わせます。</li>
+</ol>
+<h2 class="h2">取扱説明書に書かれている扱い方（${esc(N.manual.model)}）</h2>
+<ul class="notes">${N.items.map(i => noteLi(i, N.manual.model.split('・')[0])).join('')}</ul>
+<p class="sub">${esc(N.manual.model)} の取扱説明書の記載です。機種によって細部が違うことがあるので、お使いの機種の取扱説明書もあわせて確認してください。</p>
+${groups.map(([s, ps]) => `<h2 class="h2">${esc(s.name)} の水タンク（${ps.length}点）</h2>
+<div class="tbl-wrap"><table class="tbl parts"><thead><tr><th>部品番号</th><th>公式の備考</th><th>使える機種</th></tr></thead><tbody>${ps.map(p => partRow(ds, p)).join('')}</tbody></table></div>`).join('')}
+<p class="sub">1つの部品が複数のシリーズで使える場合は、それぞれのシリーズに載せています。</p>
+<p class="src">出典：<a href="${esc(N.manual.url)}" rel="noopener" target="_blank">AX-L1 取扱説明書</a>・<a href="${esc(N.manual.url2)}" rel="noopener" target="_blank">AX-S1 取扱説明書</a>（${fmtDate(N.manual.checked)}確認）・<a href="${esc(ds.sourceUrl)}" rel="noopener" target="_blank">${esc(ds.sourceName)}</a>（${fmtDate(ds.checkedAt)}確認）</p>`;
+  return layout({
+    title: 'ヘルシオの水タンクの部品番号と選び方｜本体色で違う・取扱説明書のお手入れ',
+    desc: `シャープ ヘルシオの水タンク・給水タンク${tanks.length}点の部品番号をシリーズ別に。本体色で部品番号が違う点と、取扱説明書（${N.manual.model}）に書かれている水の入れかえ・洗い方。`,
+    canonical: U, ds, crumbs: [{ name: 'ヘルシオの水タンク' }], body,
+  });
+}
 function sharpCareGuide(ds) {
   const U = '/guide/sharp-humidifier-filter-care/';
   const humid = ds.parts.filter(p => p.kind === 'humid' && p.life && /^加湿/.test(p.name)).sort((a, b) => b.models.length - a.models.length);
@@ -1353,6 +1413,8 @@ for (const ds of datasets) {
   if (ds.maker.id === 'dainichi') { write('guide/dainichi-filter-genuine-vs-compatible/index.html', dainichiCompatGuide(ds)); urls.push('/guide/dainichi-filter-genuine-vs-compatible/'); }
   if (ds.maker.id === 'sharp') { write('guide/sharp-filter-schedule/index.html', sharpScheduleGuide(ds)); urls.push('/guide/sharp-filter-schedule/'); }
   if (ds.maker.id === 'sharp') { write('guide/sharp-humidifier-filter-care/index.html', sharpCareGuide(ds)); urls.push('/guide/sharp-humidifier-filter-care/'); }
+  if (ds.maker.id === 'sharp-fridge') { write('guide/sharp-fridge-door-adjust/index.html', fridgeDoorGuide(ds)); urls.push('/guide/sharp-fridge-door-adjust/'); }
+  if (ds.maker.id === 'sharp-healsio') { write('guide/healsio-water-tank/index.html', healsioTankGuide(ds)); urls.push('/guide/healsio-water-tank/'); }
   if (LIFE_GUIDES[ds.maker.id]) { write(LIFE_GUIDES[ds.maker.id].url.slice(1) + 'index.html', lifeGuide(ds)); urls.push(LIFE_GUIDES[ds.maker.id].url); }
   if (ds.maker.id === 'sharp-tv') { write('guide/aquos-remote/index.html', aquosRemoteGuide(ds)); urls.push('/guide/aquos-remote/'); }
   if (ds.maker.id === 'sharp-fax') { write('guide/sharp-fax-ink-ribbon/index.html', faxInkGuide(ds)); urls.push('/guide/sharp-fax-ink-ribbon/'); }
