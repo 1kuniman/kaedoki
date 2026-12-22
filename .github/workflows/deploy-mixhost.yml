@@ -80,7 +80,14 @@ jobs:
           mkdir -p ~/.ssh
           printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
-          ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          # 接続が一時的に時間切れになることがある（2026-12-22 23:33）ため、30秒おきに5回まで試す
+          for n in 1 2 3 4 5; do
+            if ssh-keyscan -T 15 -H "$SSH_HOST" > /tmp/keys 2>/dev/null && [ -s /tmp/keys ]; then break; fi
+            echo "サーバーに接続できません（$n 回目）"
+            if [ "$n" = 5 ]; then echo "::error::mixhostにSSH接続できませんでした。時間をおいて Re-run jobs を押してください。"; exit 1; fi
+            sleep 30
+          done
+          cat /tmp/keys >> ~/.ssh/known_hosts
           SSH="ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           DELETE=""
           if $SSH "$SSH_USER@$SSH_HOST" "cat $REMOTE_DIR/.kaedoki-site" 2>/dev/null | grep -q '^kaedoki$'; then
@@ -89,20 +96,32 @@ jobs:
           else
             echo "目印ファイルを確認できないため、初回配置として --delete なしで実行します。"
           fi
-          # IndexNow：いま公開中の状態（前回の「URL→ハッシュ」）を控えておき、配置後に差分だけを知らせる
-          $SSH "$SSH_USER@$SSH_HOST" "cat $REMOTE_DIR/.indexnow-state.json" > indexnow-prev.json 2>/dev/null || echo '{}' > indexnow-prev.json
           rsync -avz $DELETE \
             --exclude '.well-known/' \
             --exclude 'cgi-bin/' \
+            --exclude '.indexnow-sent.json' \
             -e "$SSH" \
             dist/ "$SSH_USER@$SSH_HOST:$REMOTE_DIR/"
           echo "配置：完了（$(date -u +%Y-%m-%dT%H:%MZ)、起動：${{ github.event_name }}）" >> "$GITHUB_STEP_SUMMARY"
 
-      # 変わったページだけを Bing などに知らせる（失敗しても配置は成功のまま。次の配置では差分が消えるので、失敗時は手動で再送する：README「IndexNow」）
+      # 前回送信できた時から変わったページだけを Bing などに知らせる。送信できたときだけ、サーバーの .indexnow-sent.json を更新する
+      # （失敗しても配置は成功のまま。失敗した分は次の配置で送り直される）
       - name: IndexNow
         if: steps.secrets.outputs.enabled == 'true'
         continue-on-error: true
+        timeout-minutes: 15
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          REMOTE_DIR: public_html/kaedoki-navi.com
         run: |
-          set -o pipefail
+          set +e -uo pipefail
+          SSH="ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
+          $SSH "$SSH_USER@$SSH_HOST" "cat $REMOTE_DIR/.indexnow-sent.json" > indexnow-prev.json 2>/dev/null || echo '{}' > indexnow-prev.json
           node scripts/indexnow.mjs indexnow-prev.json | tee indexnow.log
+          ok=$?
           cat indexnow.log >> "$GITHUB_STEP_SUMMARY"
+          if [ "$ok" = 0 ]; then
+            $SSH "$SSH_USER@$SSH_HOST" "cat > $REMOTE_DIR/.indexnow-sent.json" < .cache/indexnow-state.json
+          fi
+          exit "$ok"
