@@ -3,7 +3,9 @@
 // data/*.json を1ファイル＝1メーカー×1カテゴリとして読み込む
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { googleIndex } from './google-index.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, 'dist');
@@ -25,7 +27,7 @@ const KINDS = {
   humidpre: { label: '加湿プレフィルター', cls: 'b-disp', order: 8 },
   jokin:    { label: '除菌フィルター', cls: 'b-air', order: 4 },
   agatt:    { label: 'Ag+抗菌アタッチメント', cls: 'b-air', order: 5 },
-  tray:     { label: 'トレイカバー', cls: 'b-disp', order: 9 },
+  traycover:{ label: 'トレイカバー', cls: 'b-disp', order: 9 },
   pfilter:  { label: '交換フィルター', cls: 'b-dust', order: 2 },
   vfilter:  { label: '掃除機フィルター', cls: 'b-dust', order: 3 },
   battery:  { label: 'バッテリー', cls: 'b-air', order: 1 },
@@ -254,7 +256,10 @@ function countLinks(rel, html) {
   LINKS.links += n;
   for (const h of hrefs) if (!/[?&]tag=[a-z0-9-]+-22(&|")/.test(h.replace(/&amp;/g, '&'))) LINKS.untagged.push(rel);
 }
+// CSS・JSは1週間キャッシュされるので、中身が変わったら別のURLになるように版番号を付ける
+const ASSET_V = crypto.createHash('sha1').update(fs.readdirSync(path.join(ROOT, 'src')).sort().map(f => fs.readFileSync(path.join(ROOT, 'src', f), 'utf8')).join('\n')).digest('hex').slice(0, 8);
 function write(rel, html) {
+  if (rel.endsWith('.html')) html = html.replace(/((?:src|href)="\/assets\/[a-z0-9-]+\.(?:js|css))"/g, `$1?v=${ASSET_V}"`);
   if (rel.endsWith('.html')) countLinks(rel, html);
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -287,6 +292,63 @@ function costs(care, disp, years = 5, months = 6) {
   return { care: careCount * care.price, careCount, disp: packs * disp.price, packs, washes: months * years };
 }
 
+// ---------- 製品カテゴリ（メニューとトップの並び） ----------
+const CATS = [
+  { key: 'air', name: '空気清浄機', ds: ['sharp', 'daikin', 'panasonic', 'dyson', 'sharp-pcig'] },
+  { key: 'hum', name: '加湿器・除湿機', nav: '加湿器', ds: ['dainichi', 'panasonic-humidifier', 'sharp-humidifier', 'sharp-heater', 'sharp-dehumid'] },
+  { key: 'water', name: '浄水器', ds: ['cleansui', 'panasonic-water'] },
+  { key: 'clean', name: '掃除機・洗濯機', ds: ['dyson', 'sharp-cleaner', 'sharp-washer'] },
+  { key: 'kitchen', name: 'キッチン家電', nav: 'キッチン', ds: ['sharp-ricecooker', 'sharp-hotcook', 'sharp-healsio', 'sharp-oven', 'sharp-wateroven', 'sharp-juicer', 'sharp-fridge'] },
+  { key: 'ac', name: 'エアコン・扇風機', ds: ['sharp-aircon', 'sharp-fan'] },
+  { key: 'av', name: 'テレビ・レコーダー・照明', nav: 'テレビ・照明', ds: ['sharp-tv', 'sharp-bd', 'sharp-dvd', 'sharp-led'] },
+  { key: 'tel', name: '電話・FAX', ds: ['sharp-tel', 'sharp-fax'] },
+];
+const dsById = Object.fromEntries(datasets.map(d => [d.maker.id, d]));
+for (const c of CATS) for (const id of c.ds) if (!dsById[id]) throw new Error(`CATS にないデータセット: ${id}`);
+for (const d of datasets) if (!CATS.some(c => c.ds.includes(d.maker.id))) throw new Error(`CATS に入れていないデータセット: ${d.maker.id}`);
+
+// 本体の買い替え用のAmazon検索語（メーカー名＋製品名。型番や「後継」は書かない＝公式で確認していないため）
+const UNIT_NAME = {
+  sharp: '加湿空気清浄機', 'panasonic-water': '整水器 浄水器', 'sharp-bd': 'AQUOS ブルーレイレコーダー', 'sharp-dvd': 'AQUOS ブルーレイレコーダー', 'sharp-fax': 'FAX電話機',
+  'sharp-healsio': 'ヘルシオ ウォーターオーブン', 'sharp-hotcook': 'ホットクック', 'sharp-oven': 'オーブンレンジ', 'sharp-tv': 'AQUOS テレビ', 'sharp-wateroven': 'ヘルシオ グリエ',
+  'sharp-juicer': 'ジューサー', 'sharp-pcig': 'プラズマクラスターイオン発生機', 'panasonic-humidifier': '加湿器', 'sharp-humidifier': '加湿器', 'panasonic': '加湿空気清浄機',
+};
+const unitName = (ds, m) => ds.maker.id === 'dyson' ? (/^(V\d|DC|Gen5|Micro|Digital)/i.test(m || '') ? 'コードレス掃除機' : '空気清浄機') : UNIT_NAME[ds.maker.id] || ds.maker.category;
+// 部品代の合計（種類ごとに1つずつ、価格が全部わかるときだけ）と、本体の買い替えのリンク。計算はメーカー公表価格だけを使う
+function unitHtml(ds, m, ps) {
+  const q = `${ds.maker.name} ${unitName(ds, m.id)}`;
+  const noNeed = p => /交換不要/.test(lifeLabel(p)); // メーカーが「交換不要」としている部品は合計に入れない
+  const base = ps.filter(p => !p.noAmazon && !p.stockNote && !['bio', 'agatt', 'battery', 'acc'].includes(p.kind));
+  const xs = base.filter(p => !noNeed(p)), cut = base.filter(noNeed);
+  const kinds = new Set(xs.map(p => p.kind));
+  const canSum = !ds.hideLife && xs.length >= 2 && kinds.size === xs.length && !kinds.has('set') && !kinds.has('combo') && !kinds.has('cartridge') && xs.every(p => p.price);
+  const sum = canSum ? xs.reduce((n, p) => n + p.price, 0) : 0;
+  return `<section class="unit"><h2 class="h2">部品をそろえるか、本体を買い替えるか</h2>
+${canSum ? `<p>${m.id} の交換部品${xs.length}点（${xs.map(p => p.id).join('・')}）を1つずつ全部そろえると、${esc(ds.priceLabel || '直販価格')}の合計で <strong class="price">${yen(sum)}</strong> です${cut.length ? `（メーカーが「交換不要」としている ${cut.map(p => p.id).join('・')} は除く）` : ''}。交換のめやすは部品ごとに違うので、同時に全部替える必要はありません。</p>` : `<p>部品が手に入らないときや、いくつもまとめて傷んでいるときは、本体の価格とも比べてみてください。</p>`}
+<p><a class="btn-unit" href="${esc(amazonUrl(q, tagFor(ds.maker.id)))}" rel="sponsored nofollow noopener" target="_blank">Amazonで${esc(q)}の本体を見る</a></p>
+<p class="sub">検索結果には、この機種の後継ではない製品や関連部品も表示されます。</p></section>`;
+}
+// 部品ページ：同じ機種で使う、ほかの種類の部品（購入できるものだけ、最大4点）
+function togetherHtml(ds, p) {
+  const mine = new Set(p.models);
+  const xs = ds.parts.filter(q => q.id !== p.id && q.id !== p.pairId && q.kind !== p.kind && !q.noAmazon && !q.stockNote && partIndex[q.id])
+    .map(q => ({ q, n: q.models.filter(m => mine.has(m)).length, d: q.asin || ASINS[q.id] ? 1 : 0 })).filter(x => x.n)
+    .sort((a, b) => b.d - a.d || b.n - a.n || b.q.models.length - a.q.models.length);
+  const seenKind = new Set(), pick = [];
+  for (const x of xs) { if (seenKind.has(x.q.kind)) continue; seenKind.add(x.q.kind); pick.push(x); if (pick.length === 4) break; }
+  if (!pick.length) return '';
+  return `<section class="buy together"><h2 class="h2">同じ機種で使う、ほかの交換部品</h2><p class="sub">${p.id} の適用機種${p.models.length}機種のうち、下の部品も使える機種の数です。お使いの型番で使えるかは、部品番号を開いて確認してください。</p>
+<ul class="buy-list">${pick.map(({ q, n }) => `<li><div class="buy-info"><a class="pn" href="${partUrl(q.id)}">${q.id}</a> <span class="sub">${esc(q.name)}</span><br><span class="sub">${q.price ? `${esc(ds.priceLabel || '直販価格')} ${yen(q.price)}・` : ''}${p.models.length}機種中${n}機種で使用</span></div>${amzBtn(ds, q)}</li>`).join('')}</ul></section>`;
+}
+
+// ---------- Googleに残すページ（google-index.mjs） ----------
+const G = googleIndex({
+  datasets, evidenceFile: path.join(ROOT, 'company/google-index/gsc-evidence.txt'), modelUrl, partUrl,
+  isDirect: p => !p.noAmazon && !!(p.asin || ASINS[p.id]),
+  hasRakuten: (ds, p) => rakutenShops(ds.maker.id, p).length > 0,
+  hasNotes: p => !!PART_NOTES[p.id],
+});
+
 // ---------- レイアウト ----------
 function layout({ title, desc, canonical, crumbs = [], body, ds = null, jsonld = [], scripts = [], aside = true, noindex = false, pr = false }) {
   const crumbLd = crumbs.length ? [{
@@ -300,7 +362,7 @@ function layout({ title, desc, canonical, crumbs = [], body, ds = null, jsonld =
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
-${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="description" content="${esc(desc)}">
+${noindex ? '<meta name="robots" content="noindex">\n' : G.drop.has(canonical) ? '<meta name="googlebot" content="noindex">\n' : ''}<meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${canonical}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -324,7 +386,7 @@ ${cfg.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${
     </form>
   </div>
   <nav class="gnav"><div class="wrap">
-    ${datasets.map(d => `<a href="${makerUrl(d)}">${esc(d.maker.navName || d.maker.name)}</a>`).join('')}<a href="/parts/">部品番号一覧</a><a href="/guide/dainichi-filter-life/">ダイニチ交換時期</a><a href="/guide/sharp-filter-schedule/">シャープ交換時期</a><a href="/guide/dainichi-filter-cost/">費用比較</a><a href="/guide/">ガイド一覧</a>
+    ${CATS.map(c => `<a href="/#c-${c.key}">${esc(c.nav || c.name)}</a>`).join('')}<a href="/parts/">部品番号</a><a href="/guide/">交換時期</a>
   </div></nav>
 </header>
 ${crumbs.length ? `<div class="wrap crumbs"><a href="/">トップ</a>${crumbs.map(c => c.url ? ` &gt; <a href="${c.url}">${esc(c.name)}</a>` : ` &gt; <span>${esc(c.name)}</span>`).join('')}</div>` : ''}
@@ -449,13 +511,21 @@ ${buckets.map(b => { const xs = ps.filter(b.test); return xs.length ? `<tr><th>$
 ${ds.hideLife && new Set(fixParts.map(p => p.kind)).size < fixParts.length ? '<p>同じ種類の部品が2つ以上あるときは、部品名とカッコ内の説明（上・下、本体色など）を確認してください。</p>' : ''}${vaporBoth ? '<p>気化フィルターは「お手入れタイプ」か「使い捨てタイプ」の<strong>どちらか一方</strong>を使います。お手入れタイプの「最大5シーズン」は、月1回のクエン酸洗浄をした場合の目安です。</p>' : ''}${allLong ? '<p>この機種のフィルターは、どれも交換の間隔が長い（または交換不要の）部品です。汚れやニオイが気になるときは、買い替える前に取扱説明書のお手入れ方法を確認してください。</p>' : ''}
 <p class="sub">${ds.hideLife ? (fixParts.some(p => p.price) ? '価格はメーカー公表の希望小売価格（税込）です。そのほかの部品と購入先は下の表にあります。' : '部品番号はメーカー公式の別売品情報の記載です。購入先は下の表にあります。') : `${ds.answerPrimaryFirst ? '' : '交換のめやすの短い順。'}めやすはメーカー公表の値です。価格と購入先は下の表にあります。`}</p>
 </div>` : '';
+  // 型番だけで答えになる一文（検索結果・AIアシスタントが引用しやすいように、部品番号を文章でも書く）
+  const answerGroups = [];
+  for (const p of [...ps].filter(p => !p.stockNote).sort((a, b) => isPrim(b) - isPrim(a))) {
+    const label = ds.hideLife ? p.name.replace(/（.*?）/g, '').trim() : p.kind === 'vapor' ? fixLabel(p) : KINDS[p.kind].label;
+    const g = answerGroups.find(x => x.label === label);
+    if (g) g.ids.push(p.id); else answerGroups.push({ label, ids: [p.id] });
+  }
+  const directAnswer = answerGroups.length ? `<br><strong>${esc(m.id)} に合う純正の${ds.hideLife ? '交換部品' : `交換${esc(ds.partWord || 'フィルター')}・部品`}の番号：</strong>${answerGroups.slice(0, 6).map(g => `${esc(g.label)}は ${g.ids.slice(0, 4).join('・')}${g.ids.length > 4 ? ` ほか${g.ids.length - 4}点` : ''}`).join('、')}${answerGroups.length > 6 ? ' など' : ''}。` : '';
   const srcUrl = m.source || ds.sourceUrl || maker.officialShop;
   const srcName = ds.modelSourceLabel ? ds.modelSourceLabel.replace('{id}', m.id) : ds.modelSourceName ? ds.modelSourceName.replace('{id}', m.id) : m.source ? `${maker.name} ${m.id} 取扱説明書（PDF）` : ds.sourceName || `${maker.name} 公式 別売部品ページ`;
   const srcKind = (ds.modelSourceName || ds.modelSourceLabel) ? ds.sourceKind : m.source ? '取扱説明書' : ds.sourceKind || 'メーカー直販サイト';
 
   const body = `
 <h1 class="h1">${ds.modelTitle ? `${esc(maker.name)} ${m.id} の交換部品` : `${m.id} のフィルター交換｜部品番号と交換時期`}</h1>
-<p class="lead">${esc(maker.nameFull)}の${esc(maker.category)}「${m.id}」に適合する純正の交換部品です。${srcKind}の記載（${fmtDate(ds.checkedAt)}確認）にもとづいています。</p>
+<p class="lead">${esc(maker.nameFull)}の${esc(maker.category)}「${m.id}」に適合する純正の交換部品です。${srcKind}の記載（${fmtDate(ds.checkedAt)}確認）にもとづいています。${directAnswer}</p>
 ${answerHtml}
 <table class="tbl spec"><tbody>
 <tr><th>メーカー</th><td>${esc(maker.nameFull)}</td></tr>
@@ -471,7 +541,7 @@ ${partRows}
 </tbody>
 </table>
 <p class="sub">${hasPrice ? (ds.priceLabel ? `${priceLabel}は${esc(ds.sourceKind || 'メーカーカタログ')}記載の税込価格です。` : '直販価格はメーカー直販サイトの税込価格です。') : ''}Amazonの価格は出品者によって変わります。</p>
-
+${unitHtml(ds, m, ps)}
 ${(MODEL_DS[m.id] || []).filter(d => d !== ds).map(d => `<p>${m.id} は「${esc(d.maker.name)} ${esc(d.maker.category)}」の資料にも載っています。そちらに載っている部品は → <a href="${modelUrl(d, m.id)}">${esc(d.maker.category)}としての ${m.id} のページ</a></p>`).join('')}
 ${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}${extraGuideLink(ds, ps)}
 
@@ -509,6 +579,13 @@ function partPage(ds, p) {
 
   const body = `
 <h1 class="h1">${p.id} ${esc(p.name)} ${typeBadge(p)}<span class="h1-sub">対応機種（適用機種）${p.models.length}機種</span></h1>
+${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
+  ${p.noAmazon ? (rakutenShops(maker.id, p).length ? '' : RAKUTEN.items[maker.id + '|' + p.id] && RAKUTEN.items[maker.id + '|' + p.id].amazonNone ? `<p class="sub stock-note">※Amazonと楽天には現在存在しておりません（Amazon ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].amazonCheckedAt || ds.checkedAt)}・楽天 ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].checkedAt || RAKUTEN.checkedAt)}確認）。購入先は、出典のメーカー公式ページで確認してください。</p>` : `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>`) : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>${p.asin || ASINS[p.id] ? '' : '<p class="sub search-note">検索結果には互換品や別の商品が出る場合があります。品番と純正品の表記を確認してください。</p>'}`}
+  ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
+  ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
+  ${(p.asin || ASINS[p.id]) && !p.noAmazon ? '' : rakutenHtml(maker.id, p)}
+  ${!p.noAmazon || rakutenShops(maker.id, p).length ? '<p class="aff-note">当サイトはAmazonアソシエイト・楽天アフィリエイトに参加しています。リンク先での購入で紹介料を受け取ることがあります。</p>' : ''}
+</div>${amzThumb(maker.name, p) ? '</div><script src="/assets/amz-img.js" defer></script>' : ''}
 <table class="tbl spec"><tbody>
 <tr><th>部品番号</th><td><strong class="pn-big">${p.id}</strong>${p.replaces ? `<span class="sub">（旧番号 ${p.replaces.join('・')} はこの番号に統合）</span>` : ''}</td></tr>
 <tr><th>部品名</th><td>${esc(p.name)}${p.typeLabel ? `（${esc(p.typeLabel)}）` : ''}${p.stockNote ? `<br><strong>${esc(p.stockNote)}</strong>` : ''}</td></tr>
@@ -519,18 +596,12 @@ ${ds.hideLife ? '' : `<tr><th>交換のめやす</th><td>${esc(lifeLabel(p))}<br
 ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 <tr><th>適用機種数</th><td>${p.models.length}機種</td></tr>
 </tbody></table>
-${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
-  ${p.noAmazon ? (rakutenShops(maker.id, p).length ? '' : RAKUTEN.items[maker.id + '|' + p.id] && RAKUTEN.items[maker.id + '|' + p.id].amazonNone ? `<p class="sub stock-note">※Amazonと楽天には現在存在しておりません（Amazon ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].amazonCheckedAt || ds.checkedAt)}・楽天 ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].checkedAt || RAKUTEN.checkedAt)}確認）。購入先は、出典のメーカー公式ページで確認してください。</p>` : `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>`) : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>${p.asin || ASINS[p.id] ? '' : '<p class="sub search-note">検索結果には互換品や別の商品が出る場合があります。品番と純正品の表記を確認してください。</p>'}`}
-  ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
-  ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
-  ${(p.asin || ASINS[p.id]) && !p.noAmazon ? '' : rakutenHtml(maker.id, p)}
-  ${!p.noAmazon || rakutenShops(maker.id, p).length ? '<p class="aff-note">当サイトはAmazonアソシエイト・楽天アフィリエイトに参加しています。リンク先での購入で紹介料を受け取ることがあります。</p>' : ''}
-</div>${amzThumb(maker.name, p) ? '</div><script src="/assets/amz-img.js" defer></script>' : ''}
 
 ${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]) => `<a href="${compareUrl(a, b)}">${a} と ${b} の違い</a>`).join('、')}</p>` : ''}
 ${pair ? `<h2 class="h2">${pair.id}（${esc(pair.typeLabel)}）との違い</h2>
 <p>同じ機種で使える気化フィルターに、${p.type === 'care' ? '洗わずに捨てられる使い捨てタイプ' : '洗って長く使うお手入れタイプ'}の <a href="${partUrl(pair.id)}">${pair.id}</a>（${yen(pair.price)}・${esc(pair.life.label)}）があります。${p.noCost ? '' : '5シーズン使った場合の費用比較は<a href="/guide/dainichi-filter-cost/">こちら</a>。'}</p>` : ''}
 
+${aboutOf(ds, p) ? '' : togetherHtml(ds, p)}
 ${partNotesHtml(p)}${aboutHtml(ds, p)}
 <h2 class="h2">適用機種一覧（${p.models.length}機種）</h2>
 <p class="sub">${p.listNote ? esc(p.listNote) : p.source ? 'メーカー直販サイトの適用機種表' : ds.sourceUrl ? `${esc(ds.sourceKind || 'メーカー総合カタログ')}の適用機種表` : '各機種の取扱説明書の記載'}を、シリーズ別に並べたものです。</p>
@@ -546,27 +617,32 @@ ${(sharedUse[p.id] || []).map(u => `<h2 class="h2">${esc(u.ds.maker.name)} ${esc
 }
 
 // ---------- メーカーページ ----------
+// 入力例：いちばん多くの機種で使う主要部品を持つ機種のうち、並びの最後のもの
+const exampleModel = ds => { const top = topPartsOf(ds, 1)[0]; const xs = top ? ds.modelList.filter(m => m.parts.includes(top.id)) : ds.modelList; return xs[xs.length - 1].id; };
 function makerPage(ds) {
   const maker = ds.maker;
   const pw = ds.partWord || 'フィルター';
   const topIds = mainParts(ds, ds.modelList);
   const groups = groupBySeries(ds, ds.modelList);
   const primaryOf = g => mainParts(ds, g.models);
+  const related = datasets.filter(d => d !== ds && d.maker.name === maker.name);
   const body = `
 <h1 class="h1">${ds.makerH1 ? esc(ds.makerH1) : `${esc(maker.name)} ${esc(maker.category)}の交換${pw} 機種別一覧`}</h1>
 <p class="lead">${ds.modelList.length}機種を収録。形名を選ぶと、その機種に合う交換部品の部品番号${ds.hideLife ? 'と価格' : 'と交換のめやす'}が表示されます。</p>
-${datasets.filter(d => d !== ds && d.maker.name === maker.name).map(d => `<p class="sub">${esc(maker.name)}の${esc(d.maker.category)}（${d.modelList.length}機種）は → <a href="${makerUrl(d)}">${esc(maker.name)} ${esc(d.maker.category)}の交換${(d.partWord || 'フィルター').replace(/^交換/, '')}一覧</a></p>`).join('')}
+<div class="narrow" data-narrow><label for="nq">型番で絞り込む</label><div class="narrow-in"><input id="nq" type="search" autocomplete="off" inputmode="latin" placeholder="例：${esc(exampleModel(ds))}"></div><p class="sub" data-narrow-msg>本体のシールにある型番を入れると、下の一覧がその場で絞り込まれます。</p><ul class="narrow-hit" data-narrow-hit hidden></ul></div>
 ${guideLink(ds)}${pickGuideLink(ds)}${extraGuideLink(ds, null)}
 ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多い順）`, `${esc(maker.name)}の${esc(maker.category)}で、適用機種の多い純正部品です。自分の機種に合うかは、下の一覧から型番を選んで確認してください。`)}
 <div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
 <p class="sub">主な${pw}：${primaryOf(g).slice(0, 6).map(id => `<a href="${partUrl(id)}">${id}</a>（${esc(shortType(ds.partById[id]))}${ds.partById[id].noAmazon ? '' : `・<a href="${esc(partAmazonUrl(maker.name, ds.partById[id]))}" rel="sponsored nofollow noopener" target="_blank">Amazon</a>`}）`).join('、')}${more(primaryOf(g), 6)}</p>
 <ul class="model-grid">${g.models.map(m => `<li><a href="${modelUrl(ds, m.id)}">${m.id}</a></li>`).join('')}</ul>`).join('')}
+${related.length ? `<h2 class="h2">${esc(maker.name)}のほかの製品</h2>
+<ul class="link-row">${related.map(d => `<li><a href="${makerUrl(d)}">${esc(d.maker.category)}</a><span class="sub">（${d.modelList.length}機種）</span></li>`).join('')}</ul>` : ''}
 <p class="src">出典：<a href="${esc(ds.sourceUrl || maker.officialShop)}" rel="noopener" target="_blank">${esc(ds.sourceName || `${maker.name} 公式サポート`)}</a>${ds.modelSources ? '・各機種の取扱説明書' : ''}（${fmtDate(ds.checkedAt)}確認）。ここにない形名は、まだ収録していないか、メーカーの部品供給が終わっている可能性があります。</p>`;
   return layout({
     title: ds.makerTitle || `${maker.name} ${maker.category}の交換${pw} 型番別一覧｜${topIds.slice(0, 2).join('・')}など${ds.modelList.length}機種の品番・価格${ds.hideLife ? '' : '・交換時期'}`,
     desc: ds.makerDesc || `${maker.name}の${maker.category}の交換${pw}・部品を型番から探せます。${topIds.slice(0, 3).join('・')}など、${ds.modelList.length}機種それぞれに合う純正部品の部品番号と価格をメーカー公式の情報から一覧にしています。`,
-    canonical: makerUrl(ds), ds, crumbs: [{ name: `${maker.name} ${maker.category}` }], body,
+    canonical: makerUrl(ds), ds, crumbs: [{ name: `${maker.name} ${maker.category}` }], body, scripts: ['/assets/narrow.js'],
   });
 }
 
@@ -587,47 +663,43 @@ ${datasets.map(ds => {
 }
 
 // ---------- トップ ----------
+// トップの「主な交換部品」：季節の消耗品から、適用機種が多く、Amazonの純正品に直リンクできるもの
+const TOP_PARTS = [['dainichi', 2], ['sharp', 3], ['panasonic', 1], ['panasonic-humidifier', 1], ['sharp-heater', 1]];
 function topPage() {
-  const dn = datasets.find(d => d.maker.id === 'dainichi');
-  const vparts = dn ? dn.parts.filter(p => p.kind === 'vapor') : [];
+  const hot = TOP_PARTS.flatMap(([id, n]) => topPartsOf(dsById[id], n, p => !p.noAmazon && !p.stockNote && (p.asin || ASINS[p.id])).map(p => ({ ds: dsById[id], p })));
+  const guides = [
+    ['/guide/sharp-filter-schedule/', 'シャープ空気清浄機のフィルター交換時期'], ['/guide/dainichi-filter-life/', 'ダイニチ加湿器のフィルター交換時期'], ['/guide/daikin-airpurifier-filter-life/', 'ダイキン空気清浄機のフィルター交換時期'],
+    ['/guide/sharp-humidifier-filter-care/', 'シャープの加湿フィルターの洗い方'], ['/guide/dainichi-filter-cost/', 'ダイニチのフィルター、お手入れ用と使い捨てはどちらが安いか'], ['/guide/panasonic-humidifier-filter-life/', 'パナソニック加湿機のフィルター交換時期'],
+    ['/guide/dyson-filter-battery-life/', 'ダイソンのフィルター・バッテリーの交換時期'], ['/guide/aquos-remote/', 'AQUOSの純正リモコンの違い'],
+  ];
   const body = `
 <section class="top-search">
   <h1 class="top-h">本体の型番から、合う交換部品がわかる</h1>
   <form action="/search/" method="get" role="search" class="big-search">
     <label class="vh" for="q2">型番</label>
-    <input id="q2" name="q" type="search" autocomplete="off" placeholder="例：HD-RXT524、KI-RS50、F-VXW70" data-suggest>
+    <input id="q2" name="q" type="search" autocomplete="off" placeholder="例：KI-RS50" data-suggest>
     <button type="submit">部品を調べる</button>
   </form>
   <ul class="suggest" data-suggest-list hidden></ul>
-  <p class="top-hint">型番は本体の側面か背面のシールに書いてあります。「HD-」「KI-」「FU-」「F-」「HX-」「KS-」「ES-」「EC-」「AY-」「SJ-」「IG-」「CV-」「PJ-」「KN-」「AX-」「RE-」「UX-」「LC-」「BD-」「DV-」「DL-」「EJ-」を省いて入れても探せます。ダイキンは「MCK70Z」、ダイソンは「TP04」「V8」のように入力します。</p>
+  <p class="top-hint">型番は本体の側面・背面・底面のシールにあります。「KI-RS50」は「RS50」でも探せます。<a href="/guide/find-model-number/">型番の確認方法</a></p>
 </section>
 
-<h2 class="h2">収録しているメーカー</h2>
-<table class="tbl">
-<thead><tr><th>メーカー</th><th>製品</th><th>収録機種</th><th>部品</th><th>確認日</th></tr></thead>
-<tbody>${datasets.map(d => `<tr><td><a href="${makerUrl(d)}">${esc(d.maker.nameFull)}</a></td><td>${esc(d.maker.category)}</td><td>${d.modelList.length}機種</td><td>${d.parts.length}点</td><td>${fmtDate(d.checkedAt)}</td></tr>`).join('')}</tbody>
-</table>
+<h2 class="h2">製品から探す</h2>
+<div class="cats">${CATS.map(c => `<section class="cat" id="c-${c.key}"><h3>${esc(c.name)}</h3><ul>${c.ds.map(id => dsById[id]).map(d => `<li><a href="${makerUrl(d)}">${esc(d.maker.name)}${c.ds.filter(x => dsById[x].maker.name === d.maker.name).length > 1 || /[・]/.test(c.name) ? ` ${esc(d.maker.category.replace(/（.*?）/g, ''))}` : ''}</a><span class="n">${d.modelList.length}機種</span></li>`).join('')}</ul></section>`).join('')}</div>
 
+<section class="buy"><h2 class="h2">主な交換フィルター</h2><p class="sub">加湿器・空気清浄機などで、使える機種の多い純正部品です。自分の機種に合うかは、部品番号を開いて適用機種を確認してください。</p>
+<ul class="buy-list">${hot.map(({ ds, p }) => `<li><div class="buy-info"><a class="pn" href="${partUrl(p.id)}">${p.id}</a> <span class="sub">${esc(ds.maker.name)} ${esc(ds.maker.category)}・${esc(p.kind === 'vapor' ? `気化フィルター（${p.type === 'care' ? 'お手入れ' : '使い捨て'}）` : KINDS[p.kind].label)}</span><br><span class="sub">${p.price ? `${esc(ds.priceLabel || '直販価格')} ${yen(p.price)}・` : ''}交換のめやす：${esc(lifeLabel(p))}・${p.models.length}機種で共通</span></div>${amzBtn(ds, p)}</li>`).join('')}</ul></section>
 
-${datasets.map(ds => `<h2 class="h2">シリーズから探す（${esc(ds.maker.name)} ${esc(ds.maker.category)}）</h2>
-<table class="tbl series">
-<thead><tr><th>シリーズ</th><th>主な型番</th><th>主な${ds.partWord || 'フィルター'}</th></tr></thead>
-<tbody>${groupBySeries(ds, ds.modelList).map(g => {
-  const vp = mainParts(ds, g.models);
-  return `<tr><td><a href="${makerUrl(ds)}#s-${g.key}">${esc(g.name)}</a></td><td class="sub">${g.models.slice(-3).map(m => m.id).join('、')} ほか ${g.models.length}機種</td><td>${vp.slice(0, 4).map(id => `<a href="${partUrl(id)}">${id}</a>`).join(' / ')}${more(vp, 4)}</td></tr>`;
-}).join('')}</tbody>
-</table>`).join('')}
+<h2 class="h2">交換時期とお手入れ</h2>
+<ul class="link-list">${guides.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join('')}</ul>
+<p><a href="/guide/">ガイドをすべて見る</a>・<a href="/compare/">似た部品番号の違いを比べる</a>・<a href="/parts/">部品番号から探す</a></p>
 
-${vparts.length ? `<h2 class="h2">ダイニチ 気化フィルターの価格と交換めやす</h2>
-<table class="tbl parts">
-<thead><tr><th>部品番号</th><th>種類</th><th>直販価格</th><th>交換めやす</th></tr></thead>
-<tbody>${vparts.map(p => `<tr><td><a class="pn" href="${partUrl(p.id)}">${p.id}</a></td><td>${typeBadge(p)}</td><td class="price">${yen(p.price)}</td><td>${esc(p.life.label)}</td></tr>`).join('')}</tbody>
-</table>
-<p>使い捨てとお手入れ、5シーズンでいくら差が出るかは「<a href="/guide/dainichi-filter-cost/">ダイニチ加湿器フィルターの費用比較</a>」で計算しています。シャープの加湿空気清浄機は「<a href="/guide/sharp-filter-schedule/">フィルターの交換時期一覧</a>」で、毎月・毎年・10年ごとに替えるものを整理しています。</p>` : ''}`;
+<h2 class="h2">データの出どころ</h2>
+<p>部品番号・適用機種・価格・交換のめやすは、メーカー公式の別売品ページ・カタログ・取扱説明書・公式通販から転記し、各ページに出典と確認日を書いています。収録は${datasets.reduce((n, d) => n + d.modelList.length, 0).toLocaleString('ja-JP')}機種・部品${allParts.length.toLocaleString('ja-JP')}点です。<a href="/about/">データの集め方</a></p>`;
 
   return layout({
     title: `${cfg.siteName}｜家電の交換フィルター・部品を型番で検索`,
-    desc: '加湿器・加湿空気清浄機などの家電の本体型番を入れると、合う純正交換フィルターの部品番号・交換のめやすがわかる検索サイト。',
+    desc: '空気清浄機・加湿器・浄水器・掃除機などの本体の型番を入れると、合う純正の交換フィルター・部品の部品番号、価格、交換のめやすがわかります。メーカー公式の資料から転記しています。',
     canonical: '/', body, scripts: ['/assets/suggest.js'],
     jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.siteName, url: SITE + '/', potentialAction: { '@type': 'SearchAction', target: `${SITE}/search/?q={q}`, 'query-input': 'required name=q' } }],
   });
@@ -636,7 +708,7 @@ ${vparts.length ? `<h2 class="h2">ダイニチ 気化フィルターの価格と
 function searchPage() {
   const body = `
 <h1 class="h1">検索結果</h1>
-<div data-search-results><p class="sub">検索しています…</p></div>
+<div data-search-results data-amz-tag="${esc(cfg.amazonTag)}"><p class="sub">検索しています…</p></div>
 <noscript><p>検索にはJavaScriptが必要です。メーカーの機種一覧から探してください。</p></noscript>`;
   return layout({ title: `検索結果｜${cfg.siteName}`, desc: '型番検索の結果', canonical: '/search/', crumbs: [{ name: '検索結果' }], body, scripts: ['/assets/results.js'], noindex: true });
 }
@@ -1238,7 +1310,7 @@ function staticPages() {
 <p>Amazonへのリンクにはアフィリエイト用の識別子が含まれます。リンクから購入されても、購入者の支払額は変わりません。</p>
 <h2 class="h2">アクセス解析について</h2>
 <p>当サイトでは、サイトの改善のためにアクセス解析ツールを使用する場合があります。これらのツールはCookie等を使用してトラフィックデータを収集しますが、個人を特定する情報は含みません。Cookieはブラウザの設定で無効にできます。</p>
-${cfg.ga4Id ? '<p>現在、Google LLC の「Google アナリティクス」を使用しています。閲覧したページ、外部の販売サイトへのリンクを押したこと、ブラウザの種類などの情報が Google に送信されます。データの取り扱いは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener" target="_blank">Google のポリシー</a>をご覧ください。</p>' : ''}${cfg.vercelAnalytics ? '<p>現在、Vercel Inc. の「Vercel Web Analytics」を使用しています。閲覧したページや参照元などが、個人を特定しない形で集計されます。</p>' : ''}
+${cfg.ga4Id ? '<p>現在、Google LLC の「Google アナリティクス」を使用しています。閲覧したページ、外部の販売サイトへのリンクを押したこと、サイト内検索で見つからなかった語、ブラウザの種類などの情報が Google に送信されます。データの取り扱いは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener" target="_blank">Google のポリシー</a>をご覧ください。</p>' : ''}${cfg.vercelAnalytics ? '<p>現在、Vercel Inc. の「Vercel Web Analytics」を使用しています。閲覧したページや参照元などが、個人を特定しない形で集計されます。</p>' : ''}
 <p>Amazonアソシエイト・プログラムでは、リンク経由の購入を計測するためにAmazonがCookieを使用します。</p>
 <p>当サイトは楽天アフィリエイトにも参加しています。楽天市場へのリンク経由の購入を計測するために、楽天がCookieを使用します。</p>
 <h2 class="h2">免責事項</h2>
@@ -1254,7 +1326,13 @@ ${cfg.contactUrl ? `<p><a class="btn-off" href="${esc(cfg.contactUrl)}" rel="noo
 <p class="sub">部品の在庫や注文については、各販売店またはメーカーへお問い合わせください。</p>`,
   }));
   write('404.html', layout({ title: `ページが見つかりません｜${cfg.siteName}`, desc: 'ページが見つかりません', canonical: '/404.html', aside: false, noindex: true,
-    body: `<h1 class="h1">ページが見つかりません</h1><p>型番で検索するか、${datasets.map(d => `<a href="${makerUrl(d)}">${esc(d.maker.name)}の機種一覧</a>`).join('・')}から探してください。</p>` }));
+    scripts: ['/assets/notfound.js'],
+    body: `<h1 class="h1">ページが見つかりません</h1>
+<div data-notfound data-amz-tag="${esc(cfg.amazonTag)}"></div>
+<p>本体の型番か部品番号で探せます。</p>
+<form action="/search/" method="get" role="search" class="big-search nf-search"><label class="vh" for="q3">型番</label><input id="q3" name="q" type="search" autocomplete="off" placeholder="例：KI-RS50"><button type="submit">部品を調べる</button></form>
+<h2 class="h2">製品から探す</h2>
+<div class="cats">${CATS.map(c => `<section class="cat"><h3>${esc(c.name)}</h3><ul>${c.ds.map(id => dsById[id]).map(d => `<li><a href="${makerUrl(d)}">${esc(d.maker.name)} ${esc(d.maker.category.replace(/（.*?）/g, ''))}</a></li>`).join('')}</ul></section>`).join('')}</div>` }));
 }
 
 // メーカーの注記に「〇〇の代用品／代替品」とある旧部品番号 → 今の部品（旧番号で検索しても見つかるように）
@@ -1290,7 +1368,7 @@ function seo(urls) {
   const latest = datasets.map(d => d.checkedAt).sort().pop();
   // データセットのページは、そのデータの確認日を lastmod にする
   // ページの作りを変えた日（全ページに影響する変更をしたら更新する）
-  const TEMPLATE_UPDATED = '2026-11-14';
+  const TEMPLATE_UPDATED = '2026-12-22';
   const maxd = (a, b) => (a > b ? a : b);
   // サイトマップは製品カテゴリ（データセット）ごとに分け、/sitemap.xml をその索引にする。
   // Search Console の「ページのインデックス登録」をサイトマップで絞り込むと、カテゴリごとの登録数が見られる。
@@ -1303,7 +1381,8 @@ function seo(urls) {
   };
   const dateOf = u => { const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
-  for (const u of urls) (groups[groupOf(u)] ||= []).push(u);
+  // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
+  for (const u of urls) (groups[(G.drop.has(u) ? 'more-' : '') + groupOf(u)] ||= []).push(u);
   fs.mkdirSync(path.join(OUT, 'sitemaps'), { recursive: true });
   const names = Object.keys(groups).sort((a, b) => (a === 'core' ? -1 : b === 'core' ? 1 : a.localeCompare(b)));
   for (const g of names) {
@@ -1457,6 +1536,25 @@ ${items.map(g => `- [${g.h1}](${SITE}${g.url})`).join('\n')}
 staticPages();
 assets();
 seo(urls);
+// ---------- IndexNow（scripts/indexnow.mjs が使う） ----------
+// 本文（<main>）が変わったページだけを知らせるための、URLごとのハッシュ。日によって変わる商品画像の枠は除く
+if (cfg.indexNowKey) {
+  if (!/^[a-zA-Z0-9-]{8,128}$/.test(cfg.indexNowKey)) throw new Error('indexNowKey の形が違う');
+  fs.writeFileSync(path.join(OUT, `${cfg.indexNowKey}.txt`), cfg.indexNowKey);
+  const state = {};
+  for (const u of urls) {
+    const h = fs.readFileSync(path.join(OUT, u, 'index.html'), 'utf8');
+    const t = (h.match(/<title>.*?<\/title>/) || [''])[0] + h.slice(h.indexOf('<main>'), h.indexOf('</main>')).replace(/<a class="amz-thumb".*?<\/a>/g, '').replace(/<div class="buy-wrap">/g, '').replace(/<\/div><script src="\/assets\/amz-img\.js(?:\?v=[0-9a-f]+)?" defer><\/script>/g, '');
+    state[u] = crypto.createHash('sha1').update(t).digest('hex').slice(0, 8);
+  }
+  fs.writeFileSync(path.join(OUT, '.indexnow-state.json'), JSON.stringify(state));
+}
+// Googleに残すページ数の見張り：方針の変更ミスで大きく増減したら止める
+{
+  const google = urls.length - G.drop.size;
+  if (google < 800 || google > 2000) throw new Error(`Googleに残すページが想定（800〜2000）から外れた: ${google}`);
+  console.log(`Googleに残すページ: ${google} / ${urls.length}（実績 ${G.why.evidence}・代表の機種 ${G.why.representative}・部品 ${G.why.part}・その他 ${google - G.kept}）`);
+}
 // ---------- 収益の見張り ----------
 // Amazonリンクにトラッキングタグがないページがあれば止める。
 // Amazonリンクのあるページ数・リンク数・URL数が基準値（data-src/link-baseline.json）より2%以上減ったら止める（デプロイされない）。

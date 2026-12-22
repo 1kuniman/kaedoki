@@ -177,3 +177,30 @@ Amazonで直リンクになっていない部品（検索リンク133件・出�
 - 品質ゲート：`node scripts/check-part-about.mjs`（ビルド後）。本文の完全一致・実データ3要素・出典・禁止表現（最安・No.1など）・価格・旧文言・120字
 - 対象：PR-1 ヘルシオ（出品なし全件）、PR-2 冷蔵庫（出品なしのうち適用機種5以下）、PR-3 冷蔵庫（出品なしのうち適用機種6以上）。PR-3の部品ページの lastmod は項目の updated（2026-12-20）。対象は `data-src/part-about-build.mjs` の CFG
 - 効果判定の記録：`company/experiments/wave1-pr1.json`（処置群・対照群のURL、GA4基準値）、`company/experiments/wave2-pr2.json`・`wave3-pr3.json`
+
+## Googleに残すページを絞る（2026-12-22〜）
+
+`google-index.mjs` が、機種・部品ページのうちGoogleの検索結果に残すものを決める。残さないページには `<meta name="googlebot" content="noindex">` を付ける（Googlebotだけに効く。Bing・ChatGPT検索には全ページが今までどおり見える。`robots` のほうに書くとBing・ChatGPTからも消えるので書かない）。
+
+- 経緯と数字：`company/google-index/README.md`
+- 実績のあるページ：`company/google-index/gsc-evidence.txt`（ここに足せばそのページは残る）
+- サイトマップ：残すページは `sitemaps/<名前>.xml`、残さないページは `sitemaps/more-<名前>.xml`。Search Console の「ページ」をサイトマップで絞ると、残すページの登録数と、外れた数を別々に見られる
+- ビルドの最後に「Googleに残すページ：n / 全体」を出し、800〜2,000を外れたら止める
+- 機種ページ・部品ページを大量に足すときは、足した分が自動で残る側に入りすぎていないか、この数で確かめる
+
+## IndexNow（2026-12-22〜）
+
+配置のたびに、本文が変わったページのURLだけを IndexNow（Bing など）に送る。`build.mjs` が `dist/.indexnow-state.json`（URL→本文のハッシュ）を作り、`deploy-mixhost.yml` が配置前のサーバーの同じファイルと比べる。キーは `site.config.json` の `indexNowKey`（公開される値。`/<キー>.txt` に同じ文字列を置くことで所有者の確認になる）。
+
+- 件数の確認だけ：`node scripts/indexnow.mjs <前の状態.json> --dry`
+- 全件の再送：ビルド後に `node scripts/indexnow.mjs`（前の状態を渡さない）
+
+## 画面（2026-12-22 改訂）
+
+- メニューとトップは `build.mjs` の `CATS`（製品カテゴリ）から作る。データセットを足したら `CATS` にも入れる（入れ忘れるとビルドが止まる）
+- 一覧ページ：`src/narrow.js` で型番の絞り込み
+- 機種ページ：冒頭に部品番号を文章で書く一文、部品代の合計（メーカー公表価格の足し算。種類が重なる機種・価格が欠ける機種・「交換不要」の部品は合計しない）と本体のAmazon検索リンク（`UNIT_NAME`）
+- 部品ページ：購入ボタンを仕様表の上に。「同じ機種で使う、ほかの交換部品」
+- 404・検索0件：URLや入力から近い型番を出す。なければAmazonの検索リンク（適合を確認していないことを明記）
+- 計測：`outbound_shop_click` に `pos`（押された場所）を追加。`page_not_found`・`search_no_result` を追加
+

@@ -89,9 +89,20 @@ jobs:
           else
             echo "目印ファイルを確認できないため、初回配置として --delete なしで実行します。"
           fi
+          # IndexNow：いま公開中の状態（前回の「URL→ハッシュ」）を控えておき、配置後に差分だけを知らせる
+          $SSH "$SSH_USER@$SSH_HOST" "cat $REMOTE_DIR/.indexnow-state.json" > indexnow-prev.json 2>/dev/null || echo '{}' > indexnow-prev.json
           rsync -avz $DELETE \
             --exclude '.well-known/' \
             --exclude 'cgi-bin/' \
             -e "$SSH" \
             dist/ "$SSH_USER@$SSH_HOST:$REMOTE_DIR/"
           echo "配置：完了（$(date -u +%Y-%m-%dT%H:%MZ)、起動：${{ github.event_name }}）" >> "$GITHUB_STEP_SUMMARY"
+
+      # 変わったページだけを Bing などに知らせる（失敗しても配置は成功のまま。次の配置では差分が消えるので、失敗時は手動で再送する：README「IndexNow」）
+      - name: IndexNow
+        if: steps.secrets.outputs.enabled == 'true'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          node scripts/indexnow.mjs indexnow-prev.json | tee indexnow.log
+          cat indexnow.log >> "$GITHUB_STEP_SUMMARY"
