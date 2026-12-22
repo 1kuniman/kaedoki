@@ -1547,7 +1547,8 @@ if (cfg.indexNowKey) {
     const t = (h.match(/<title>.*?<\/title>/) || [''])[0] + h.slice(h.indexOf('<main>'), h.indexOf('</main>')).replace(/<a class="amz-thumb".*?<\/a>/g, '').replace(/<div class="buy-wrap">/g, '').replace(/<\/div><script src="\/assets\/amz-img\.js(?:\?v=[0-9a-f]+)?" defer><\/script>/g, '');
     state[u] = crypto.createHash('sha1').update(t).digest('hex').slice(0, 8);
   }
-  fs.writeFileSync(path.join(OUT, '.indexnow-state.json'), JSON.stringify(state));
+  fs.mkdirSync(path.join(ROOT, '.cache'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, '.cache/indexnow-state.json'), JSON.stringify(state));
 }
 // Googleに残すページ数の見張り：方針の変更ミスで大きく増減したら止める
 {

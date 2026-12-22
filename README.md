@@ -190,7 +190,7 @@ Amazonで直リンクになっていない部品（検索リンク133件・出�
 
 ## IndexNow（2026-12-22〜）
 
-配置のたびに、本文が変わったページのURLだけを IndexNow（Bing など）に送る。`build.mjs` が `dist/.indexnow-state.json`（URL→本文のハッシュ）を作り、`deploy-mixhost.yml` が配置前のサーバーの同じファイルと比べる。キーは `site.config.json` の `indexNowKey`（公開される値。`/<キー>.txt` に同じ文字列を置くことで所有者の確認になる）。
+配置のたびに、本文が変わったページのURLだけを IndexNow（Bing など）に送る。`build.mjs` が `.cache/indexnow-state.json`（URL→本文のハッシュ）を作り、`deploy-mixhost.yml` がサーバーの `.indexnow-sent.json`（前回送信に成功したときの状態）と比べる。送信に成功したときだけ `.indexnow-sent.json` を更新するので、失敗した分は次の配置で送り直される。キーは `site.config.json` の `indexNowKey`（公開される値。`/<キー>.txt` に同じ文字列を置くことで所有者の確認になる）。
 
 - 件数の確認だけ：`node scripts/indexnow.mjs <前の状態.json> --dry`
 - 全件の再送：ビルド後に `node scripts/indexnow.mjs`（前の状態を渡さない）
