@@ -9,11 +9,13 @@
     var r = Kaedoki.find(q, list);
     if (r.exact) { location.replace(r.exact.u); return; }
     if (!r.hits.length) {
-      out.innerHTML = '<p>「' + esc(q) + '」に一致する型番は見つかりませんでした。</p>' +
-        '<ul class="notes"><li>本体シールの型番を末尾まで入力してください（例：HD-RXT524E4、FU-S50）。</li>' +
-        '<li>収録しているのは現在ダイニチの加湿器、シャープ・ダイキンの空気清浄機、パナソニックの加湿空気清浄機、ダイソンの空気清浄機とコードレス掃除機です。</li>' +
-        '<li>メーカーの部品供給が終わった古い機種は掲載していません。</li></ul>' +
-        '<p><a href="/dainichi/">ダイニチ</a>・<a href="/sharp/">シャープ</a>・<a href="/daikin/">ダイキン</a>・<a href="/dyson/">ダイソン</a>・<a href="/panasonic/">パナソニック</a>の機種一覧から探す</p>';
+      out.innerHTML = '<p>「' + esc(q) + '」は、まだ収録していない型番か、入力の一部が違うようです。</p>' +
+        '<ul class="notes"><li>本体のシールにある型番を確かめて、末尾の色の記号（-W、-T など）を外して入れ直してください。</li></ul>';
+      var nx = Kaedoki.near(q, list);
+      if (nx.length) Kaedoki.listInto(out, '近い型番：', nx);
+      Kaedoki.fallback(out, q.trim().slice(0, 40));
+      out.insertAdjacentHTML('beforeend', '<p><a href="/">製品の種類から探す</a>・<a href="/guide/find-model-number/">型番の確認方法</a></p>');
+      if (typeof gtag === 'function') gtag('event', 'search_no_result', { q: q.trim().slice(0, 40) });
       return;
     }
     var hits = r.hits.slice(0, 60);
@@ -21,5 +23,5 @@
       '<ul class="result-list">' + hits.map(function (h) {
         return '<li><a class="k" href="' + h.u + '">' + esc(h.k) + '</a><span class="s">' + (h.t === 'p' ? '部品：' : '') + esc(h.s) + '</span></li>';
       }).join('') + '</ul>';
-  }).catch(function () { out.innerHTML = '<p>検索データを読み込めませんでした。<a href="/dainichi/">機種一覧</a>から探してください。</p>'; });
+  }).catch(function () { out.innerHTML = '<p>検索データを読み込めませんでした。<a href="/">製品の種類</a>から探してください。</p>'; });
 })();

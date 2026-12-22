@@ -198,3 +198,34 @@ main{min-width:0}
 .aff-note{flex-basis:100%;margin:4px 0 0;font-size:.75rem;color:#777}
 
 .search-note{margin:6px 0 0;font-size:12px}
+
+/* 2026-12-22：トップのカテゴリ、一覧の絞り込み、本体の買い替え */
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 8px}
+.cat{border:1px solid var(--line);background:#fff;scroll-margin-top:12px}
+.cat h3{margin:0;padding:7px 12px;font-size:14px;background:var(--th);border-bottom:1px solid var(--line)}
+.cat ul{list-style:none;margin:0;padding:0}
+.cat li{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line-2);padding-right:12px}
+.cat li:first-child{border-top:0}
+.cat li a{flex:1;min-width:0;padding:9px 0 9px 12px;overflow-wrap:anywhere}
+.cat .n{flex:none;font-size:12px;color:var(--ink-3)}
+.cat:target{outline:2px solid var(--brand)}
+.link-list{list-style:none;margin:0 0 10px;padding:0;border-top:1px solid var(--line-2)}
+.link-list li{border-bottom:1px solid var(--line-2)}
+.link-list a{display:block;padding:9px 4px}
+.link-row{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.top-search,.top-search+.h2{margin-top:0}
+.narrow{border:1px solid var(--line);border-top:3px solid var(--brand);background:#f7f9fa;padding:12px 14px;margin:0 0 16px}
+.narrow label{display:block;font-weight:700;margin:0 0 6px}
+.narrow input{width:100%;max-width:420px;font:inherit;font-size:16px;padding:9px 12px;border:2px solid var(--brand);border-radius:0;background:#fff}
+.narrow .sub{margin:6px 0 0}
+.narrow-hit{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px}
+.narrow-hit[hidden]{display:none}
+.narrow-hit a{display:block;border:1px solid var(--line);background:#fff;padding:9px 10px;font-family:"SFMono-Regular",Consolas,monospace;font-weight:700}
+.unit .btn-unit{display:inline-block;padding:10px 16px;border:1px solid #c7a600;background:#fff;color:#111!important;font-weight:700;text-decoration:none!important}
+.unit .btn-unit:hover{background:#fffbe6}
+.together{display:block}
+.nf-search{max-width:520px;margin-bottom:8px}
+@media (max-width:560px){.cats{grid-template-columns:minmax(0,1fr)}.unit .btn-unit{display:block;text-align:center}}
+.buy>.h2,.buy>.buy-list,.buy>p{flex-basis:100%;width:100%}
+.buy>.h2{margin-top:12px}
+.buy{gap:6px 10px}

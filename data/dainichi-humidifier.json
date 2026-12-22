@@ -881,7 +881,7 @@
   {
    "id": "H011509",
    "name": "カンタン取替えトレイカバー",
-   "kind": "tray",
+   "kind": "traycover",
    "pack": 3,
    "packLabel": "3枚入り",
    "price": 2200,
@@ -923,7 +923,7 @@
   {
    "id": "H011508",
    "name": "カンタン取替えトレイカバー",
-   "kind": "tray",
+   "kind": "traycover",
    "pack": 3,
    "packLabel": "3枚入り",
    "price": 2200,
@@ -952,7 +952,7 @@
   {
    "id": "H011504",
    "name": "カンタン取替えトレイカバー",
-   "kind": "tray",
+   "kind": "traycover",
    "pack": 3,
    "packLabel": "3枚入り",
    "price": 2200,

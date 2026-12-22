@@ -31,7 +31,41 @@
     if (!exact && !loose.length && !starts.length && !contains.length && /[-\s][A-Z]{2,3}$/i.test(q)) return find(q.replace(/[-\s][A-Z]{2,3}$/i, ''), list);
     return { exact: exact, hits: (exact ? [] : loose).concat(starts, contains) };
   }
-  window.Kaedoki = { norm: norm, load: load, find: find };
+  // サイトにない型番のとき：Amazonの検索結果を案内する
+  function fallback(el, q) {
+    var tag = el.getAttribute('data-amz-tag');
+    if (!tag) return;
+    var p = document.createElement('p'), a = document.createElement('a'), n = document.createElement('p');
+    p.className = 'none';
+    a.className = 'btn-amz'; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';
+    a.href = 'https://www.amazon.co.jp/s?k=' + encodeURIComponent(q + ' 交換 部品') + '&tag=' + encodeURIComponent(tag);
+    a.textContent = 'Amazonで「' + q + '」の部品を探す';
+    n.className = 'sub';
+    n.textContent = 'カエドキで適合を確認した部品ではありません。商品ページの対応機種に、お使いの型番があるかを確かめてください。';
+    p.appendChild(a); el.appendChild(p); el.appendChild(n);
+  }
+  // 近い型番：そのままでは見つからないとき、末尾の記号や文字を少しずつ外して探す
+  function near(q, list) {
+    var tries = [q, q.replace(/[-_\s][^-_\s]*$/, '')], b = bare(q);
+    for (var n = 1; n <= 3 && b.length - n >= 5; n++) tries.push(b.slice(0, -n));
+    for (var i = 0; i < tries.length; i++) {
+      if (bare(tries[i]).length < 4 || !/\d/.test(tries[i])) continue;
+      var r = find(tries[i], list), xs = (r.exact ? [r.exact] : []).concat(r.hits);
+      if (xs.length) return xs.slice(0, 8);
+    }
+    return [];
+  }
+  function listInto(el, text, xs) {
+    var p = document.createElement('p'), ul = document.createElement('ul');
+    p.textContent = text; ul.className = 'result-list';
+    xs.forEach(function (x) {
+      var li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span');
+      a.className = 'k'; a.href = x.u; a.textContent = x.k; s.className = 's'; s.textContent = x.s;
+      li.appendChild(a); li.appendChild(s); ul.appendChild(li);
+    });
+    el.appendChild(p); el.appendChild(ul);
+  }
+  window.Kaedoki = { near: near, listInto: listInto, norm: norm, load: load, find: find, fallback: fallback };
 
   // 検索ページではヘッダーの入力欄に検索語を残す
   var q = new URLSearchParams(location.search).get('q');

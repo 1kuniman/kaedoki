@@ -1,0 +1,16 @@
+# Search Console（2026-10-18〜12-20、ページ別）で、クリック1以上または表示5以上だったページ。2026-12-22 取得。
+# 1行＝置き場所: スラッグ（空白区切り）。build.mjs が読み、ここにあるページは Google に残す。
+sharp: ki-td50 ki-ts50 kc-l50 ki-pd50 kc-40th7 ki-js40 kc-f50 ki-sx100 kc-y65 ki-ls50 kc-500y9 kc-y45 ki-lx75 ki-ax70 ki-dx50 ki-ws50 kc-30k2 ki-wx70 fu-m1000 fu-m1200 kc-g40 kc-30t7 kc-t50 ki-ux70 kc-h50 kc-n50 ki-tx70 ki-js70 ki-ex55 ki-ns40 ki-rx100 ki-ps40 kc-50th7 kc-s50w ki-jx75 ki-px100 kc-b70 ki-rx70 kc-g50 kc-j50 ki-bx50 ki-ld50 ki-ex75 kc-r50 ki-rd50 fu-l50 ki-lp100 ki-ux75 ki-ss50 ki-sx70 kc-hd70 ki-ps50 ki-np100 ki-ns70 ki-rs50 ki-gs70 ki-ud50 ki-hx75 kc-500y4 kc-b50 ki-tx75 ki-ns50 ki-jp100 kc-n500y kc-30t2 ki-ls70 kc-d40 kc-500y5 kc-m50b kc-30k1 fu-u40 ki-nx75 kc-30t3 kc-30t5 ki-hs70 ki-50se5 kc-h500y ki-fx75 ki-m851 ki-n75yx ki-wx75 ki-nd50 kc-z65 ki-sx75 fp-u120 ki-ux100 kc-m511 ki-rx75 fu-h50 kc-50e2 kc-p50 kc-40th5 ki-px70 kc-d50 kc-gd70 ki-750y8 fu-m1400 ki-ls40 kc-65e7 ki-px75 ki-j75yx
+panasonic: f-vxw55 f-vxt90 f-vxw90 f-vxr90 f-vxj50 f-vxw70 f-vxu90 f-vxp90 f-vxv90 f-vxk70 f-vc70xr f-pxu60 f-vxt55 f-vxm55 f-vc70xs f-vxv70 f-vc70xj
+panasonic-humidifier: f-vxj35
+daikin: mck55z mck55zn acb506a mck55wks mc80tks acm757a mc557a mc757 mck70z mck70zy mck707an mck40z mck505a
+dainichi: hd-rxt725 hd-rxt925 hd-rxc500c hd-lx1225 hd-rxt525 hd-rxc700c hd-lxc1200e
+dyson: v8 v11 tp04
+cleansui: cp405
+sharp-humidifier: hv-r75 hv-p55 hv-g50 hv-t55 hv-c70
+sharp-heater: hx-pk12 hx-rk12 hx-g120 hx-a120 hx-sk12 hx-d120 hx-j120 hx-129cx hx-tk12 hx-c120 hx-e120 hx-b120 hx-12e3 hx-12e4 hx-l120
+sharp-ricecooker: ks-c5e ks-c5k ks-z101 ks-c5f ks-f5e7 ks-s10j ks-f5e3 ks-hf10b ks-c5l ks-c5h ks-c5j
+sharp-pcig: ig-fk100
+sharp-dehumid: cv-rh140 cv-ph140
+sharp-aircon: ay-y22atc ac-56rfx2 ay-b28dx ay-56rxe3 ay-40tve5 ay-e40sx2 ay-s25yx ay-b56ee9 ay-40sxe4
+parts: 2791010184 2013370093 974815-01 kad122a4 972425-01 2019569392 3625000002 2811100177 975446-01 kafp097a4 kac017a4 fz-m21uf an-52ag6 2523370039 2791010158 kac972a4 by-7sc17 2019561026 2019452343 3501110052 cgc4w 2019452479 2056381108 2344250069 2014281759 2344250071 kaf102a4 2014281979 0106000154 2014282047 2019569380 h060524 h060518 h060517 hx-fk6 h060523 hx-fk5 968670-21 2791010188 fz-m85mf cpc5w kafp029a4 965363-01 uxnr9gw cbc03w hx-fk1 965432-01 kad109a4 knme043b4 hgc9sw az-hrc1 fz-z30mf kafc122a4 3623920009 fz-t40sf 2013232743 2523370082 kafp102a4 mdc01sw 2343920099 2343920140 965661-01 fz-w45hf 2103370292 ppc4440w 2343800350 2791010151 2019569386 2103370552 2171103687 by-5sb hv-fy3 knme080a4 kad108a4 mdc01s fz-h40mf 2791010171 2074191 fe-zhe03 kafp092a4
