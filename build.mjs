@@ -1396,6 +1396,14 @@ ${groups[g].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${maxd(dateOf(u), TEMP
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${names.map(g => `<sitemap><loc>${SITE}/sitemaps/${g}.xml</loc><lastmod>${gdate(g)}</lastmod></sitemap>`).join('\n')}
 </sitemapindex>`);
+  // 測るための索引を2つ追加（中身は上と同じ /sitemaps/*.xml）。Search Console に個別に送信すると、
+  // 「ページのインデックス登録」を「残すページだけ」「残さないページだけ」で見られる（company/google-index/README.md）
+  for (const [file, more] of [['sitemap-google.xml', false], ['sitemap-more.xml', true]]) {
+    fs.writeFileSync(path.join(OUT, file), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${names.filter(g => g.startsWith('more-') === more).map(g => `<sitemap><loc>${SITE}/sitemaps/${g}.xml</loc><lastmod>${gdate(g)}</lastmod></sitemap>`).join('\n')}
+</sitemapindex>`);
+  }
   if (Object.values(groups).reduce((n, a) => n + a.length, 0) !== urls.length) throw new Error('サイトマップのURL数が合わない');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nDisallow: /search/\nSitemap: ${SITE}/sitemap.xml\n`);
 }
