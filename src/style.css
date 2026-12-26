@@ -229,3 +229,9 @@ main{min-width:0}
 .buy>.h2,.buy>.buy-list,.buy>p{flex-basis:100%;width:100%}
 .buy>.h2{margin-top:12px}
 .buy{gap:6px 10px}
+/* メーカー一覧の「部品番号から探す」 */
+.pn-list{margin:12px 0 0}
+.pn-list dt{font-weight:700;font-size:14px;margin-top:12px}
+.pn-list dd{margin:0;overflow-wrap:anywhere}
+.pn-list a{display:inline-block;padding:10px 0 10px;min-height:44px;box-sizing:border-box}
+.pn-list .pn-i{display:inline-block;margin-right:10px;white-space:nowrap}
