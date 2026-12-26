@@ -1411,14 +1411,23 @@ ${groups[g].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${maxd(dateOf(u), TEMP
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${names.map(g => `<sitemap><loc>${SITE}/sitemaps/${g}.xml</loc><lastmod>${gdate(g)}</lastmod></sitemap>`).join('\n')}
 </sitemapindex>`);
-  // 測るための索引を2つ追加（中身は上と同じ /sitemaps/*.xml）。Search Console に個別に送信すると、
+  // 測るための索引を2つ追加。Search Console に個別に送信すると、
   // 「ページのインデックス登録」を「残すページだけ」「残さないページだけ」で見られる（company/google-index/README.md）
-  for (const [file, more] of [['sitemap-google.xml', false], ['sitemap-more.xml', true]]) {
+  // sitemap-google.xml の中身は google-*.xml という新しい名前で書く（<名前>.xml と同じ内容）。
+  // <名前>.xml は 2026-12-22 まで全URLを載せていたため、Googleが読み直すまで古い件数で数えられる（12/26 は 59ファイル中30が絞り込み前のままで、1,583 が 7,004 になった）
+  const kept = names.filter(g => !g.startsWith('more-'));
+  for (const g of kept) fs.copyFileSync(path.join(OUT, 'sitemaps', `${g}.xml`), path.join(OUT, 'sitemaps', `google-${g}.xml`));
+  const sets = { 'sitemap-google.xml': kept.map(g => [`google-${g}`, g]), 'sitemap-more.xml': names.filter(g => g.startsWith('more-')).map(g => [g, g]) };
+  for (const [file, xs] of Object.entries(sets)) {
     fs.writeFileSync(path.join(OUT, file), `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${names.filter(g => g.startsWith('more-') === more).map(g => `<sitemap><loc>${SITE}/sitemaps/${g}.xml</loc><lastmod>${gdate(g)}</lastmod></sitemap>`).join('\n')}
+${xs.map(([name, g]) => `<sitemap><loc>${SITE}/sitemaps/${name}.xml</loc><lastmod>${gdate(g)}</lastmod></sitemap>`).join('\n')}
 </sitemapindex>`);
   }
+  // 測る対象がずれたら止める：残す側に googlebot noindex のページが混ざらない・残さない側と合わせて全URLになる
+  const sum = gs => gs.reduce((n, g) => n + groups[g].length, 0);
+  if (kept.some(g => groups[g].some(u => G.drop.has(u))) || sum(kept) + sum(sets['sitemap-more.xml'].map(x => x[1])) !== urls.length) throw new Error('測定用サイトマップの中身が合わない');
+  console.log(`測定用サイトマップ: 残す ${sum(kept)}（${kept.length}ファイル）・残さない ${urls.length - sum(kept)}（${names.length - kept.length}ファイル）`);
   if (Object.values(groups).reduce((n, a) => n + a.length, 0) !== urls.length) throw new Error('サイトマップのURL数が合わない');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nDisallow: /search/\nSitemap: ${SITE}/sitemap.xml\n`);
 }
