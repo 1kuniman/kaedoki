@@ -184,7 +184,7 @@ Amazonで直リンクになっていない部品（検索リンク133件・出�
 
 - 経緯と数字：`company/google-index/README.md`
 - 実績のあるページ：`company/google-index/gsc-evidence.txt`（ここに足せばそのページは残る）
-- サイトマップ：残すページは `sitemaps/<名前>.xml`、残さないページは `sitemaps/more-<名前>.xml`。Search Console の「ページ」をサイトマップで絞ると、残すページの登録数と、外れた数を別々に見られる
+- サイトマップ：残すページは `sitemaps/<名前>.xml`、残さないページは `sitemaps/more-<名前>.xml`。測定用の `/sitemap-google.xml` は、残すページと同じ内容の `sitemaps/google-<名前>.xml` を指す（古い件数で数えられるのを避けるため）。Search Console の「ページ」をサイトマップで絞ると、残すページの登録数と、外れた数を別々に見られる
 - ビルドの最後に「Googleに残すページ：n / 全体」を出し、800〜2,000を外れたら止める
 - 機種ページ・部品ページを大量に足すときは、足した分が自動で残る側に入りすぎていないか、この数で確かめる
 
