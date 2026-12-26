@@ -573,8 +573,11 @@ function partPage(ds, p) {
   const withPage = p.models.filter(x => ds.hasPage.has(x));
   const grouped = groupBySeries(ds, withPage.map(x => ({ id: x })));
   const noPage = p.models.filter(x => !ds.hasPage.has(x));
-  const title = `${p.id} ${p.name}の対応機種（適用機種）一覧｜全${p.models.length}機種・${maker.name} ${maker.category}`;
-  const desc = `${maker.name}の${p.name}（${p.id}）が使える${maker.category}の型番${p.models.length}機種の一覧。${p.price ? `${ds.priceLabel || '直販価格'}${yen(p.price)}、` : ''}${ds.hideLife ? '' : '交換のめやす、'}購入時の注意をまとめています。`;
+  // part-notes.json に title・desc があれば使う（{n} は適用機種数）
+  const own = PART_NOTES[p.id] || {};
+  const fill = t => t.replaceAll('{n}', p.models.length);
+  const title = own.title ? fill(own.title) : `${p.id} ${p.name}の対応機種（適用機種）一覧｜全${p.models.length}機種・${maker.name} ${maker.category}`;
+  const desc = own.desc ? fill(own.desc) : `${maker.name}の${p.name}（${p.id}）が使える${maker.category}の型番${p.models.length}機種の一覧。${p.price ? `${ds.priceLabel || '直販価格'}${yen(p.price)}、` : ''}${ds.hideLife ? '' : '交換のめやす、'}購入時の注意をまとめています。`;
   const srcs = p.sources ? p.sources : p.source ? [[p.source, `${maker.name} 公式 ${p.id}`]] : ds.sourceUrl ? [[ds.sourceUrl, ds.sourceName]] : withPage.map(x => ds.modelList.find(m => m.id === x)).filter(m => m && m.source).map(m => [m.source, `${m.id} 取扱説明書`]);
 
   const body = `
@@ -1394,7 +1397,7 @@ function seo(urls) {
     const d = datasets.find(d => u.startsWith(makerUrl(d)));
     return d ? d.maker.id : 'core';
   };
-  const dateOf = u => { if (datasets.some(d => makerUrl(d) === u)) return MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
+  const dateOf = u => { if (datasets.some(d => makerUrl(d) === u)) return MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
   for (const u of urls) (groups[(G.drop.has(u) ? 'more-' : '') + groupOf(u)] ||= []).push(u);
