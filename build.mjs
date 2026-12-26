@@ -619,6 +619,21 @@ ${(sharedUse[p.id] || []).map(u => `<h2 class="h2">${esc(u.ds.maker.name)} ${esc
 // ---------- メーカーページ ----------
 // 入力例：いちばん多くの機種で使う主要部品を持つ機種のうち、並びの最後のもの
 const exampleModel = ds => { const top = topPartsOf(ds, 1)[0]; const xs = top ? ds.modelList.filter(m => m.parts.includes(top.id)) : ds.modelList; return xs[xs.length - 1].id; };
+// Googleに残す部品ページへの入口（2026-12-26）。機種ページの多くを googlebot noindex にしたため、残す部品ページの一部は /parts/ からしかリンクされていなかった
+const MAKER_PARTS_UPDATED = '2026-12-26';
+function makerPartsHtml(ds) {
+  const ps = ds.parts.filter(p => !p.shared && !G.drop.has(partUrl(p.id)));
+  if (!ps.length) return '';
+  const byName = new Map();
+  for (const p of [...ps].sort((a, b) => KINDS[a.kind].order - KINDS[b.kind].order || a.id.localeCompare(b.id, 'en', { numeric: true }))) {
+    if (!byName.has(p.name)) byName.set(p.name, []);
+    byName.get(p.name).push(p);
+  }
+  return `<h2 class="h2" id="parts">部品番号から探す<span class="h2-n">${ps.length}点</span></h2>
+<p class="sub">部品番号が分かっているときは、ここから適用機種を確認できます。（ ）内は使える機種の数です。載せていない部品は<a href="/parts/#${ds.maker.id}">部品番号一覧</a>にあります。</p>
+<dl class="pn-list">${[...byName].map(([name, xs]) => `<dt>${esc(name)}</dt><dd>${xs.map(p => `<span class="pn-i"><a href="${partUrl(p.id)}">${p.id}</a><span class="sub">（${p.models.length}）</span></span>`).join(' ')}</dd>`).join('')}</dl>
+`;
+}
 function makerPage(ds) {
   const maker = ds.maker;
   const pw = ds.partWord || 'フィルター';
@@ -636,7 +651,7 @@ ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
 <p class="sub">主な${pw}：${primaryOf(g).slice(0, 6).map(id => `<a href="${partUrl(id)}">${id}</a>（${esc(shortType(ds.partById[id]))}${ds.partById[id].noAmazon ? '' : `・<a href="${esc(partAmazonUrl(maker.name, ds.partById[id]))}" rel="sponsored nofollow noopener" target="_blank">Amazon</a>`}）`).join('、')}${more(primaryOf(g), 6)}</p>
 <ul class="model-grid">${g.models.map(m => `<li><a href="${modelUrl(ds, m.id)}">${m.id}</a></li>`).join('')}</ul>`).join('')}
-${related.length ? `<h2 class="h2">${esc(maker.name)}のほかの製品</h2>
+${makerPartsHtml(ds)}${related.length ? `<h2 class="h2">${esc(maker.name)}のほかの製品</h2>
 <ul class="link-row">${related.map(d => `<li><a href="${makerUrl(d)}">${esc(d.maker.category)}</a><span class="sub">（${d.modelList.length}機種）</span></li>`).join('')}</ul>` : ''}
 <p class="src">出典：<a href="${esc(ds.sourceUrl || maker.officialShop)}" rel="noopener" target="_blank">${esc(ds.sourceName || `${maker.name} 公式サポート`)}</a>${ds.modelSources ? '・各機種の取扱説明書' : ''}（${fmtDate(ds.checkedAt)}確認）。ここにない形名は、まだ収録していないか、メーカーの部品供給が終わっている可能性があります。</p>`;
   return layout({
@@ -1379,7 +1394,7 @@ function seo(urls) {
     const d = datasets.find(d => u.startsWith(makerUrl(d)));
     return d ? d.maker.id : 'core';
   };
-  const dateOf = u => { const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
+  const dateOf = u => { if (datasets.some(d => makerUrl(d) === u)) return MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
   for (const u of urls) (groups[(G.drop.has(u) ? 'more-' : '') + groupOf(u)] ||= []).push(u);
