@@ -637,6 +637,17 @@ function makerPartsHtml(ds) {
 <dl class="pn-list">${[...byName].map(([name, xs]) => `<dt>${esc(name)}</dt><dd>${xs.map(p => `<span class="pn-i"><a href="${partUrl(p.id)}">${p.id}</a><span class="sub">（${p.models.length}）</span></span>`).join(' ')}</dd>`).join('')}</dl>
 `;
 }
+// title に「交換時期」があるのに、本文に説明もガイドへの案内もなかった一覧2ページ（LIFE_GUIDES にないメーカー）。内容はそれぞれのガイドと同じ（2026-12-28）
+const MAKER_LIFE_UPDATED = '2026-12-28';
+const MAKER_LIFE = {
+  dainichi: { url: '/guide/dainichi-filter-life/', h1: 'ダイニチ加湿器のフィルター交換時期と条件',
+    text: 'お手入れタイプ（青）の抗菌気化フィルターは最大5シーズン、使い捨てタイプ（赤紫）のカンタン取替えフィルターは3カ月です。最大5シーズンは、月1回のクエン酸洗浄などメーカーの条件を満たした場合です。' },
+  sharp: { url: '/guide/sharp-filter-schedule/', h1: 'シャープ加湿空気清浄機のフィルター交換時期一覧',
+    text: '使い捨てのプレフィルターは約1カ月、Ag+イオンカートリッジは約1年です。加湿・集じん・脱臭フィルターは、目安の記載がある品番の多くが約10年です（加湿は約5年、集じん・脱臭一体型は約2年の品番もあります）。記載がない品番は取扱説明書で確認してください。' },
+};
+// 上にはガイドへの1行だけ（購入リンクを下げすぎない）、説明は購入ボックスの下
+const makerLifeLink = ds => { const l = MAKER_LIFE[ds.maker.id]; return l ? `<p>交換時期をまとめて見るなら → <a href="${l.url}">${esc(l.h1)}</a></p>` : ''; };
+const makerLifeText = ds => { const l = MAKER_LIFE[ds.maker.id]; return l ? `<p><b>交換時期の目安</b>：${esc(l.text)}</p>\n` : ''; };
 function makerPage(ds) {
   const maker = ds.maker;
   const pw = ds.partWord || 'フィルター';
@@ -648,9 +659,9 @@ function makerPage(ds) {
 <h1 class="h1">${ds.makerH1 ? esc(ds.makerH1) : `${esc(maker.name)} ${esc(maker.category)}の交換${pw} 機種別一覧`}</h1>
 <p class="lead">${ds.modelList.length}機種を収録。形名を選ぶと、その機種に合う交換部品の部品番号${ds.hideLife ? 'と価格' : 'と交換のめやす'}が表示されます。</p>
 <div class="narrow" data-narrow><label for="nq">型番で絞り込む</label><div class="narrow-in"><input id="nq" type="search" autocomplete="off" inputmode="latin" placeholder="例：${esc(exampleModel(ds))}"></div><p class="sub" data-narrow-msg>本体のシールにある型番を入れると、下の一覧がその場で絞り込まれます。</p><ul class="narrow-hit" data-narrow-hit hidden></ul></div>
-${guideLink(ds)}${pickGuideLink(ds)}${extraGuideLink(ds, null)}
+${makerLifeLink(ds)}${guideLink(ds)}${pickGuideLink(ds)}${extraGuideLink(ds, null)}
 ${buyBox(ds, topPartsOf(ds, 6), `よく使われる${pw}（使える機種が多い順）`, `${esc(maker.name)}の${esc(maker.category)}で、適用機種の多い純正部品です。自分の機種に合うかは、下の一覧から型番を選んで確認してください。`)}
-<div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
+${makerLifeText(ds)}<div class="jump">${groups.map(g => `<a href="#s-${g.key}">${esc(g.name)}</a>`).join('')}</div>
 ${groups.map(g => `<h2 class="h2" id="s-${g.key}">${esc(g.name)}<span class="h2-n">${g.models.length}機種</span></h2>
 <p class="sub">主な${pw}：${primaryOf(g).slice(0, 6).map(id => `<a href="${partUrl(id)}">${id}</a>（${esc(shortType(ds.partById[id]))}${ds.partById[id].noAmazon ? '' : `・<a href="${esc(partAmazonUrl(maker.name, ds.partById[id]))}" rel="sponsored nofollow noopener" target="_blank">Amazon</a>`}）`).join('、')}${more(primaryOf(g), 6)}</p>
 <ul class="model-grid">${g.models.map(m => `<li><a href="${modelUrl(ds, m.id)}">${m.id}</a></li>`).join('')}</ul>`).join('')}
@@ -1397,7 +1408,7 @@ function seo(urls) {
     const d = datasets.find(d => u.startsWith(makerUrl(d)));
     return d ? d.maker.id : 'core';
   };
-  const dateOf = u => { if (datasets.some(d => makerUrl(d) === u)) return MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
+  const dateOf = u => { const mds = datasets.find(d => makerUrl(d) === u); if (mds) return MAKER_LIFE[mds.maker.id] ? MAKER_LIFE_UPDATED : MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
   for (const u of urls) (groups[(G.drop.has(u) ? 'more-' : '') + groupOf(u)] ||= []).push(u);
