@@ -5,8 +5,10 @@
 //   days.csv ＝「日付」の表 ／ pages.csv ＝「ページ」の表 ／ ai-days.csv・ai-pages.csv ＝ 生成AIレポートの同じ表
 //   totals.json ＝ 画面上部の期間合計 {"clicks":9,"impressions":264,"aiClicks":8,"aiImpressions":174}
 // 日別の合計が期間合計と合わない・生成AIが全体を上回る日があるときは、読み取りの誤りとして止める
+// ページの表にサイトにないページが混ざっている・実績の一覧（gsc-evidence.txt）と食い違うときも止める（2026-12-28 追加。転記した表の上位10件のうち8件が、サイトにないページだったため）
 import fs from 'node:fs';
 import path from 'node:path';
+import { readEvidence } from '../google-index.mjs';
 
 const num = s => { const v = String(s ?? '').replace(/[,％%\s]/g, ''); if (v === '' || v === '-' || v === '~') return 0; const n = Number(v); if (!Number.isFinite(n)) throw new Error(`数字として読めない: ${s}`); return n; };
 export function parseTable(text) {
@@ -37,6 +39,21 @@ export function checkPeriod({ days, aiDays, totals }) {
 }
 export const toPath = u => { const p = new URL(u, 'https://kaedoki-navi.com').pathname; return p.endsWith('/') ? p : p + '/'; };
 
+// ページの表の点検。pages・ai は Map(パス → {clicks, impressions})、site はサイトにあるパス、evidence は 2026-10-18〜12-20 に表示5以上かクリックのあった機種・部品ページ
+export const EVIDENCE_END = '2026-12-20';
+export function checkPages({ pages, ai, site, evidence, lastDay }) {
+  const bad = [], show = xs => `${xs.slice(0, 8).join(' ')}${xs.length > 8 ? ` ほか${xs.length - 8}件` : ''}`;
+  const none = [...new Set([...pages.keys(), ...ai.keys()])].filter(u => !site.has(u));
+  if (none.length) bad.push(`サイトにないページが${none.length}件：${show(none)}`);
+  const over = [...ai].filter(([u, x]) => x.impressions > (pages.get(u)?.impressions ?? 0) || x.clicks > (pages.get(u)?.clicks ?? 0)).map(([u]) => u);
+  if (over.length) bad.push(`生成AIの値が全体より多いページが${over.length}件：${show(over)}`);
+  if (lastDay <= EVIDENCE_END) {
+    const lack = [...pages].filter(([u, x]) => site.get(u) === 'item' && (x.clicks >= 1 || x.impressions >= 5) && !evidence.has(u)).map(([u]) => u);
+    if (lack.length) bad.push(`表示5以上かクリックがあるのに、実績の一覧（〜${EVIDENCE_END}）にないページが${lack.length}件：${show(lack)}`);
+  }
+  return bad;
+}
+
 function main([beforeDir, afterDir]) {
   if (!beforeDir || !afterDir) throw new Error('使い方：node scripts/gsc-compare.mjs 前のフォルダ 後のフォルダ');
   const root = path.join(import.meta.dirname, '..'), sm = path.join(root, 'dist/sitemaps');
@@ -45,13 +62,18 @@ function main([beforeDir, afterDir]) {
   const sets = fs.readdirSync(path.join(root, 'data')).filter(f => f.endsWith('.json')).map(f => JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8'))).filter(d => d.maker && d.parts);
   const makers = new Set(sets.map(d => d.maker.id));
   const kind = u => { const s = u.split('/').filter(Boolean); return s[0] === 'parts' && s[1] ? '部品' : makers.has(s[0]) ? (s[1] ? '機種' : '一覧') : s[0] === 'guide' ? 'ガイド' : 'その他'; };
+  const site = new Map([...keep, ...drop].map(u => [u, ['機種', '部品'].includes(kind(u)) ? 'item' : 'other']));
+  const evidence = readEvidence(path.join(root, 'company/google-index/gsc-evidence.txt'));
   const load = dir => {
     const rd = f => parseTable(fs.readFileSync(path.join(dir, f), 'utf8'));
     const p = { days: rd('days.csv'), pages: rd('pages.csv'), aiDays: rd('ai-days.csv'), aiPages: rd('ai-pages.csv'), totals: JSON.parse(fs.readFileSync(path.join(dir, 'totals.json'), 'utf8')) };
     const bad = checkPeriod(p);
     if (bad.length) throw new Error(`${dir} の読み取りを確かめてください\n- ${bad.join('\n- ')}`);
     const m = rows => { const o = new Map(); for (const r of rows) { const k = toPath(r.key), x = o.get(k) || { clicks: 0, impressions: 0 }; o.set(k, { clicks: x.clicks + r.clicks, impressions: x.impressions + r.impressions }); } return o; };
-    return { ...p, n: p.days.length, page: m(p.pages), ai: m(p.aiPages) };
+    const page = m(p.pages), ai = m(p.aiPages);
+    const wrong = checkPages({ pages: page, ai, site, evidence, lastDay: p.days.map(d => dayKey(d.key)).sort().at(-1) });
+    if (wrong.length) throw new Error(`${dir} のページの表を確かめてください\n- ${wrong.join('\n- ')}`);
+    return { ...p, n: p.days.length, page, ai };
   };
   const B = load(beforeDir), A = load(afterDir);
   const per = (v, P) => (v / P.n).toFixed(1);
@@ -70,7 +92,7 @@ function main([beforeDir, afterDir]) {
   byGroup('種類別', u => `${kind(u)}・${state(u)}`);
   const partDs = new Map(sets.flatMap(d => d.parts.map(p => [`/parts/${p.id.toLowerCase()}/`, d.maker.id])));
   byGroup('製品別', u => { const k = kind(u); return k === '部品' ? partDs.get(u) || '不明' : k === '機種' || k === '一覧' ? u.split('/')[1] : k; });
-  // 施策2の候補：残す機種ページのうち、使う部品の組み合わせがまったく同じもの
+  // 施策2の候補：残す機種ページのうち、使う部品の組み合わせがまったく同じもの。どれも検索で実績のあるページなので、まとめる（外す）より書き分けを先に考える
   const groups = new Map();
   for (const d of sets) {
     const parts = new Map(); for (const p of d.parts) for (const id of p.models) { if (!parts.has(id)) parts.set(id, []); parts.get(id).push(p.id); }
