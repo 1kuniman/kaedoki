@@ -1,5 +1,5 @@
 // Googleの検索結果に残すページを決める（2026-12-22〜）。
-// 残さないページには <meta name="googlebot" content="noindex"> を付ける。Googlebot だけに効き、BingやChatGPT検索（OAI-SearchBot）には効かない。
+// 残さないページには <meta name="googlebot" content="noindex"> を付ける。Googlebot だけに効き、BingやOAI-SearchBotには直接は効かない（ChatGPTがGoogleの検索結果を使う場合は影響しうる。company/google-index/README.md）。
 // ページそのものは消さない（サイト内検索・一覧・Bing・ChatGPTからは今までどおり開ける）。
 //
 // 残すページ
