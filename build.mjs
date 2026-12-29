@@ -585,6 +585,18 @@ function guideOfPart(ds, p) {
   if (link) guideLinked.add(partUrl(p.id));
   return link;
 }
+// 部品ページの冒頭の1文（2026-12-31）。PR #53 でボタンを上へ移したあと、見出しの直後がボタンと広告の開示だけになっていた。
+// 何の部品か・どの機種に合うか・交換のめやすを、データにある事実だけで書く。/parts/2013370093/ は PR #58 の判定（1/23まで）が終わるまで変えない
+const PART_LEAD_UPDATED = '2026-12-31';
+const hasPartLead = p => !p.shared && partUrl(p.id) !== '/parts/2013370093/';
+function partLeadHtml(ds, p) {
+  if (!hasPartLead(p)) return '';
+  const n = p.models.length;
+  if (!n) return '';
+  const who = `${esc(ds.maker.name)}の${esc(ds.maker.category)}`;
+  const fit = `${n}機種（${p.models.slice(0, 3).join('・')}${n > 3 ? ' など' : ''}）`;
+  return `<p class="lead">${p.id} は、${who}${fit}に適合する${esc(p.name)}です。${!ds.hideLife && p.life ? `交換のめやす：${esc(lifeLabel(p))}。` : ''}</p>\n`;
+}
 function partPage(ds, p) {
   const maker = ds.maker;
   const pair = p.pairId ? ds.partById[p.pairId] : null;
@@ -600,7 +612,7 @@ function partPage(ds, p) {
 
   const body = `
 <h1 class="h1">${p.id} ${esc(p.name)} ${typeBadge(p)}<span class="h1-sub">対応機種（適用機種）${p.models.length}機種</span></h1>
-${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
+${partLeadHtml(ds, p)}${amzThumb(maker.name, p) ? `<div class="buy-wrap">${amzThumb(maker.name, p)}` : ''}<div class="buy">
   ${p.noAmazon ? (rakutenShops(maker.id, p).length ? '' : RAKUTEN.items[maker.id + '|' + p.id] && RAKUTEN.items[maker.id + '|' + p.id].amazonNone ? `<p class="sub stock-note">※Amazonと楽天には現在存在しておりません（Amazon ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].amazonCheckedAt || ds.checkedAt)}・楽天 ${fmtDate(RAKUTEN.items[maker.id + '|' + p.id].checkedAt || RAKUTEN.checkedAt)}確認）。購入先は、出典のメーカー公式ページで確認してください。</p>` : `<p class="sub">購入先は、出典のメーカー公式ページで確認してください。Amazonでの取り扱い状況は変わることがあります（${fmtDate(ds.checkedAt)}時点）。</p>`) : `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, p))}" rel="sponsored nofollow noopener" target="_blank">Amazonで ${p.id} を見る</a>${p.asin || ASINS[p.id] ? '' : '<p class="sub search-note">検索結果には互換品や別の商品が出る場合があります。品番と純正品の表記を確認してください。</p>'}`}
   ${p.newer && partIndex[p.newer] && !p.noAmazon ? `<a class="btn-amz" href="${esc(partAmazonUrl(maker.name, partIndex[p.newer]))}" rel="sponsored nofollow noopener" target="_blank">Amazonで最新品番 ${p.newer} を見る</a>` : ''}
   ${p.source ? `<a class="off-link" href="${esc(p.source)}" rel="noopener" target="_blank">公式通販で見る</a>` : ''}
@@ -1426,7 +1438,8 @@ function seo(urls) {
     const d = datasets.find(d => u.startsWith(makerUrl(d)));
     return d ? d.maker.id : 'core';
   };
-  const dateOf = u => guideLinked.has(u) ? maxd(baseDateOf(u), GUIDE_LINKS_UPDATED) : baseDateOf(u);
+  const partLeadUrls = new Set(allParts.filter(p => hasPartLead(p) && p.models.length).map(p => partUrl(p.id)));
+  const dateOf = u => partLeadUrls.has(u) ? maxd(baseDateOf(u), PART_LEAD_UPDATED) : guideLinked.has(u) ? maxd(baseDateOf(u), GUIDE_LINKS_UPDATED) : baseDateOf(u);
   const baseDateOf = u => { const mds = datasets.find(d => makerUrl(d) === u); if (mds) return MAKER_LIFE[mds.maker.id] ? MAKER_LIFE_UPDATED : MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
