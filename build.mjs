@@ -543,7 +543,7 @@ ${partRows}
 <p class="sub">${hasPrice ? (ds.priceLabel ? `${priceLabel}は${esc(ds.sourceKind || 'メーカーカタログ')}記載の税込価格です。` : '直販価格はメーカー直販サイトの税込価格です。') : ''}Amazonの価格は出品者によって変わります。</p>
 ${unitHtml(ds, m, ps)}
 ${(MODEL_DS[m.id] || []).filter(d => d !== ds).map(d => `<p>${m.id} は「${esc(d.maker.name)} ${esc(d.maker.category)}」の資料にも載っています。そちらに載っている部品は → <a href="${modelUrl(d, m.id)}">${esc(d.maker.category)}としての ${m.id} のページ</a></p>`).join('')}
-${costHtml}${monthHtml}${freqHtml}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}${extraGuideLink(ds, ps)}
+${costHtml}${monthHtml}${freqHtml}${ds.maker.id === 'sharp' ? makerLifeLink(ds) : ''}${guideLink(ds)}${pickGuideLink(ds)}${ds.maker.id === 'dainichi' ? `<p>フィルターの交換時期の条件（「最大5シーズン」は月1回のクエン酸洗浄が前提）は → <a href="/guide/dainichi-filter-life/">ダイニチ加湿器のフィルター交換時期</a></p><p>お手入れタイプの洗い方（クエン酸4Lに約25g・30分〜2時間）は → <a href="/guide/dainichi-filter-citric-acid/">抗菌気化フィルターの洗い方</a></p><p>互換品と迷っているなら → <a href="/guide/dainichi-filter-genuine-vs-compatible/">純正品と互換品の違い（ダイニチ公式の比較結果）</a></p>` : ''}${ds.maker.id === 'sharp' && ps.some(p => p.kind === 'humid') ? `<p>加湿フィルターは、交換する前に洗うと長持ちします。→ <a href="/guide/sharp-humidifier-filter-care/">クエン酸・重曹での洗い方</a></p>` : ''}${extraGuideLink(ds, ps)}
 
 <h2 class="h2">買う前に確認すること</h2>
 <ul class="notes">
@@ -567,6 +567,24 @@ ${siblings.length && siblings.length <= 40 ? `<ul class="model-grid">${siblings.
 }
 
 // ---------- 部品ページ ----------
+// 部品ページ → その部品を載せているガイドへの1行（2026-12-29）。ガイドからは部品へリンクしているのに、戻りのリンクが0本だった。
+// 出すのは「ガイドの本文に実際に載っている部品」だけ。実験の対象は除く（第1〜3波の処置群・対照群、2013370093）
+const GUIDE_LINKS_UPDATED = '2026-12-29';
+const EXPERIMENT_PARTS = new Set(['/parts/2013370093/', ...['wave1-pr1', 'wave2-pr2', 'wave3-pr3'].flatMap(f => { const d = JSON.parse(fs.readFileSync(new URL(`./company/experiments/${f}.json`, import.meta.url), 'utf8')); return [...d.treatmentUrls, ...d.controlUrls].map(x => typeof x === 'string' ? x : x.url); })]);
+const guideLinked = new Set(); // リンクを足したページ（sitemap の lastmod に使う）
+const guidePartsCache = new Map();
+function guideOfPart(ds, p) {
+  const id = ds.maker.id;
+  if (p.shared || EXPERIMENT_PARTS.has(partUrl(p.id))) return '';
+  if (!guidePartsCache.has(id)) {
+    const html = id === 'sharp' ? sharpScheduleGuide(ds) : id === 'dainichi' ? dainichiLifeGuide(ds) : id === 'sharp-tv' ? aquosRemoteGuide(ds) : id === 'sharp-fax' ? faxInkGuide(ds) : id === 'sharp-fridge' ? fridgeDoorGuide(ds) : id === 'sharp-healsio' ? healsioTankGuide(ds) : LIFE_GUIDES[id] ? lifeGuide(ds) : '';
+    guidePartsCache.set(id, new Set([...html.matchAll(/href="(\/parts\/[^"#]+\/)"/g)].map(m => m[1])));
+  }
+  if (!guidePartsCache.get(id).has(partUrl(p.id))) return '';
+  const link = makerLifeLink(ds) || guideLink(ds) || pickGuideLink(ds) || extraGuideLink(ds, [p]);
+  if (link) guideLinked.add(partUrl(p.id));
+  return link;
+}
 function partPage(ds, p) {
   const maker = ds.maker;
   const pair = p.pairId ? ds.partById[p.pairId] : null;
@@ -600,7 +618,7 @@ ${p.variants ? `<tr><th>入数違い</th><td>${esc(p.variants)}</td></tr>` : ''}
 <tr><th>適用機種数</th><td>${p.models.length}機種</td></tr>
 </tbody></table>
 
-${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]) => `<a href="${compareUrl(a, b)}">${a} と ${b} の違い</a>`).join('、')}</p>` : ''}
+${comparesOf(p.id).length ? `<p>比べて選ぶ：${comparesOf(p.id).map(([a, b]) => `<a href="${compareUrl(a, b)}">${a} と ${b} の違い</a>`).join('、')}</p>` : ''}${guideOfPart(ds, p)}
 ${pair ? `<h2 class="h2">${pair.id}（${esc(pair.typeLabel)}）との違い</h2>
 <p>同じ機種で使える気化フィルターに、${p.type === 'care' ? '洗わずに捨てられる使い捨てタイプ' : '洗って長く使うお手入れタイプ'}の <a href="${partUrl(pair.id)}">${pair.id}</a>（${yen(pair.price)}・${esc(pair.life.label)}）があります。${p.noCost ? '' : '5シーズン使った場合の費用比較は<a href="/guide/dainichi-filter-cost/">こちら</a>。'}</p>` : ''}
 
@@ -1408,7 +1426,8 @@ function seo(urls) {
     const d = datasets.find(d => u.startsWith(makerUrl(d)));
     return d ? d.maker.id : 'core';
   };
-  const dateOf = u => { const mds = datasets.find(d => makerUrl(d) === u); if (mds) return MAKER_LIFE[mds.maker.id] ? MAKER_LIFE_UPDATED : MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
+  const dateOf = u => guideLinked.has(u) ? maxd(baseDateOf(u), GUIDE_LINKS_UPDATED) : baseDateOf(u);
+  const baseDateOf = u => { const mds = datasets.find(d => makerUrl(d) === u); if (mds) return MAKER_LIFE[mds.maker.id] ? MAKER_LIFE_UPDATED : MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
   for (const u of urls) (groups[(G.drop.has(u) ? 'more-' : '') + groupOf(u)] ||= []).push(u);
@@ -1530,7 +1549,7 @@ write('guide/find-model-number/index.html', findModelGuide());
 let nModels = 0;
 for (const ds of datasets) {
   write(`${ds.maker.id}/index.html`, makerPage(ds)); urls.push(makerUrl(ds));
-  for (const m of ds.modelList) { write(`${ds.maker.id}/${slug(m.id)}/index.html`, modelPage(ds, m)); urls.push(modelUrl(ds, m.id)); nModels++; }
+  for (const m of ds.modelList) { write(`${ds.maker.id}/${slug(m.id)}/index.html`, modelPage(ds, m)); urls.push(modelUrl(ds, m.id)); nModels++; if (ds.maker.id === 'sharp') guideLinked.add(modelUrl(ds, m.id)); }
   for (const p of ds.parts.filter(p => !p.shared)) { write(`parts/${slug(p.id)}/index.html`, partPage(ds, p)); urls.push(partUrl(p.id)); }
   if (ds.maker.id === 'dainichi') { write('guide/dainichi-filter-cost/index.html', costGuide(ds)); urls.push('/guide/dainichi-filter-cost/'); }
   if (ds.maker.id === 'dainichi') { write('guide/dainichi-filter-life/index.html', dainichiLifeGuide(ds)); urls.push('/guide/dainichi-filter-life/'); }
