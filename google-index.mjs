@@ -4,7 +4,7 @@
 //
 // 残すページ
 //  1. 機種・部品ページ以外（トップ・一覧・ガイド・比較など）は全部
-//  2. Search Consoleで実績のあるページ（company/google-index/gsc-evidence.txt）
+//  2. Search Consoleで実績のあるページ（company/google-index/gsc-evidence.txt）と、ChatGPTから来て購入クリックがあったページ（ga4-chatgpt-evidence.txt、2026-12-29〜）
 //  3. 機種ページ：CORE のデータセットで、部品の組み合わせが同じ機種のうち代表1つ（Amazonの直リンクがある組だけ。組の中に2.のページがあればそれを代表にする）
 //  4. 部品ページ：Amazonの直リンクか楽天リンクがあり、適用機種が3以上のもの。取扱説明書の記載を載せた部品
 import fs from 'node:fs';
@@ -23,8 +23,8 @@ export function readEvidence(file) {
   return out;
 }
 
-export function googleIndex({ datasets, evidenceFile, modelUrl, partUrl, isDirect, hasRakuten, hasNotes }) {
-  const evidence = readEvidence(evidenceFile);
+export function googleIndex({ datasets, evidenceFiles, modelUrl, partUrl, isDirect, hasRakuten, hasNotes }) {
+  const evidence = new Set(evidenceFiles.flatMap(f => [...readEvidence(f)]));
   const all = new Set(), keep = new Set();
   const why = { evidence: 0, representative: 0, part: 0 };
   for (const ds of datasets) {
@@ -51,6 +51,6 @@ export function googleIndex({ datasets, evidenceFile, modelUrl, partUrl, isDirec
     }
   }
   const missing = [...evidence].filter(u => !all.has(u));
-  if (missing.length) throw new Error(`gsc-evidence.txt に存在しないページがある: ${missing.slice(0, 5).join(', ')}`);
+  if (missing.length) throw new Error(`実績の一覧（gsc-evidence.txt・ga4-chatgpt-evidence.txt）に存在しないページがある: ${missing.slice(0, 5).join(', ')}`);
   return { drop: new Set([...all].filter(u => !keep.has(u))), kept: keep.size, total: all.size, why };
 }

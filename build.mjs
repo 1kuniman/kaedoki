@@ -343,7 +343,7 @@ function togetherHtml(ds, p) {
 
 // ---------- Googleに残すページ（google-index.mjs） ----------
 const G = googleIndex({
-  datasets, evidenceFile: path.join(ROOT, 'company/google-index/gsc-evidence.txt'), modelUrl, partUrl,
+  datasets, evidenceFiles: ['gsc-evidence.txt', 'ga4-chatgpt-evidence.txt'].map(f => path.join(ROOT, 'company/google-index', f)), modelUrl, partUrl,
   isDirect: p => !p.noAmazon && !!(p.asin || ASINS[p.id]),
   hasRakuten: (ds, p) => rakutenShops(ds.maker.id, p).length > 0,
   hasNotes: p => !!PART_NOTES[p.id],
