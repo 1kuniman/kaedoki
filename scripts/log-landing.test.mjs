@@ -13,10 +13,11 @@ assert.equal(pagePath('/parts/FZ-Y80MF/?q=1'), '/parts/FZ-Y80MF/'); assert.equal
 const r = tally([
   L('28', '/parts/2019561144/?utm_source=chatgpt.com', 200), L('28', '/parts/FZ-Y80MF/', 404, 'https://chatgpt.com/'), L('29', '/sharp/', 200, 'https://www.google.com/'),
   L('29', '/wp-login.php', 404), L('29', '/secret-mail@example.com/', 404), L('29', '/parts/x1/', 404), L('29', '/sharp/', 301, 'https://chatgpt.com/'),
-  L('29', '/sharp/kc-h50/', 200, '-', 'compatible; Googlebot/2.1'), L('29', '/sharp/kc-h50/', 200, '-', 'compatible; Googlebot/2.1'), 'こわれた行', '',
+  L('29', '/sharp/kc-h50/', 200, '-', 'compatible; Googlebot/2.1'), L('29', '/sharp/kc-h50/', 200, '-', 'compatible; Googlebot/2.1'), L('29', '/sharp/', 403, '-', 'compatible; OAI-SearchBot/1.0'), 'こわれた行', '',
 ], new Set(['parts', 'sharp']));
-assert.deepEqual([r.lines, r.unread], [10, 1]);
+assert.deepEqual([r.lines, r.unread], [11, 1]);
 assert.deepEqual(r.days.get('2026-12-28'), { all: 2, chat: 2, chat404: 1, people404: 1 });
 assert.deepEqual([...r.nf.keys()], ['/parts/FZ-Y80MF/', '/parts/x1/']); // サイトのURLの形でない404は出さない
 assert.equal(r.chat.get('/parts/2019561144/').n, 1); assert.equal(r.bots.get('Googlebot|2026-12-29').size, 1);
+assert.equal(r.refused.get('OAI-SearchBot|2026-12-29'), 1); assert.equal(r.bots.has('OAI-SearchBot|2026-12-29'), false);
 console.log('log-landing：全テスト合格');

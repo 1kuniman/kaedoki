@@ -21,7 +21,7 @@ export const fromChatGPT = (url, ref) => /[?&]utm_source=(chatgpt\.com|openai)\b
 export const pagePath = url => { const p = url.replace(/[?#].*$/, ''); return /^\/(?:[A-Za-z0-9._-]+\/){0,2}[A-Za-z0-9._-]*$/.test(p) && !/\.(?!html?$)[a-z0-9]{2,5}$/i.test(p) ? p : null; };
 
 export function tally(lines, sections) {
-  const r = { days: new Map(), lines: 0, unread: 0, chat: new Map(), nf: new Map(), bots: new Map() };
+  const r = { days: new Map(), lines: 0, unread: 0, chat: new Map(), nf: new Map(), bots: new Map(), refused: new Map() };
   const inc = (m, k, n = 1) => m.set(k, (m.get(k) || 0) + n);
   for (const l of lines) {
     if (!l.trim()) continue;
@@ -31,8 +31,9 @@ export function tally(lines, sections) {
     const d = r.days.get(x.day) || { all: 0, chat: 0, chat404: 0, people404: 0 };
     d.all++; r.days.set(x.day, d);
     const p = pagePath(x.url), known = p && (p === '/' || sections.has(p.split('/')[1].toLowerCase()));
-    if (!known || ![200, 304, 404].includes(x.status)) continue;
     const bot = botOf(x.ua);
+    if (known && bot && bot !== 'other' && (x.status >= 500 || [401, 403, 406, 415, 429].includes(x.status))) inc(r.refused, `${bot}|${x.day}`);
+    if (!known || ![200, 304, 404].includes(x.status)) continue;
     if (bot) { if (bot !== 'other' && x.status !== 404) { const k = `${bot}|${x.day}`; if (!r.bots.has(k)) r.bots.set(k, new Map()); inc(r.bots.get(k), p); } continue; }
     if (x.status === 404) { d.people404++; inc(r.nf, p); }
     if (fromChatGPT(x.url, x.ref)) { d.chat++; if (x.status === 404) d.chat404++; const c = r.chat.get(p) || { n: 0, nf: 0 }; c.n++; if (x.status === 404) c.nf++; r.chat.set(p, c); }
@@ -60,6 +61,8 @@ async function main([file]) {
     out.push('### 検索・AIのロボットが読んだページ数（1日の中の重複は除く。残す／残さない）', '');
     const cell = (b, d) => { const m = r.bots.get(`${b}|${d}`); if (!m) return '0／0'; const u = new Set([...m.keys()].map(p => p.toLowerCase().replace(/\/?$/, '/'))); return `${[...u].filter(x => site.keep.has(x)).length}／${[...u].filter(x => site.drop.has(x)).length}`; };
     table(['日付', ...BOTS.map(b => b[0])], days.map(d => [d, ...BOTS.map(b => cell(b[0], d))]));
+    out.push('### ロボットが断られた回数（401・403・406・415・429・5xx）', '', 'サーバーの保護機能がログより手前で止めた分は、ここに出ないことがある。', '');
+    table(['日付', ...BOTS.map(b => b[0])], days.map(d => [d, ...BOTS.map(b => r.refused.get(`${b[0]}|${d}`) || 0)]));
   }
   console.log(out.join('\n'));
 }
