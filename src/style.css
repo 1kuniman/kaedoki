@@ -235,3 +235,5 @@ main{min-width:0}
 .pn-list dd{margin:0;overflow-wrap:anywhere}
 .pn-list a{display:inline-block;padding:10px 0 10px;min-height:44px;box-sizing:border-box}
 .pn-list .pn-i{display:inline-block;margin-right:10px;white-space:nowrap}
+/* 部品番号が長くてスマホの幅に入らないとき、見出しと購入ボタンの中で折り返す（PCの幅では変えない） */
+@media (max-width:767px){.h1,.crumbs,.buy>.btn-amz{overflow-wrap:anywhere}.buy>.btn-amz{max-width:100%;box-sizing:border-box}}
