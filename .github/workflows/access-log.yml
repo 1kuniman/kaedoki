@@ -1,0 +1,48 @@
+name: アクセスログの集計
+
+# GA4が開けないときの代わり。手動でだけ動く。サーバーのログを読むだけで、サイトには何も書かない
+# このリポジトリは公開なので、Summary に出すのは件数とページのパスだけ（IPアドレスはサーバーの上で消す。ログの行は出さない・保存しない）
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tally:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: ログを読む（IPアドレスはサーバーで消す）
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          for n in 1 2 3 4 5; do
+            if ssh-keyscan -T 15 -H "$SSH_HOST" > /tmp/keys 2>/dev/null && [ -s /tmp/keys ]; then break; fi
+            if [ "$n" = 5 ]; then echo "::error::mixhostにSSH接続できませんでした。時間をおいて Re-run jobs を押してください。"; exit 1; fi
+            sleep 30
+          done
+          cat /tmp/keys >> ~/.ssh/known_hosts
+          ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes "$SSH_USER@$SSH_HOST" 'sh -s' < scripts/log-remote.sh > /tmp/access.txt
+          if [ ! -s /tmp/access.txt ]; then
+            echo "サーバーにカエドキのアクセスログが見つかりませんでした。cPanel の「生アクセス」で、ログの有無と保存の設定を見てください（設定は変えない）。" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - name: 集計
+        run: |
+          set -euo pipefail
+          node build.mjs > /dev/null
+          node scripts/log-landing.mjs /tmp/access.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: ログを消す
+        if: always()
+        run: rm -f /tmp/access.txt ~/.ssh/id_ed25519
