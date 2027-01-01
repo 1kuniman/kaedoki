@@ -494,6 +494,9 @@ ${buckets.map(b => { const xs = ps.filter(b.test); return xs.length ? `<tr><th>$
   }
 
   const siblings = primary ? primary.models.filter(x => x !== m.id && ds.hasPage.has(x)) : [];
+  // 同じ部品の機種が40を超えると一覧を出していない。Googleに残すページでは、残す機種だけを並べる
+  const keptSiblings = siblings.length > 40 && !G.drop.has(modelUrl(ds, m.id)) ? siblings.filter(x => !G.drop.has(modelUrl(ds, x))) : [];
+  if (keptSiblings.length) modelLinked.add(modelUrl(ds, m.id));
   const title = ds.modelTitle ? ds.modelTitle.replace(/\{id\}/g, m.id) : `${m.id} のフィルター交換｜部品番号・${hasPrice ? '価格・' : ''}交換時期（${maker.name} ${maker.category}）`;
   const keyIds = ps.filter(p => ((ds.primaryKinds || []).includes(p.kind) || p.kind === 'air') && p.kind !== 'battery').map(p => p.id);
   const batIds = ps.filter(p => p.kind === 'battery').map(p => p.id);
@@ -555,7 +558,8 @@ ${maker.partialNote ? `<li>${esc(maker.partialNote)}</li>` : ''}
 
 ${primary && primary.models.length > 1 ? `<h2 class="h2">同じ${esc(KINDS[primary.kind].label)}（${primary.id}）が使える機種</h2>
 <p class="sub">${primary.id} は全${primary.models.length}機種で共通です。${ds.hideLife ? '' : '家に複数台あれば、まとめ買いできます。'}<a href="${partUrl(primary.id)}">全${primary.models.length}機種の一覧</a></p>
-${siblings.length && siblings.length <= 40 ? `<ul class="model-grid">${siblings.map(x => `<li><a href="${modelUrl(ds, x)}">${x}</a></li>`).join('')}</ul>` : ''}` : ''}
+${siblings.length && siblings.length <= 40 ? `<ul class="model-grid">${siblings.map(x => `<li><a href="${modelUrl(ds, x)}">${x}</a></li>`).join('')}</ul>` : ''}${keptSiblings.length ? `<p class="sub">主な機種</p>
+<ul class="model-grid">${keptSiblings.map(x => `<li><a href="${modelUrl(ds, x)}">${x}</a></li>`).join('')}</ul>` : ''}` : ''}
 
 <p class="src">出典：<a href="${esc(srcUrl)}" rel="noopener" target="_blank">${esc(srcName)}</a>（${fmtDate(ds.checkedAt)}確認）</p>`;
 
@@ -571,6 +575,8 @@ ${siblings.length && siblings.length <= 40 ? `<ul class="model-grid">${siblings.
 // 出すのは「ガイドの本文に実際に載っている部品」だけ。実験の対象は除く（第1〜3波の処置群・対照群、2013370093）
 const GUIDE_LINKS_UPDATED = '2026-12-29';
 const EXPERIMENT_PARTS = new Set(['/parts/2013370093/', ...['wave1-pr1', 'wave2-pr2', 'wave3-pr3'].flatMap(f => { const d = JSON.parse(fs.readFileSync(new URL(`./company/experiments/${f}.json`, import.meta.url), 'utf8')); return [...d.treatmentUrls, ...d.controlUrls].map(x => typeof x === 'string' ? x : x.url); })]);
+const modelLinked = new Set(); // 主な機種へのリンクを足した機種ページ（sitemap の lastmod に使う）
+const MODEL_LINKS_UPDATED = '2027-01-01'; // 反映する日に書き換える
 const guideLinked = new Set(); // リンクを足したページ（sitemap の lastmod に使う）
 const guidePartsCache = new Map();
 function guideOfPart(ds, p) {
@@ -1439,7 +1445,7 @@ function seo(urls) {
     return d ? d.maker.id : 'core';
   };
   const partLeadUrls = new Set(allParts.filter(p => hasPartLead(p) && p.models.length).map(p => partUrl(p.id)));
-  const dateOf = u => partLeadUrls.has(u) ? maxd(baseDateOf(u), PART_LEAD_UPDATED) : guideLinked.has(u) ? maxd(baseDateOf(u), GUIDE_LINKS_UPDATED) : baseDateOf(u);
+  const dateOf = u => modelLinked.has(u) ? maxd(baseDateOf(u), MODEL_LINKS_UPDATED) : partLeadUrls.has(u) ? maxd(baseDateOf(u), PART_LEAD_UPDATED) : guideLinked.has(u) ? maxd(baseDateOf(u), GUIDE_LINKS_UPDATED) : baseDateOf(u);
   const baseDateOf = u => { const mds = datasets.find(d => makerUrl(d) === u); if (mds) return MAKER_LIFE[mds.maker.id] ? MAKER_LIFE_UPDATED : MAKER_PARTS_UPDATED; const pm = u.match(/^\/parts\/([^/]+)\/$/); if (pm && partSlug[pm[1]] && (PART_NOTES[partSlug[pm[1]].id] || {}).updated) return maxd(partSlug[pm[1]].ds.checkedAt, PART_NOTES[partSlug[pm[1]].id].updated); if (pm && partSlug[pm[1]]) return PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id] ? maxd(partSlug[pm[1]].ds.checkedAt, PART_ABOUT[partSlug[pm[1]].ds.maker.id + '|' + partSlug[pm[1]].id].updated || ABOUT_UPDATED) : partSlug[pm[1]].ds.checkedAt; const d = datasets.find(d => u.startsWith(makerUrl(d))); return d ? d.checkedAt : latest; };
   const groups = {};
   // Googleに残すページと残さないページを別のファイルに分ける（more-*）。残さないページも載せるのは、Googlebotに noindex を早く読んでもらうためと、Bingなどに見つけてもらうため
